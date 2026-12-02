@@ -28822,6 +28822,182 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_12_BAL_HOU,12,2026-11-29,Sunday,,,Timeout #2 by HOU at 04:35.,no_play,0.0,0.0
 2026_12_BAL_HOU,12,2026-11-29,Sunday,HOU,BAL,"(4:35) 15-K.Fairbairn 57 yard field goal is GOOD, Center-40-A.Brinkman, Holder-38-K.Kroeger.",field_goal,0.0,0.0
 2026_12_BAL_HOU,12,2026-11-29,Sunday,HOU,BAL,END GAME,,,
+2026_12_CAR_TB,12,2026-11-30,Monday,,,GAME,,,
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,4-C.McLaughlin kicks 61 yards from TB 35 to CAR 4. 34-A.Tyus to CAR 28 for 24 yards (45-J.Trotter).,kickoff,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(14:55) (Shotgun) 30-C.Hubbard right guard to CAR 31 for 3 yards (0-Y.Diaby; 94-C.Kancey).,run,3.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"(14:30) (No Huddle, Shotgun) 9-B.Young pass short middle to 30-C.Hubbard to CAR 35 for 4 yards (34-A.Anzalone; 45-J.Trotter) [3-R.Bain].",pass,4.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(13:44) (Shotgun) 9-B.Young pass incomplete short left to 88-D.Waller (45-J.Trotter) [45-J.Trotter].,pass,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"(13:39) 6-S.Martin punts 59 yards to TB 6, Center-44-J.Jansen. 15-T.Johnson pushed ob at TB 13 for 7 yards (17-X.Legette).",punt,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(13:28) 7-B.Irving up the middle to TB 17 for 4 yards (95-D.Brown).,run,4.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(12:50) 7-B.Irving up the middle to TB 22 for 5 yards (7-T.Moehrig).,run,5.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(12:08) 6-B.Mayfield pass short right to 2-E.Egbuka pushed ob at TB 41 for 19 yards (26-C.Smith-Wade).,pass,19.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(11:27) 6-B.Mayfield pass deep middle to 88-C.Otton to CAR 33 for 26 yards (55-D.Lloyd).,pass,26.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(10:44) (Shotgun) 7-B.Irving up the middle to CAR 39 for -6 yards (5-J.Phillips).,run,-6.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(10:03) (Shotgun) 6-B.Mayfield pass short left to 1-K.Gainwell to CAR 31 for 8 yards (33-T.Dodson; 24-W.Lee).,pass,8.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(9:23) (Shotgun) 6-B.Mayfield pass incomplete deep middle to 17-T.Hurst.,pass,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(9:19) 4-C.McLaughlin 50 yard field goal is No Good, Wide Left, Center-86-E.Deckers, Holder-9-R.Dixon.",field_goal,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(9:16) 9-B.Young pass short right to 4-T.McMillan to TB 47 for 13 yards (25-J.Parrish) [0-Y.Diaby].,pass,13.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(8:32) (Shotgun) 9-B.Young pass short right to 30-C.Hubbard pushed ob at TB 36 for 11 yards (23-T.Smith).,pass,11.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(8:02) 30-C.Hubbard left guard to TB 32 for 4 yards (34-A.Anzalone).,run,4.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"(7:25) (Shotgun) PENALTY on CAR-57-M.Freeling, False Start, 5 yards, enforced at TB 32 - No Play.",no_play,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(7:02) (Shotgun) 9-B.Young pass short middle to 88-D.Waller to TB 23 for 14 yards (25-J.Parrish).,pass,14.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(6:24) (Shotgun) 9-B.Young pass short left to 4-T.McMillan to TB 7 for 16 yards (5-I.Melifonwu).,pass,16.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"(5:52) 30-C.Hubbard right tackle to TB 10 for -3 yards (94-C.Kancey, 97-A.Muhammad).",run,-3.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(5:12) (Shotgun) 9-B.Young sacked at TB 14 for -4 yards (94-C.Kancey).,pass,-4.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(4:28) (Shotgun) 9-B.Young pass incomplete short right.,pass,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"(4:22) 10-R.Fitzgerald 32 yard field goal is GOOD, NULLIFIED by Penalty, Center-44-J.Jansen, Holder-6-S.Martin. PENALTY on TB-92-E.Simmons, Unnecessary Roughness, 7 yards, enforced at TB 14 - No Play.",no_play,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(4:19) (Shotgun) 30-C.Hubbard right guard to TB 7 for no gain (0-Y.Diaby).,run,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(3:39) (Shotgun) 9-B.Young sacked at TB 8 for -1 yards (0-Y.Diaby).,pass,-1.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(2:55) (Shotgun) 9-B.Young pass short right to 13-J.Metchie pushed ob at TB 3 for 5 yards (22-K.Scott).,pass,5.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"(2:20) 10-R.Fitzgerald 21 yard field goal is GOOD, Center-44-J.Jansen, Holder-6-S.Martin.",field_goal,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"10-R.Fitzgerald kicks 62 yards from CAR 35 to TB 3. 44-S.Tucker to TB 29 for 26 yards (87-B.Tremayne). PENALTY on CAR-48-T.Incoom, Illegal Formation, 5 yards, enforced at TB 29.",kickoff,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(2:11) 6-B.Mayfield sacked at TB 26 for -8 yards (5-J.Phillips).,pass,-8.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(1:30) (Shotgun) 6-B.Mayfield pass short right to 14-C.Godwin to TB 32 for 6 yards (26-C.Smith-Wade).,pass,6.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(:50) (Shotgun) 6-B.Mayfield pass incomplete deep right to 17-T.Hurst [98-T.Wharton].,pass,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(:46) 9-R.Dixon punts 48 yards to CAR 20, Center-86-E.Deckers. 23-T.Etienne pushed ob at CAR 31 for 11 yards (38-K.Knowles).",punt,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(:35) 30-C.Hubbard right tackle to CAR 35 for 4 yards (23-T.Smith; 95-E.Roberts).,run,4.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"(:02) (No Huddle, Shotgun) PENALTY on TB-92-E.Simmons, Encroachment, 5 yards, enforced at CAR 35 - No Play.",no_play,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,END QUARTER 1,,,
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(15:00) 30-C.Hubbard left tackle to CAR 42 for 2 yards (34-A.Anzalone; 25-J.Parrish).,run,2.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(14:24) 30-C.Hubbard right end to CAR 43 for 1 yard (95-E.Roberts).,run,1.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(13:46) (Shotgun) 30-C.Hubbard up the middle to CAR 49 for 6 yards (45-J.Trotter).,run,6.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(13:09) (Shotgun) 30-C.Hubbard right guard to TB 3 for 48 yards (22-K.Scott).,run,48.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"(12:39) (No Huddle, Shotgun) 30-C.Hubbard right guard for 3 yards, TOUCHDOWN.",run,3.0,1.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"(Kick formation) PENALTY on CAR-50-R.Hunt, False Start, 5 yards, enforced at TB 15 - No Play.",no_play,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"10-R.Fitzgerald extra point is GOOD, Center-44-J.Jansen, Holder-6-S.Martin.",extra_point,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,10-R.Fitzgerald kicks 54 yards from CAR 35 to TB 11. 44-S.Tucker to TB 32 for 21 yards (48-T.Incoom; 34-A.Tyus).,kickoff,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(12:30) 7-B.Irving right guard to CAR 32 for 36 yards (55-D.Lloyd).,run,36.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(11:43) 7-B.Irving right guard to CAR 30 for 2 yards (33-T.Dodson; 92-L.Hunter).,run,2.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(11:01) (Shotgun) 6-B.Mayfield pass incomplete short right to 15-T.Johnson.,pass,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(10:57) (Shotgun) 6-B.Mayfield scrambles up the middle to CAR 28 for 2 yards (20-Z.Wheatley; 95-D.Brown).,run,2.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(10:08) 4-C.McLaughlin 46 yard field goal is No Good, Hit Left Upright, Center-86-E.Deckers, Holder-9-R.Dixon.",field_goal,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"(10:03) (Shotgun) 9-B.Young pass short middle to 82-T.Tremble to CAR 40 for 4 yards (51-D.Walker). Tampa Bay challenged the pass completion ruling, and the play was REVERSED. (Shotgun) 9-B.Young pass incomplete short middle to 82-T.Tremble (51-D.Walker).",pass,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(10:01) (Shotgun) 9-B.Young pass short right to 18-J.Coker to CAR 41 for 5 yards (22-K.Scott).,pass,5.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(9:20) (Shotgun) 9-B.Young pass incomplete deep middle to 88-D.Waller (22-K.Scott).,pass,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"(9:16) 6-S.Martin punts 49 yards to TB 10, Center-44-J.Jansen. 15-T.Johnson pushed ob at TB 20 for 10 yards (44-J.Jansen).",punt,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(9:06) 7-B.Irving left guard to TB 22 for 2 yards (7-T.Moehrig; 3-P.Umanmielen).,run,2.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(8:24) (Shotgun) 6-B.Mayfield pass short left to 1-K.Gainwell to TB 27 for 5 yards (33-T.Dodson).,pass,5.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(7:45) (Shotgun) PENALTY on TB-78-T.Wirfs, False Start, 5 yards, enforced at TB 27 - No Play.",no_play,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(7:25) (Shotgun) 6-B.Mayfield sacked at TB 17 for -5 yards (3-P.Umanmielen).,pass,-5.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(6:41) 9-R.Dixon punts 65 yards to CAR 18, Center-86-E.Deckers. 23-T.Etienne to CAR 27 for 9 yards (84-B.Sharp). PENALTY on CAR-26-C.Smith-Wade, Offensive Holding, 9 yards, enforced at CAR 18.",punt,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(6:27) (Shotgun) 30-C.Hubbard left guard to CAR 14 for 5 yards (23-T.Smith).,run,5.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(5:54) (Shotgun) 9-B.Young pass short left to 84-M.Evans to CAR 17 for 3 yards (45-J.Trotter).,pass,3.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(5:10) (Shotgun) 9-B.Young pass short middle to 18-J.Coker to CAR 25 for 8 yards (27-Z.McCollum).,pass,8.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(4:35) 9-B.Young pass deep left to 18-J.Coker to TB 46 for 29 yards (5-I.Melifonwu).,pass,29.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(4:03) (No Huddle) 30-C.Hubbard right guard to TB 34 for 12 yards (97-A.Muhammad).,run,12.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(3:29) (No Huddle) 30-C.Hubbard right end pushed ob at TB 22 for 12 yards (45-J.Trotter).,run,12.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(2:51) (Shotgun) 9-B.Young pass deep left to 4-T.McMillan to TB 4 for 18 yards (25-J.Parrish; 23-T.Smith).,pass,18.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"(2:01) 73-S.Forsythe reported in as eligible. PENALTY on CAR, Delay of Game, 5 yards, enforced at TB 4 - No Play.",no_play,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"(2:00) (Shotgun) 9-B.Young pass short left to 84-M.Evans for 9 yards, TOUCHDOWN.",pass,9.0,1.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"10-R.Fitzgerald extra point is GOOD, Center-44-J.Jansen, Holder-6-S.Martin.",extra_point,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,10-R.Fitzgerald kicks 64 yards from CAR 35 to TB 1. 44-S.Tucker to TB 22 for 21 yards (87-B.Tremayne; 34-A.Tyus).,kickoff,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(1:51) (Shotgun) 6-B.Mayfield pass deep left to 2-E.Egbuka pushed ob at TB 39 for 17 yards (7-T.Moehrig).,pass,17.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(1:46) (Shotgun) 6-B.Mayfield pass short middle to 2-E.Egbuka to TB 47 for 8 yards (7-T.Moehrig).,pass,8.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(1:23) (No Huddle, Shotgun) 6-B.Mayfield scrambles right end pushed ob at CAR 35 for 18 yards (55-D.Lloyd).",run,18.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(1:13) (Shotgun) 6-B.Mayfield pass incomplete short left to 15-T.Johnson.,pass,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(1:09) (Shotgun) 6-B.Mayfield pass short left to 2-E.Egbuka to CAR 31 for 4 yards (26-C.Smith-Wade). PENALTY on TB-69-C.Mauch, Ineligible Downfield Pass, 5 yards, enforced at CAR 35 - No Play.",no_play,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(1:04) (Shotgun) 6-B.Mayfield sacked at CAR 46 for -6 yards (33-T.Dodson).,pass,-6.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,,,Timeout #1 by CAR at 00:53.,no_play,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(:53) (Shotgun) 6-B.Mayfield pass deep left to 17-T.Hurst ran ob at CAR 25 for 21 yards (24-W.Lee).,pass,21.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(:48) (Shotgun) 6-B.Mayfield pass short left to 17-T.Hurst pushed ob at CAR 16 for 9 yards (24-W.Lee).,pass,9.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(:44) (Shotgun) 6-B.Mayfield pass incomplete short left to 88-C.Otton.,pass,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(:40) 7-B.Irving right tackle to CAR 15 for 1 yard (2-M.Jackson).,run,1.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,,,Timeout #1 by TB at 00:34.,no_play,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(:34) (Shotgun) 6-B.Mayfield pass incomplete short right.,pass,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(:28) (Shotgun) 6-B.Mayfield pass short left to 2-E.Egbuka to CAR 8 for 7 yards (24-W.Lee).,pass,7.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,,,Timeout #2 by TB at 00:23.,no_play,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(:23) (Shotgun) 6-B.Mayfield pass short middle to 2-E.Egbuka for 8 yards, TOUCHDOWN.",pass,8.0,1.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"4-C.McLaughlin extra point is GOOD, Center-86-E.Deckers, Holder-9-R.Dixon.",extra_point,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"4-C.McLaughlin kicks 59 yards from TB 35 to CAR 6. 34-A.Tyus to CAR 32 for 26 yards (51-D.Walker; 38-K.Knowles). PENALTY on TB-45-J.Trotter, Illegal Formation, 5 yards, enforced at CAR 32.",kickoff,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(:15) (Shotgun) 9-B.Young pass incomplete short right to 30-C.Hubbard [3-R.Bain].,pass,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(:11) (Shotgun) 9-B.Young pass deep middle to 18-J.Coker pushed ob at TB 3 for 60 yards (45-J.Trotter) [94-C.Kancey].,pass,60.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,,,END QUARTER 2,,,
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,10-R.Fitzgerald kicks 62 yards from CAR 35 to TB 3. 44-S.Tucker to TB 31 for 28 yards (34-A.Tyus; 39-N.Hampton).,kickoff,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(14:55) 7-B.Irving right guard for 69 yards, TOUCHDOWN.",run,69.0,1.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"4-C.McLaughlin extra point is GOOD, Center-86-E.Deckers, Holder-9-R.Dixon.",extra_point,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,4-C.McLaughlin kicks 59 yards from TB 35 to CAR 6. 34-A.Tyus to CAR 28 for 22 yards (38-K.Knowles; 84-B.Sharp).,kickoff,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(14:39) 30-C.Hubbard left end to CAR 26 for -2 yards (45-J.Trotter).,run,-2.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(14:01) (Shotgun) 9-B.Young pass incomplete short left to 84-M.Evans [0-Y.Diaby].,pass,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"(13:58) (Shotgun) 9-B.Young pass short left to 18-J.Coker to CAR 37 for 11 yards (3-R.Bain) [0-Y.Diaby]. PENALTY on TB-0-Y.Diaby, Defensive Offside, 5 yards, enforced at CAR 26 - No Play.",no_play,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(13:33) (Shotgun) 9-B.Young pass deep right to 18-J.Coker to TB 24 for 45 yards (27-Z.McCollum).,pass,45.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"(12:52) (No Huddle) 30-C.Hubbard up the middle to TB 19 for 5 yards (34-A.Anzalone). PENALTY on CAR, Illegal Shift, 5 yards, enforced at TB 24 - No Play.",no_play,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(12:31) (Shotgun) 9-B.Young pass short left to 4-T.McMillan to TB 14 for 15 yards (23-T.Smith; 52-C.Rozeboom).,pass,15.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(11:55) (Shotgun) 9-B.Young pass short middle to 30-C.Hubbard to TB 11 for 3 yards (91-A.Robinson).,pass,3.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(11:15) (Shotgun) 9-B.Young pass short middle to 30-C.Hubbard to TB 7 for 4 yards (52-C.Rozeboom).,pass,4.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(10:35) (Shotgun) 30-C.Hubbard right tackle to TB 5 for 2 yards (34-A.Anzalone; 94-C.Kancey).,run,2.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(9:37) 67-C.Bullock and 73-S.Forsythe reported in as eligible. 30-C.Hubbard right guard to TB 3 for 2 yards (98-A.Nelson; 52-C.Rozeboom).,run,2.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(8:50) 23-T.Etienne up the middle to TB 2 for 1 yard (50-V.Vea; 23-T.Smith).,run,1.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"(8:11) 73-S.Forsythe reported in as eligible. 30-C.Hubbard right tackle for 2 yards, TOUCHDOWN.",run,2.0,1.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"10-R.Fitzgerald extra point is GOOD, Center-44-J.Jansen, Holder-6-S.Martin.",extra_point,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,10-R.Fitzgerald kicks 60 yards from CAR 35 to TB 5. 44-S.Tucker to TB 26 for 21 yards (87-B.Tremayne).,kickoff,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(8:00) (Shotgun) 7-B.Irving right tackle to TB 35 for 9 yards (20-Z.Wheatley).,run,9.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(7:18) 7-B.Irving right guard to TB 37 for 2 yards (5-J.Phillips).,run,2.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(6:38) 6-B.Mayfield pass deep left intended for 14-C.Godwin INTERCEPTED by 20-Z.Wheatley at CAR 39. 20-Z.Wheatley to TB 33 for 28 yards (17-T.Hurst). PENALTY on CAR-5-J.Phillips, Illegal Blindside Block, 15 yards, enforced at TB 33.",pass,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(6:27) 30-C.Hubbard left guard to TB 45 for 3 yards (97-A.Muhammad).,run,3.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(5:52) 30-C.Hubbard up the middle to TB 30 for 15 yards (45-J.Trotter).,run,15.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"(5:20) 9-B.Young pass short right to 4-T.McMillan to TB 21 for 9 yards (25-J.Parrish). FUMBLES (25-J.Parrish), recovered by CAR-18-J.Coker at TB 22. 18-J.Coker pushed ob at TB 17 for 5 yards (5-I.Melifonwu).",pass,8.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(4:45) (Shotgun) 30-C.Hubbard up the middle to TB 15 for 2 yards (45-J.Trotter; 92-E.Simmons).,run,2.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"(4:00) (Shotgun) 9-B.Young pass short left to 18-J.Coker for 15 yards, TOUCHDOWN.",pass,15.0,1.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"10-R.Fitzgerald extra point is GOOD, Center-44-J.Jansen, Holder-6-S.Martin.",extra_point,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,10-R.Fitzgerald kicks 61 yards from CAR 35 to TB 4. 44-S.Tucker to TB 26 for 22 yards (36-M.DeWalt; 46-J.Kuwatch).,kickoff,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(3:49) (Shotgun) PENALTY on TB-67-L.Goedeke, False Start, 5 yards, enforced at TB 26 - No Play.",no_play,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(3:49) (Shotgun) 6-B.Mayfield pass incomplete short middle to 88-C.Otton.,pass,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(3:44) (Shotgun) 6-B.Mayfield pass short right to 14-C.Godwin to TB 24 for 3 yards (20-Z.Wheatley).,pass,3.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(3:06) (Shotgun) 6-B.Mayfield pass incomplete short right to 17-T.Hurst.,pass,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(3:01) 9-R.Dixon punts 44 yards to CAR 32, Center-86-E.Deckers. 23-T.Etienne MUFFS catch, RECOVERED by TB-38-K.Knowles at CAR 30.",punt,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(2:52) (Shotgun) 6-B.Mayfield pass incomplete short middle to 2-E.Egbuka (52-T.Gipson).,pass,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(2:47) (Shotgun) 6-B.Mayfield pass short right to 1-K.Gainwell to CAR 22 for 8 yards (33-T.Dodson).,pass,8.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(2:25) (No Huddle, Shotgun) 7-B.Irving up the middle to CAR 20 for 2 yards (95-D.Brown; 98-T.Wharton).",run,2.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(1:47) (Shotgun) 6-B.Mayfield pass short left to 7-B.Irving to CAR 16 for 4 yards (52-T.Gipson).,pass,4.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(1:04) (Shotgun) 7-B.Irving up the middle to CAR 11 for 5 yards (33-T.Dodson).,run,5.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(:41) (No Huddle) 7-B.Irving left tackle to CAR 8 for 3 yards (98-T.Wharton; 24-W.Lee).,run,3.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(:07) 7-B.Irving right end for 8 yards, TOUCHDOWN.",run,8.0,1.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,TWO-POINT CONVERSION ATTEMPT. 6-B.Mayfield pass to 88-C.Otton is incomplete. ATTEMPT FAILS.,pass,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"4-C.McLaughlin kicks 64 yards from TB 35 to CAR 1. 23-T.Etienne pushed ob at CAR 30 for 29 yards (29-M.Killebrew). PENALTY on CAR-84-M.Evans, Illegal Block Above the Waist, 10 yards, enforced at CAR 29.",kickoff,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,END QUARTER 3,,,
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(15:00) 9-B.Young pass incomplete deep middle to 18-J.Coker.,pass,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(14:54) (Shotgun) 30-C.Hubbard right tackle to TB 10 for 71 yards (25-J.Parrish).,run,71.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(14:03) 23-T.Etienne right guard to TB 14 for -4 yards (45-J.Trotter).,run,-4.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(13:27) (Shotgun) 9-B.Young pass short right to 82-T.Tremble to TB 9 for 5 yards (27-Z.McCollum).,pass,5.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"(12:46) (Shotgun) 9-B.Young pass incomplete short right to 88-D.Waller. PENALTY on TB-34-A.Anzalone, Defensive Pass Interference, 8 yards, enforced at TB 9 - No Play.",no_play,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"(12:42) 73-S.Forsythe reported in as eligible. 30-C.Hubbard left tackle for 1 yard, TOUCHDOWN.",run,1.0,1.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"10-R.Fitzgerald extra point is GOOD, Center-44-J.Jansen, Holder-6-S.Martin.",extra_point,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,10-R.Fitzgerald kicks 65 yards from CAR 35 to TB 0. 44-S.Tucker pushed ob at TB 35 for 35 yards (34-A.Tyus).,kickoff,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(12:32) (Shotgun) 6-B.Mayfield sacked at TB 26 for -9 yards (98-T.Wharton).,pass,-9.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(12:09) (No Huddle, Shotgun) 6-B.Mayfield pass short right to 88-C.Otton to TB 40 for 14 yards (2-M.Jackson).",pass,14.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(11:43) (No Huddle, Shotgun) 6-B.Mayfield pass incomplete short middle to 14-C.Godwin.",pass,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(11:37) (Shotgun) 6-B.Mayfield pass short middle to 14-C.Godwin to TB 48 for 8 yards (26-C.Smith-Wade).,pass,8.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(11:14) (No Huddle, Shotgun) 6-B.Mayfield pass short middle to 84-B.Sharp to CAR 43 for 9 yards (26-C.Smith-Wade; 55-D.Lloyd).",pass,9.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(10:49) (No Huddle, Shotgun) 6-B.Mayfield pass short right to 1-K.Gainwell to CAR 41 for 2 yards (7-T.Moehrig).",pass,2.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(10:20) (No Huddle, Shotgun) 6-B.Mayfield pass short right to 15-T.Johnson to CAR 18 for 23 yards (20-Z.Wheatley; 94-A.Hall).",pass,23.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(9:53) (No Huddle, Shotgun) 6-B.Mayfield pass short right to 84-B.Sharp to CAR 4 for 14 yards (7-T.Moehrig).",pass,14.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(9:25) (No Huddle, Shotgun) 7-B.Irving right tackle to CAR 1 for 3 yards (20-Z.Wheatley; 24-W.Lee). FUMBLES (20-Z.Wheatley), touched at CAR 2, recovered by TB-88-C.Otton at CAR 2.",run,2.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(8:39) (Shotgun) 6-B.Mayfield pass short middle intended for 14-C.Godwin INTERCEPTED by 33-T.Dodson at CAR 1. 33-T.Dodson to CAR 21 for 20 yards (6-B.Mayfield).,pass,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(8:32) 30-C.Hubbard right tackle to CAR 25 for 4 yards (95-E.Roberts).,run,4.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(7:51) 9-B.Young pass short right to 84-M.Evans ran ob at CAR 32 for 7 yards (27-Z.McCollum).,pass,7.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(7:12) 30-C.Hubbard up the middle to CAR 34 for 2 yards (56-R.Nunez-Roches; 92-E.Simmons).,run,2.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(6:27) 9-B.Young pass short right to 4-T.McMillan to CAR 41 for 7 yards (27-Z.McCollum).,pass,7.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,(5:45) 73-S.Forsythe reported in as eligible. 30-C.Hubbard left tackle to CAR 40 for -1 yards (25-J.Parrish).,run,-1.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,CAR,TB,"(4:48) 6-S.Martin punts 55 yards to TB 5, Center-44-J.Jansen, downed by CAR-22-L.Ransom.",punt,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(4:36) (Shotgun) 6-B.Mayfield pass short right to 88-C.Otton to TB 11 for 6 yards (24-W.Lee). FUMBLES (24-W.Lee), and recovers at TB 12.",pass,7.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(4:12) (No Huddle, Shotgun) PENALTY on TB-67-L.Goedeke, False Start, 5 yards, enforced at TB 12 - No Play.",no_play,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(4:12) (Shotgun) 6-B.Mayfield pass short right to 7-B.Irving to TB 16 for 9 yards (33-T.Dodson).,pass,9.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(3:47) (No Huddle, Shotgun) 6-B.Mayfield pass short left to 14-C.Godwin to TB 22 for 6 yards (55-D.Lloyd).",pass,6.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(3:27) (No Huddle, Shotgun) 6-B.Mayfield pass short right to 88-C.Otton pushed ob at TB 30 for 8 yards (26-C.Smith-Wade).",pass,8.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(3:19) (Shotgun) 6-B.Mayfield sacked at TB 22 for -8 yards (98-T.Wharton).,pass,-8.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(2:48) (No Huddle, Shotgun) 6-B.Mayfield pass incomplete short left to 84-B.Sharp.",pass,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(2:43) (Shotgun) 6-B.Mayfield pass short left to 84-B.Sharp to TB 35 for 13 yards (55-D.Lloyd).,pass,13.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(2:09) (No Huddle, Shotgun) 6-B.Mayfield pass short middle to 14-C.Godwin to CAR 49 for 16 yards (20-Z.Wheatley).",pass,16.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(2:00) (Shotgun) 6-B.Mayfield pass incomplete deep middle to 88-C.Otton (33-T.Dodson).,pass,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(1:54) (Shotgun) 6-B.Mayfield pass short right to 88-C.Otton to CAR 44 for 5 yards (33-T.Dodson).,pass,5.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(1:36) (No Huddle, Shotgun) 6-B.Mayfield pass short right to 2-E.Egbuka to CAR 36 for 8 yards (33-T.Dodson).",pass,8.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,,,Timeout #1 by CAR at 01:14.,no_play,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(1:14) (Shotgun) 6-B.Mayfield pass incomplete deep right to 2-E.Egbuka.,pass,0.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(1:08) (Shotgun) 6-B.Mayfield sacked at CAR 48 for -12 yards (52-T.Gipson).,pass,-12.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(:30) (No Huddle, Shotgun) 6-B.Mayfield pass deep right to 17-T.Hurst pushed ob at CAR 32 for 16 yards (24-W.Lee).",pass,16.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(:24) (Shotgun) 6-B.Mayfield pass short right to 2-E.Egbuka to CAR 25 for 7 yards (54-B.Martin-Scott).,pass,7.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(:03) (No Huddle, Shotgun) 6-B.Mayfield pass short middle to 44-S.Tucker to CAR 16 for 9 yards (54-B.Martin-Scott).",pass,9.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,END GAME,,,
 2026_12_CHI_DET,12,2026-11-26,Thursday,,,GAME,,,
 2026_12_CHI_DET,12,2026-11-26,Thursday,DET,CHI,8-C.Santos kicks 62 yards from CHI 35 to DET 3. 86-D.Carter to DET 26 for 23 yards (92-D.Hardy).,kickoff,0.0,0.0
 2026_12_CHI_DET,12,2026-11-26,Thursday,DET,CHI,(14:55) 0-J.Gibbs up the middle to DET 32 for 6 yards (97-J.Lynch; 21-C.Lewis).,run,6.0,0.0
