@@ -28611,7 +28611,7 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_12_ATL_MIN,12,2026-11-29,Sunday,ATL,MIN,(8:05) (Shotgun) 9-M.Penix pass deep right to 5-D.London to ATL 46 for 22 yards (7-B.Murphy).,pass,22.0,0.0
 2026_12_ATL_MIN,12,2026-11-29,Sunday,ATL,MIN,(7:25) 7-B.Robinson left end to ATL 46 for no gain (44-J.Metellus).,run,0.0,0.0
 2026_12_ATL_MIN,12,2026-11-29,Sunday,ATL,MIN,(6:49) 9-M.Penix pass short left to 7-B.Robinson to MIN 45 for 9 yards (44-J.Metellus).,pass,9.0,0.0
-2026_12_ATL_MIN,12,2026-11-29,Sunday,ATL,MIN,(6:08) 9-M.Penix up the middle to MIN 42 for 3 yards (50-L.Rodriguez).,run,3.0,0.0
+2026_12_ATL_MIN,12,2026-11-29,Sunday,ATL,MIN,(6:08) 9-M.Penix up the middle to MIN 42 for 3 yards (0-I.Pace).,run,3.0,0.0
 2026_12_ATL_MIN,12,2026-11-29,Sunday,ATL,MIN,(5:39) 9-M.Penix pass incomplete short left to 5-D.London (23-J.Pierre) [43-A.Van Ginkel].,pass,0.0,0.0
 2026_12_ATL_MIN,12,2026-11-29,Sunday,ATL,MIN,(5:34) 9-M.Penix sacked at 50 for -8 yards (43-A.Van Ginkel).,pass,-8.0,0.0
 2026_12_ATL_MIN,12,2026-11-29,Sunday,ATL,MIN,"(4:45) (Shotgun) PENALTY on ATL, Delay of Game, 5 yards, enforced at 50 - No Play.",no_play,0.0,0.0
@@ -28816,7 +28816,7 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_12_BAL_HOU,12,2026-11-29,Sunday,HOU,BAL,"(6:52) (Shotgun) 7-C.Stroud pass deep left to 12-N.Collins to HOU 47 for 31 yards (27-T.Tampa) [14-K.Hamilton]. Penalty on BAL-27-T.Tampa, Defensive Pass Interference, declined.",pass,31.0,0.0
 2026_12_BAL_HOU,12,2026-11-29,Sunday,HOU,BAL,(6:39) (Shotgun) 7-C.Stroud pass short right to 19-X.Hutchinson to BAL 42 for 11 yards (24-M.Starks; 15-M.Green).,pass,11.0,0.0
 2026_12_BAL_HOU,12,2026-11-29,Sunday,HOU,BAL,(5:58) (Shotgun) 32-D.Montgomery right tackle to BAL 38 for 4 yards (36-R.Jenkins).,run,4.0,0.0
-2026_12_BAL_HOU,12,2026-11-29,Sunday,HOU,BAL,(5:13) (Shotgun) 7-C.Stroud pass incomplete short right to 19-X.Hutchinson.,pass,0.0,0.0
+2026_12_BAL_HOU,12,2026-11-29,Sunday,HOU,BAL,(5:13) (Shotgun) 7-C.Stroud pass incomplete short right to 19-X.Hutchinson (14-K.Hamilton).,pass,0.0,0.0
 2026_12_BAL_HOU,12,2026-11-29,Sunday,,,Timeout #1 by HOU at 05:07.,no_play,0.0,0.0
 2026_12_BAL_HOU,12,2026-11-29,Sunday,HOU,BAL,(5:07) (Shotgun) 7-C.Stroud sacked at BAL 39 for -1 yards (sack split by 15-M.Green and 0-R.Smith).,pass,-1.0,0.0
 2026_12_BAL_HOU,12,2026-11-29,Sunday,,,Timeout #2 by HOU at 04:35.,no_play,0.0,0.0
@@ -28989,7 +28989,7 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(2:43) (Shotgun) 6-B.Mayfield pass short left to 84-B.Sharp to TB 35 for 13 yards (55-D.Lloyd).,pass,13.0,0.0
 2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(2:09) (No Huddle, Shotgun) 6-B.Mayfield pass short middle to 14-C.Godwin to CAR 49 for 16 yards (20-Z.Wheatley).",pass,16.0,0.0
 2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(2:00) (Shotgun) 6-B.Mayfield pass incomplete deep middle to 88-C.Otton (33-T.Dodson).,pass,0.0,0.0
-2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(1:54) (Shotgun) 6-B.Mayfield pass short right to 88-C.Otton to CAR 44 for 5 yards (33-T.Dodson).,pass,5.0,0.0
+2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(1:55) (Shotgun) 6-B.Mayfield pass short right to 88-C.Otton to CAR 44 for 5 yards (33-T.Dodson).,pass,5.0,0.0
 2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,"(1:36) (No Huddle, Shotgun) 6-B.Mayfield pass short right to 2-E.Egbuka to CAR 36 for 8 yards (33-T.Dodson).",pass,8.0,0.0
 2026_12_CAR_TB,12,2026-11-30,Monday,,,Timeout #1 by CAR at 01:14.,no_play,0.0,0.0
 2026_12_CAR_TB,12,2026-11-30,Monday,TB,CAR,(1:14) (Shotgun) 6-B.Mayfield pass incomplete deep right to 2-E.Egbuka.,pass,0.0,0.0
@@ -29197,7 +29197,7 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_12_DEN_PIT,12,2026-11-27,Friday,PIT,DEN,3-W.Lutz kicks 61 yards from DEN 35 to PIT 4. 84-M.Hurleman to PIT 26 for 22 yards (31-K.Abrams-Draine; 34-J.Skinner).,kickoff,0.0,0.0
 2026_12_DEN_PIT,12,2026-11-27,Friday,PIT,DEN,(14:54) 30-J.Warren left guard to PIT 28 for 2 yards (99-Z.Allen; 93-D.Jones).,run,2.0,0.0
 2026_12_DEN_PIT,12,2026-11-27,Friday,PIT,DEN,(14:18) (Shotgun) 2-M.Rudolph pass short left to 4-D.Metcalf to PIT 33 for 5 yards (9-T.Hufanga; 49-A.Singleton).,pass,5.0,0.0
-2026_12_DEN_PIT,12,2026-11-27,Friday,PIT,DEN,(13:54) (No Huddle) 30-J.Warren up the middle to PIT 39 for 6 yards (9-T.Hufanga; 99-Z.Allen).,run,6.0,0.0
+2026_12_DEN_PIT,12,2026-11-27,Friday,PIT,DEN,"(13:54) (No Huddle, Shotgun) 30-J.Warren up the middle to PIT 39 for 6 yards (9-T.Hufanga; 99-Z.Allen).",run,6.0,0.0
 2026_12_DEN_PIT,12,2026-11-27,Friday,PIT,DEN,(13:22) 30-J.Warren left end to PIT 43 for 4 yards (49-A.Singleton; 99-Z.Allen).,run,4.0,0.0
 2026_12_DEN_PIT,12,2026-11-27,Friday,PIT,DEN,(12:41) 13-R.Dowdle left tackle to 50 for 7 yards (9-T.Hufanga; 98-T.Onyedim).,run,7.0,0.0
 2026_12_DEN_PIT,12,2026-11-27,Friday,PIT,DEN,(12:05) 13-R.Dowdle left tackle to DEN 46 for 4 yards (49-A.Singleton; 94-J.Jackson).,run,4.0,0.0
@@ -29617,7 +29617,7 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_12_KC_BUF,12,2026-11-26,Thursday,BUF,KC,(7:06) 4-J.Cook up the middle to KC 16 for no gain (92-K.Tonga).,run,0.0,0.0
 2026_12_KC_BUF,12,2026-11-26,Thursday,BUF,KC,(6:29) 17-J.Allen left guard to KC 14 for 2 yards (32-N.Bolton).,run,2.0,0.0
 2026_12_KC_BUF,12,2026-11-26,Thursday,BUF,KC,(5:48) (Shotgun) 17-J.Allen pass short right intended for 10-K.Shakir INTERCEPTED by 20-N.Williams at KC 13. 20-N.Williams to KC 20 for 7 yards (86-D.Kincaid).,pass,0.0,0.0
-2026_12_KC_BUF,12,2026-11-26,Thursday,KC,BUF,(5:40) (Shotgun) 64-H.Nourzad reported in as eligible. 10-E.Johnson up the middle to KC 27 for 7 yards (15-G.Rousseau; 42-D.Williams).,run,7.0,0.0
+2026_12_KC_BUF,12,2026-11-26,Thursday,KC,BUF,(5:40) 64-H.Nourzad reported in as eligible. 10-E.Johnson up the middle to KC 27 for 7 yards (15-G.Rousseau; 42-D.Williams).,run,7.0,0.0
 2026_12_KC_BUF,12,2026-11-26,Thursday,KC,BUF,"(5:04) 10-E.Johnson up the middle to KC 27 for no gain (96-D.Walker; 99-T.Parker). PENALTY on KC-76-K.Suamataia, Unnecessary Roughness, 13 yards, enforced at KC 27.",run,0.0,0.0
 2026_12_KC_BUF,12,2026-11-26,Thursday,KC,BUF,(4:40) (Shotgun) 15-P.Mahomes sacked at KC 7 for -7 yards (15-G.Rousseau).,pass,-7.0,0.0
 2026_12_KC_BUF,12,2026-11-26,Thursday,KC,BUF,"(3:59) 14-M.Araiza punts 60 yards to BUF 33, Center-41-J.Winchester, downed by KC-41-J.Winchester.",punt,0.0,0.0
@@ -29635,7 +29635,7 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_12_KC_BUF,12,2026-11-26,Thursday,BUF,KC,"(12:24) (Shotgun) 17-J.Allen right tackle to KC 20 for 6 yards (97-A.Gillotte; 27-C.Conner). PENALTY on BUF-88-D.Knox, Offensive Holding, 10 yards, enforced at KC 26 - No Play.",no_play,0.0,0.0
 2026_12_KC_BUF,12,2026-11-26,Thursday,BUF,KC,(12:07) (Shotgun) 17-J.Allen pass incomplete short middle to 2-D.Moore.,pass,0.0,0.0
 2026_12_KC_BUF,12,2026-11-26,Thursday,BUF,KC,"(12:03) 16-T.Bass 54 yard field goal is GOOD, Center-69-R.Ferguson, Holder-39-T.Doman. ** Injury Update: KC-92-K.Tonga has returned to the game.",field_goal,0.0,0.0
-2026_12_KC_BUF,12,2026-11-26,Thursday,KC,BUF,39-T.Doman kicks 56 yards from BUF 35 to KC 9. 35-N.Carter to KC 36 for 27 yards (55-M.Hoecht).,kickoff,0.0,0.0
+2026_12_KC_BUF,12,2026-11-26,Thursday,KC,BUF,39-T.Doman kicks 56 yards from BUF 35 to KC 9. 35-N.Carter to KC 36 for 27 yards (55-M.Hoecht; 28-S.Franklin).,kickoff,0.0,0.0
 2026_12_KC_BUF,12,2026-11-26,Thursday,KC,BUF,(11:51) 15-P.Mahomes pass incomplete short right to 1-X.Worthy [21-D.Igbinosun].,pass,0.0,0.0
 2026_12_KC_BUF,12,2026-11-26,Thursday,KC,BUF,(11:46) (Shotgun) 15-P.Mahomes pass short right to 10-E.Johnson pushed ob at KC 48 for 12 yards (24-C.Bishop).,pass,12.0,0.0
 2026_12_KC_BUF,12,2026-11-26,Thursday,KC,BUF,(11:23) 10-E.Johnson right tackle to BUF 47 for 5 yards (8-T.Bernard).,run,5.0,0.0
@@ -29645,10 +29645,10 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_12_KC_BUF,12,2026-11-26,Thursday,KC,BUF,(8:50) (Shotgun) 10-E.Johnson left tackle to BUF 36 for 2 yards (94-L.Jackson; 8-T.Bernard).,run,2.0,0.0
 2026_12_KC_BUF,12,2026-11-26,Thursday,KC,BUF,(8:13) 15-P.Mahomes pass short right to 83-N.Gray ran ob at BUF 17 for 19 yards (37-J.Hancock).,pass,19.0,0.0
 2026_12_KC_BUF,12,2026-11-26,Thursday,KC,BUF,(7:37) (Shotgun) 15-P.Mahomes pass incomplete deep middle to 87-T.Kelce.,pass,0.0,0.0
-2026_12_KC_BUF,12,2026-11-26,Thursday,KC,BUF,"(7:31) (Shotgun) 10-E.Johnson left tackle to BUF 7 for 10 yards (99-T.Parker). PENALTY on KC-64-H.Nourzad, Offensive Holding, 10 yards, enforced at BUF 17 - No Play.",no_play,0.0,0.0
+2026_12_KC_BUF,12,2026-11-26,Thursday,KC,BUF,"(7:31) (Shotgun) 10-E.Johnson left tackle to BUF 12 for 5 yards (99-T.Parker). PENALTY on KC-64-H.Nourzad, Offensive Holding, 10 yards, enforced at BUF 17 - No Play.",no_play,0.0,0.0
 2026_12_KC_BUF,12,2026-11-26,Thursday,KC,BUF,"(6:55) (Shotgun) PENALTY on KC-74-F.Johnson, False Start, 5 yards, enforced at BUF 27 - No Play.",no_play,0.0,0.0
 2026_12_KC_BUF,12,2026-11-26,Thursday,KC,BUF,"(6:55) (Shotgun) 15-P.Mahomes pass incomplete short right. Penalty on KC-52-C.Humphrey, Ineligible Downfield Pass, declined.",pass,0.0,0.0
-2026_12_KC_BUF,12,2026-11-26,Thursday,KC,BUF,(6:48) (Shotgun) 15-P.Mahomes pass short left to 10-E.Johnson to BUF 28 for 4 yards (24-C.Bishop).,pass,4.0,0.0
+2026_12_KC_BUF,12,2026-11-26,Thursday,KC,BUF,(6:49) (Shotgun) 15-P.Mahomes pass short left to 10-E.Johnson to BUF 28 for 4 yards (24-C.Bishop).,pass,4.0,0.0
 2026_12_KC_BUF,12,2026-11-26,Thursday,KC,BUF,"(6:01) 7-H.Butker 46 yard field goal is No Good, Wide Right, Center-41-J.Winchester, Holder-14-M.Araiza.",field_goal,0.0,0.0
 2026_12_KC_BUF,12,2026-11-26,Thursday,BUF,KC,(5:56) (Shotgun) 4-J.Cook left guard to BUF 39 for 3 yards (23-D.Tranquill).,run,3.0,0.0
 2026_12_KC_BUF,12,2026-11-26,Thursday,BUF,KC,(5:21) 4-J.Cook right guard to BUF 44 for 5 yards (91-F.Anudike-Uzomah; 17-A.Gilman).,run,5.0,0.0
@@ -29842,7 +29842,7 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_12_LV_CLE,12,2026-11-29,Sunday,LV,CLE,(:31) 15-F.Mendoza kneels to LV 39 for -1 yards.,qb_kneel,-1.0,0.0
 2026_12_LV_CLE,12,2026-11-29,Sunday,LV,CLE,END GAME,,,
 2026_12_NE_LAC,12,2026-11-29,Sunday,,,GAME,,,
-2026_12_NE_LAC,12,2026-11-29,Sunday,LAC,NE,8-A.Borregales kicks 57 yards from NE 35 to LAC 8. 84-K.Lambert-Smith to LAC 29 for 21 yards (54-D.Muasau).,kickoff,0.0,0.0
+2026_12_NE_LAC,12,2026-11-29,Sunday,LAC,NE,8-A.Borregales kicks 57 yards from NE 35 to LAC 8. 84-K.Lambert-Smith to LAC 29 for 21 yards (54-D.Muasau; 49-E.Hunter).,kickoff,0.0,0.0
 2026_12_NE_LAC,12,2026-11-29,Sunday,LAC,NE,(14:54) 8-O.Hampton right guard to LAC 33 for 4 yards (91-E.Ponder; 31-K.Byard).,run,4.0,0.0
 2026_12_NE_LAC,12,2026-11-29,Sunday,LAC,NE,"(14:14) PENALTY on LAC-86-O.Gadsden, False Start, 5 yards, enforced at LAC 33 - No Play.",no_play,0.0,0.0
 2026_12_NE_LAC,12,2026-11-29,Sunday,LAC,NE,(13:51) 7-D.Uiagalelei pass incomplete deep right to 15-L.McConkey (25-M.Jones).,pass,0.0,0.0
@@ -29867,7 +29867,7 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_12_NE_LAC,12,2026-11-29,Sunday,LAC,NE,(6:47) (Shotgun) 12-D.Davis left end to LAC 49 for -3 yards (0-C.Gonzalez).,run,-3.0,0.0
 2026_12_NE_LAC,12,2026-11-29,Sunday,LAC,NE,(6:07) (Shotgun) 7-D.Uiagalelei pass short middle to 9-T.Harris to NE 48 for 3 yards (53-C.Elliss).,pass,3.0,0.0
 2026_12_NE_LAC,12,2026-11-29,Sunday,LAC,NE,(5:22) (Shotgun) 7-D.Uiagalelei pass short left to 15-L.McConkey to NE 32 for 16 yards (31-K.Byard).,pass,16.0,0.0
-2026_12_NE_LAC,12,2026-11-29,Sunday,LAC,NE,(4:41) (Shotgun) 8-O.Hampton left end to NE 28 for 4 yards (5-Dr.Jones).,run,4.0,0.0
+2026_12_NE_LAC,12,2026-11-29,Sunday,LAC,NE,(4:41) (Shotgun) 8-O.Hampton left end to NE 28 for 4 yards (5-Dr.Jones; 31-K.Byard).,run,4.0,0.0
 2026_12_NE_LAC,12,2026-11-29,Sunday,LAC,NE,(4:02) 8-O.Hampton right end pushed ob at NE 4 for 24 yards (0-C.Gonzalez).,run,24.0,0.0
 2026_12_NE_LAC,12,2026-11-29,Sunday,LAC,NE,"(3:28) 8-O.Hampton up the middle for 4 yards, TOUCHDOWN.",run,4.0,1.0
 2026_12_NE_LAC,12,2026-11-29,Sunday,LAC,NE,"11-C.Dicker extra point is GOOD, Center-47-J.Harris, Holder-16-J.Scott.",extra_point,0.0,0.0
@@ -30418,7 +30418,7 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_12_NYJ_MIA,12,2026-11-29,Sunday,MIA,NYJ,(4:58) 0-O.Gordon up the middle to NYJ 30 for 12 yards (6-D.Belton; 21-B.Stephens).,run,12.0,0.0
 2026_12_NYJ_MIA,12,2026-11-29,Sunday,MIA,NYJ,(4:12) 62-J.Kingston reported in as eligible. 0-O.Gordon up the middle to NYJ 27 for 3 yards (95-D.Jackson).,run,3.0,0.0
 2026_12_NYJ_MIA,12,2026-11-29,Sunday,MIA,NYJ,(3:30) (Shotgun) 14-K.McCord pass short right to 85-G.Dulcich to NYJ 17 for 10 yards (56-D.Davis).,pass,10.0,0.0
-2026_12_NYJ_MIA,12,2026-11-29,Sunday,MIA,NYJ,(2:49) 0-O.Gordon up the middle to NYJ 16 for 1 yard (52-K.Enagbare; 29-M.Fitzpatrick).,run,1.0,0.0
+2026_12_NYJ_MIA,12,2026-11-29,Sunday,MIA,NYJ,(2:49) 0-O.Gordon up the middle to NYJ 16 for 1 yard (91-J.Briggs; 29-M.Fitzpatrick).,run,1.0,0.0
 2026_12_NYJ_MIA,12,2026-11-29,Sunday,MIA,NYJ,(2:09) 14-K.McCord pass short left to 21-K.Coleman to NYJ 16 for no gain (6-D.Belton).,pass,0.0,0.0
 2026_12_NYJ_MIA,12,2026-11-29,Sunday,MIA,NYJ,(2:00) (Shotgun) 14-K.McCord pass incomplete short left to 7-C.Douglas (21-B.Stephens).,pass,0.0,0.0
 2026_12_NYJ_MIA,12,2026-11-29,Sunday,MIA,NYJ,"(1:55) 38-D.Carlson 35 yard field goal is GOOD, Center-46-T.Addington, Holder-31-J.Browning.",field_goal,0.0,0.0
@@ -31087,7 +31087,7 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_12_WAS_ARI,12,2026-11-29,Sunday,ARI,WAS,(8:58) 22-T.Allgeier left tackle to ARI 40 for 2 yards (92-D.Armstrong; 25-N.Cross).,run,2.0,0.0
 2026_12_WAS_ARI,12,2026-11-29,Sunday,ARI,WAS,(8:17) (Shotgun) 9-J.Johnson pass short right intended for 85-T.McBride INTERCEPTED by 39-J.Reaves (4-F.Luvu) at ARI 49. 39-J.Reaves to ARI 33 for 16 yards (72-H.Froholdt).,pass,0.0,0.0
 2026_12_WAS_ARI,12,2026-11-29,Sunday,WAS,ARI,(8:06) 5-J.Daniels pass short right to 14-A.Williams to ARI 18 for 15 yards (31-W.Williams).,pass,15.0,0.0
-2026_12_WAS_ARI,12,2026-11-29,Sunday,WAS,ARI,(7:29) 22-J.Croskey-Merritt up the middle to ARI 13 for 5 yards (3-B.Baker).,run,5.0,0.0
+2026_12_WAS_ARI,12,2026-11-29,Sunday,WAS,ARI,(7:29) (Shotgun) 22-J.Croskey-Merritt up the middle to ARI 13 for 5 yards (3-B.Baker).,run,5.0,0.0
 2026_12_WAS_ARI,12,2026-11-29,Sunday,WAS,ARI,(6:53) 5-J.Daniels pass short right to 85-C.Okonkwo to ARI 12 for 1 yard (29-D.Burke; 91-L.Collier).,pass,1.0,0.0
 2026_12_WAS_ARI,12,2026-11-29,Sunday,WAS,ARI,(6:12) (Shotgun) 5-J.Daniels pass short left intended for 13-T.Burks INTERCEPTED by 1-Ma.Wilson (16-M.Melton) at ARI 10. 1-Ma.Wilson to ARI 12 for 2 yards (63-L.Patrick). WAS-13-T.Burks was injured during the play.,pass,0.0,0.0
 2026_12_WAS_ARI,12,2026-11-29,Sunday,ARI,WAS,(6:05) 22-T.Allgeier right end to ARI 12 for no gain (90-C.Omenihu; 4-F.Luvu).,run,0.0,0.0
@@ -31100,7 +31100,7 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_12_WAS_ARI,12,2026-11-29,Sunday,ARI,WAS,(1:41) (Shotgun) 9-J.Johnson pass short left to 83-H.Wallace to WAS 42 for 2 yards (52-S.Styles).,pass,2.0,0.0
 2026_12_WAS_ARI,12,2026-11-29,Sunday,ARI,WAS,(:59) (Shotgun) 9-J.Johnson pass short middle intended for 83-H.Wallace INTERCEPTED by 25-N.Cross [92-D.Armstrong] at WAS 37. 25-N.Cross to ARI 46 for 17 yards (78-J.Fryar).,pass,0.0,0.0
 2026_12_WAS_ARI,12,2026-11-29,Sunday,WAS,ARI,(:49) 5-J.Daniels pass incomplete deep left to 22-J.Croskey-Merritt [54-E.Leota].,pass,0.0,0.0
-2026_12_WAS_ARI,12,2026-11-29,Sunday,WAS,ARI,(:39) (Shotgun) 5-J.Daniels pass short left to 3-S.Diggs to ARI 39 for 7 yards (3-B.Baker).,pass,7.0,0.0
+2026_12_WAS_ARI,12,2026-11-29,Sunday,WAS,ARI,(:40) (Shotgun) 5-J.Daniels pass short left to 3-S.Diggs to ARI 39 for 7 yards (3-B.Baker).,pass,7.0,0.0
 2026_12_WAS_ARI,12,2026-11-29,Sunday,WAS,ARI,END QUARTER 1,,,
 2026_12_WAS_ARI,12,2026-11-29,Sunday,WAS,ARI,(15:00) (Shotgun) 1-R.White up the middle to ARI 33 for 6 yards (91-L.Collier).,run,6.0,0.0
 2026_12_WAS_ARI,12,2026-11-29,Sunday,WAS,ARI,(14:26) 22-J.Croskey-Merritt left tackle to ARI 32 for 1 yard (10-J.Sweat; 50-J.Gibbens).,run,1.0,0.0
@@ -31163,7 +31163,7 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_12_WAS_ARI,12,2026-11-29,Sunday,ARI,WAS,(9:01) (Shotgun) 22-T.Allgeier left tackle to WAS 37 for 4 yards (25-N.Cross; 23-T.Amos).,run,4.0,0.0
 2026_12_WAS_ARI,12,2026-11-29,Sunday,ARI,WAS,(8:23) (Shotgun) 22-T.Allgeier up the middle to WAS 34 for 3 yards (4-F.Luvu).,run,3.0,0.0
 2026_12_WAS_ARI,12,2026-11-29,Sunday,ARI,WAS,(7:43) 26-E.Hull right tackle to WAS 34 for no gain (52-S.Styles).,run,0.0,0.0
-2026_12_WAS_ARI,12,2026-11-29,Sunday,ARI,WAS,"(7:04) 9-J.Johnson FUMBLES (Aborted) at WAS 40, RECOVERED by WAS-95-J.Newton at WAS 38.",run,0.0,0.0
+2026_12_WAS_ARI,12,2026-11-29,Sunday,ARI,WAS,"(7:04) (Shotgun) 9-J.Johnson FUMBLES (Aborted) at WAS 40, RECOVERED by WAS-95-J.Newton at WAS 38.",run,0.0,0.0
 2026_12_WAS_ARI,12,2026-11-29,Sunday,WAS,ARI,(7:00) 5-J.Daniels pass short right to 3-S.Diggs to WAS 39 for 1 yard (29-D.Burke).,pass,1.0,0.0
 2026_12_WAS_ARI,12,2026-11-29,Sunday,WAS,ARI,(6:25) (Shotgun) 5-J.Daniels sacked at WAS 33 for -6 yards (10-J.Sweat).,pass,-6.0,0.0
 2026_12_WAS_ARI,12,2026-11-29,Sunday,WAS,ARI,(5:43) (Shotgun) 5-J.Daniels pass short left to 85-C.Okonkwo to WAS 40 for 7 yards (35-K.King; 3-B.Baker).,pass,7.0,0.0
@@ -31207,7 +31207,7 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_12_WAS_ARI,12,2026-11-29,Sunday,ARI,WAS,(6:41) (Shotgun) 15-K.Slovis pass short left to 83-H.Wallace to WAS 45 for 18 yards (39-J.Reaves).,pass,18.0,0.0
 2026_12_WAS_ARI,12,2026-11-29,Sunday,ARI,WAS,"(6:15) (No Huddle, Shotgun) 15-K.Slovis pass short left to 83-H.Wallace pushed ob at WAS 36 for 9 yards (4-F.Luvu). The ball spot was assisted by replay.",pass,9.0,0.0
 2026_12_WAS_ARI,12,2026-11-29,Sunday,ARI,WAS,(5:54) (Shotgun) 22-T.Allgeier left tackle to WAS 30 for 6 yards (20-Q.Martin; 98-O.Oweh).,run,6.0,0.0
-2026_12_WAS_ARI,12,2026-11-29,Sunday,ARI,WAS,"(5:36) (No Huddle, Shotgun) 15-K.Slovis pass short right to 80-S.Fehoko to WAS 21 for 9 yards (25-N.Cross).",pass,9.0,0.0
+2026_12_WAS_ARI,12,2026-11-29,Sunday,ARI,WAS,"(5:36) (No Huddle, Shotgun) 15-K.Slovis pass short right to 80-S.Fehoko to WAS 21 for 9 yards (25-N.Cross) [98-O.Oweh].",pass,9.0,0.0
 2026_12_WAS_ARI,12,2026-11-29,Sunday,ARI,WAS,"(5:14) (No Huddle, Shotgun) 22-T.Allgeier up the middle to WAS 16 for 5 yards (25-N.Cross).",run,5.0,0.0
 2026_12_WAS_ARI,12,2026-11-29,Sunday,ARI,WAS,"(4:52) (No Huddle, Shotgun) 15-K.Slovis pass short left to 7-Z.Jones to WAS 10 for 6 yards (29-R.Douglas).",pass,6.0,0.0
 2026_12_WAS_ARI,12,2026-11-29,Sunday,ARI,WAS,(4:09) (Shotgun) 15-K.Slovis pass incomplete short left to 84-E.Higgins (29-R.Douglas).,pass,0.0,0.0
@@ -31235,3 +31235,168 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_12_WAS_ARI,12,2026-11-29,Sunday,WAS,ARI,(:58) 8-M.Mariota kneels to ARI 30 for -1 yards.,qb_kneel,-1.0,0.0
 2026_12_WAS_ARI,12,2026-11-29,Sunday,WAS,ARI,(:38) 8-M.Mariota kneels to ARI 31 for -1 yards.,qb_kneel,-1.0,0.0
 2026_12_WAS_ARI,12,2026-11-29,Sunday,WAS,ARI,END GAME,,,
+2026_13_KC_LA,13,2026-12-03,Thursday,,,GAME,,,
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,16-J.Karty kicks 62 yards from LA 35 to KC 3. 10-E.Johnson to KC 29 for 26 yards (36-M.Pulley).,kickoff,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(14:53) (Shotgun) 15-P.Mahomes pass short left to 9-K.Walker pushed ob at KC 47 for 18 yards (53-N.Landman).,pass,18.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(14:27) (Shotgun) 15-P.Mahomes pass incomplete deep left to 13-C.Allen (22-T.McDuffie).,pass,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,"(14:23) 9-K.Walker right guard to LA 44 for 9 yards (37-Q.Lake; 3-K.Curl). PENALTY on KC-70-K.Benson, Offensive Holding, 10 yards, enforced at KC 47 - No Play.",no_play,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(13:54) (Shotgun) 15-P.Mahomes pass short middle to 1-X.Worthy to KC 42 for 5 yards (22-T.McDuffie).,pass,5.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(13:19) (Shotgun) 15-P.Mahomes pass incomplete short middle to 87-T.Kelce [0-B.Young].,pass,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,"(13:15) 14-M.Araiza punts 58 yards to end zone, Center-41-J.Winchester, Touchback.",punt,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(13:05) 24-B.Corum left tackle to LA 29 for 9 yards (23-D.Tranquill).,run,9.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(12:30) 24-B.Corum up the middle to LA 33 for 4 yards (32-N.Bolton; 44-C.McDonald).,run,4.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(11:51) 9-M.Stafford pass short right to 84-C.Parkinson to LA 48 for 15 yards (23-D.Tranquill).,pass,15.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,,,Timeout #1 by LA at 11:03.,no_play,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(11:03) 68-D.Quessenberry reported in as eligible. 24-B.Corum right guard to LA 47 for -1 yards (91-F.Anudike-Uzomah).,run,-1.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(10:24) (Shotgun) 24-B.Corum up the middle to KC 48 for 5 yards (23-D.Tranquill).,run,5.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(9:39) (Shotgun) 9-M.Stafford pass short left to 8-T.Atwell pushed ob at KC 37 for 11 yards (30-C.Roland-Wallace).,pass,11.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(9:02) 24-B.Corum left tackle to KC 34 for 3 yards (96-M.Harris).,run,3.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(8:23) 9-M.Stafford pass incomplete deep left to 86-M.Klare.,pass,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(8:16) (Shotgun) 9-M.Stafford sacked at KC 39 for -5 yards (95-C.Jones).,pass,-5.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,"(7:32) 42-E.Evans punts 31 yards to KC 8, Center-49-J.Cardona, downed by LA-48-O.Speights.",punt,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(7:23) (Shotgun) 9-K.Walker right tackle to KC 11 for 3 yards (22-T.McDuffie).,run,3.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(6:48) 15-P.Mahomes pass short right to 9-K.Walker to KC 26 for 15 yards (37-Q.Lake; 90-T.Davis).,pass,15.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(6:09) 15-P.Mahomes pass incomplete deep middle to 1-X.Worthy.,pass,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,"(6:01) PENALTY on KC-87-T.Kelce, False Start, 5 yards, enforced at KC 26 - No Play.",no_play,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,"(6:01) (Shotgun) 15-P.Mahomes pass incomplete deep right to 10-E.Johnson. PENALTY on LA-95-M.Garrett, Defensive Offside, 5 yards, enforced at KC 21 - No Play.",no_play,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(5:55) (Shotgun) 15-P.Mahomes pass short right to 87-T.Kelce to KC 29 for 3 yards (99-A.Donald).,pass,3.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(5:12) (Shotgun) 15-P.Mahomes pass short left to 4-R.Rice to KC 42 for 13 yards (3-K.Curl).,pass,13.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(4:33) (Shotgun) 9-K.Walker right tackle to KC 40 for -2 yards (0-B.Young).,run,-2.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(3:58) (Shotgun) 9-K.Walker up the middle to KC 45 for 5 yards (30-J.Wallace; 91-K.Turner).,run,5.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(3:21) (Shotgun) 15-P.Mahomes pass deep right intended for 87-T.Kelce INTERCEPTED by 5-K.Kinchens at LA 26. 5-K.Kinchens pushed ob at LA 29 for 3 yards (10-E.Johnson).,pass,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(3:11) 24-B.Corum right tackle to LA 31 for 2 yards (23-D.Tranquill; 96-M.Harris).,run,2.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,"(2:52) (No Huddle, Shotgun) 9-M.Stafford pass short middle to 84-C.Parkinson to LA 35 for 4 yards (44-C.McDonald).",pass,4.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,"(2:25) (No Huddle, Shotgun) 9-M.Stafford scrambles up the middle to LA 42 for 7 yards (27-C.Conner).",run,7.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,"(1:57) (No Huddle, Shotgun) 9-M.Stafford pass incomplete deep right to 4-K.Mumpfield. PENALTY on KC-20-N.Williams, Defensive Pass Interference, 33 yards, enforced at LA 42 - No Play.",no_play,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(1:51) (Shotgun) 9-M.Stafford pass incomplete short right to 6-C.Daniels.,pass,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(1:45) (Shotgun) 9-M.Stafford pass short right to 23-K.Williams to KC 24 for 1 yard (30-C.Roland-Wallace).,pass,1.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(1:01) (Shotgun) 9-M.Stafford pass incomplete short right to 14-X.Smith.,pass,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,"(:58) 19-B.McManus 43 yard field goal is No Good, Wide Left, Center-49-J.Cardona, Holder-42-E.Evans.",field_goal,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(:54) 15-P.Mahomes pass short left to 10-E.Johnson to KC 45 for 12 yards (90-T.Davis).,pass,12.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(:17) 15-P.Mahomes pass short right to 4-R.Rice to LA 39 for 16 yards (90-T.Davis). LA-30-J.Wallace was injured during the play.,pass,16.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,END QUARTER 1,,,
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(15:00) (Shotgun) 9-K.Walker left end pushed ob at LA 35 for 4 yards (1-E.Forbes; 3-K.Curl).,run,4.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,"(14:32) (Shotgun) 10-E.Johnson left tackle to LA 30 for 5 yards (95-M.Garrett). PENALTY on KC-70-K.Benson, Offensive Holding, 10 yards, enforced at LA 35 - No Play.",no_play,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(14:07) (Shotgun) 15-P.Mahomes pass short middle to 12-J.Downs to LA 37 for 8 yards (5-K.Kinchens).,pass,8.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,,,Timeout #1 by KC at 13:25.,no_play,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(13:25) (Shotgun) 15-P.Mahomes pass short right to 13-C.Allen to LA 31 for 6 yards (1-E.Forbes). ** Injury Update: LA-30-J.Wallace has returned to the game.,pass,6.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,"(12:41) 25-J.Tucker 49 yard field goal is GOOD, Center-41-J.Winchester, Holder-14-M.Araiza.",field_goal,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,"25-J.Tucker kicks 65 yards from KC 35 to end zone, Touchback to the LA 35.",kickoff,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(12:36) (Shotgun) 24-B.Corum left end to LA 39 for 4 yards (32-N.Bolton).,run,4.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,"(12:07) (No Huddle, Shotgun) 9-M.Stafford pass deep left to 4-K.Mumpfield to KC 42 for 19 yards (8-K.Fulton).",pass,19.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(11:26) 23-K.Williams up the middle to KC 39 for 3 yards (27-C.Conner).,run,3.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(10:43) (Shotgun) 24-B.Corum right guard to KC 37 for 2 yards (97-A.Gillotte).,run,2.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,"(10:18) (No Huddle, Shotgun) 9-M.Stafford scrambles up the middle to KC 31 for 6 yards (32-N.Bolton). KC-91-F.Anudike-Uzomah was injured during the play.",run,6.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(9:54) 23-K.Williams right guard to KC 25 for 6 yards (20-N.Williams; 43-J.Cochrane).,run,6.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,"(9:26) (No Huddle, Shotgun) 9-M.Stafford pass short right to 4-K.Mumpfield to KC 16 for 9 yards (97-A.Gillotte).",pass,9.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,"(8:45) 9-M.Stafford pass short right to 86-M.Klare for 16 yards, TOUCHDOWN.",pass,16.0,1.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,"19-B.McManus extra point is GOOD, Center-49-J.Cardona, Holder-42-E.Evans.",extra_point,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,"16-J.Karty kicks 55 yards from LA 35 to KC 10. 10-E.Johnson to KC 32 for 22 yards (5-K.Kinchens). PENALTY on KC-21-J.Hicks, Offensive Holding, 10 yards, enforced at KC 25.",kickoff,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(8:30) (Shotgun) 9-K.Walker up the middle to KC 16 for 1 yard (48-O.Speights).,run,1.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(7:50) (Shotgun) 15-P.Mahomes pass short middle to 87-T.Kelce to KC 19 for 3 yards (30-J.Wallace).,pass,3.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(7:10) (Shotgun) 15-P.Mahomes pass short right to 12-J.Downs to KC 33 for 14 yards (22-T.McDuffie).,pass,14.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(6:32) 9-K.Walker up the middle to KC 33 for no gain (95-M.Garrett).,run,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(5:50) (Shotgun) 15-P.Mahomes pass short right to 4-R.Rice pushed ob at KC 49 for 16 yards (1-E.Forbes).,pass,16.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(5:22) (Shotgun) 15-P.Mahomes pass short middle to 12-J.Downs to LA 24 for 27 yards (30-J.Wallace; 5-K.Kinchens).,pass,27.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(4:40) 15-P.Mahomes pass incomplete short left to 83-N.Gray.,pass,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(4:36) (Shotgun) 15-P.Mahomes pass incomplete short right to 4-R.Rice.,pass,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(4:33) (Shotgun) 15-P.Mahomes scrambles up the middle to LA 16 for 8 yards (55-B.Fiske).,run,8.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,"(3:50) 25-J.Tucker 34 yard field goal is GOOD, Center-41-J.Winchester, Holder-14-M.Araiza.",field_goal,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,25-J.Tucker kicks 58 yards from KC 35 to LA 7. 81-B.Presley to LA 29 for 22 yards (29-X.Nwankpa; 88-J.Briningstool).,kickoff,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(3:38) 24-B.Corum right tackle to LA 33 for 4 yards (23-D.Tranquill).,run,4.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,"(2:57) 9-M.Stafford pass incomplete short right [95-C.Jones]. Penalty on LA-69-K.Dotson, Ineligible Downfield Pass, declined.",pass,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(2:51) (Shotgun) 9-M.Stafford pass incomplete short middle to 23-K.Williams (23-D.Tranquill) [56-G.Karlaftis]. ** Injury Update: KC-91-F.Anudike-Uzomah has returned to the game.,pass,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,"(2:41) 42-E.Evans punts 67 yards to end zone, Center-49-J.Cardona, Touchback.",punt,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(2:32) (Shotgun) 9-K.Walker up the middle to KC 24 for 4 yards (53-N.Landman).,run,4.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,"(2:16) (No Huddle, Shotgun) 15-P.Mahomes pass short right to 9-K.Walker ran ob at KC 29 for 5 yards. PENALTY on KC-74-F.Johnson, Offensive Holding, 10 yards, enforced at KC 24 - No Play.",no_play,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,"(2:00) (Shotgun) PENALTY on KC-74-F.Johnson, False Start, 5 yards, enforced at KC 14 - No Play.",no_play,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(2:00) (Shotgun) 15-P.Mahomes pass short middle to 10-E.Johnson to KC 28 for 19 yards (30-J.Wallace).,pass,19.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(1:27) (Shotgun) 15-P.Mahomes pass short right to 1-X.Worthy ran ob at KC 40 for 12 yards (5-K.Kinchens).,pass,12.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,"(1:19) (Shotgun) 15-P.Mahomes pass short right to 13-C.Allen to KC 49 for 9 yards (1-E.Forbes). PENALTY on LA-1-E.Forbes, Defensive Pass Interference, 10 yards, enforced at KC 40 - No Play.",no_play,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(1:15) (Shotgun) 15-P.Mahomes pass incomplete short right to 87-T.Kelce.,pass,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(1:10) (Shotgun) 15-P.Mahomes pass short middle to 12-J.Downs to LA 39 for 11 yards (22-T.McDuffie; 3-K.Curl).,pass,11.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,"(:51) (No Huddle, Shotgun) 15-P.Mahomes pass short left to 10-E.Johnson to LA 38 for 1 yard (37-Q.Lake).",pass,1.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,,,Timeout #2 by KC at 00:43.,no_play,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,"(:43) (Shotgun) 15-P.Mahomes pass short left to 9-K.Walker to LA 43 for -5 yards (91-K.Turner, 99-A.Donald). PENALTY on LA-95-M.Garrett, Defensive Offside, 5 yards, enforced at LA 38 - No Play.",no_play,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,"(:35) (Shotgun) 15-P.Mahomes pass short left to 12-J.Downs to LA 30 for 3 yards (37-Q.Lake). The Replay Official reviewed the short of the line to gain ruling, and the play was REVERSED. (Shotgun) 15-P.Mahomes pass short left to 12-J.Downs to LA 29 for 4 yards (37-Q.Lake).",pass,4.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,,,Timeout #3 by KC at 00:31. 10-second runoff avoided.,no_play,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(:31) (Shotgun) 15-P.Mahomes pass short left to 83-N.Gray to LA 14 for 15 yards (3-K.Curl; 37-Q.Lake).,pass,15.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(:18) (No Huddle) 15-P.Mahomes spiked the ball to stop the clock.,qb_spike,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(:17) (Shotgun) 15-P.Mahomes pass incomplete short right to 12-J.Downs (30-J.Wallace).,pass,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,,,Timeout #2 by LA at 00:12.,no_play,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(:12) (Shotgun) 15-P.Mahomes pass incomplete short left to 12-J.Downs.,pass,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,"(:08) 25-J.Tucker 32 yard field goal is GOOD, Center-41-J.Winchester, Holder-14-M.Araiza.",field_goal,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,"25-J.Tucker kicks 65 yards from KC 35 to end zone, Touchback to the LA 35.",kickoff,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(:04) 9-M.Stafford kneels to LA 34 for -1 yards.,qb_kneel,-1.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,,,END QUARTER 2,,,
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,"25-J.Tucker kicks 61 yards from KC 35 to LA 4. 81-B.Presley to LA 30 for 26 yards (85-A.Armstrong). PENALTY on LA-86-M.Klare, Offensive Holding, 10 yards, enforced at LA 25.",kickoff,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(14:53) (Shotgun) 24-B.Corum left end pushed ob at KC 40 for 45 yards (23-D.Tranquill).,run,45.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(14:15) (Shotgun) 9-M.Stafford pass short middle to 84-C.Parkinson to KC 33 for 7 yards (23-D.Tranquill; 95-C.Jones).,pass,7.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(13:35) (Shotgun) 24-B.Corum up the middle to KC 28 for 5 yards (32-N.Bolton; 44-C.McDonald).,run,5.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(12:52) 23-K.Williams up the middle to KC 26 for 2 yards (23-D.Tranquill).,run,2.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(12:11) (Shotgun) 9-M.Stafford pass short right to 89-T.Higbee ran ob at KC 10 for 16 yards.,pass,16.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(11:34) 24-B.Corum right tackle to KC 7 for 3 yards (32-N.Bolton; 96-M.Harris).,run,3.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(10:54) 14-X.Smith left end to KC 4 for 3 yards (32-N.Bolton).,run,3.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(10:10) (Shotgun) 9-M.Stafford pass incomplete short middle to 6-C.Daniels.,pass,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,"(10:06) 19-B.McManus 22 yard field goal is GOOD, Center-49-J.Cardona, Holder-42-E.Evans.",field_goal,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,16-J.Karty kicks 57 yards from LA 35 to KC 8. 10-E.Johnson to KC 36 for 28 yards (47-W.Bailey; 36-M.Pulley).,kickoff,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(9:53) (Shotgun) 9-K.Walker up the middle to KC 38 for 2 yards (91-K.Turner; 48-O.Speights).,run,2.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(9:19) (Shotgun) 9-K.Walker right guard to KC 44 for 6 yards (37-Q.Lake; 53-N.Landman).,run,6.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(8:46) (Shotgun) 9-K.Walker right guard to KC 49 for 5 yards (37-Q.Lake).,run,5.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(8:06) (Shotgun) 15-P.Mahomes pass short right to 83-N.Gray to LA 45 for 6 yards (90-T.Davis).,pass,6.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,"(7:33) 9-K.Walker left end pushed ob at LA 47 for -2 yards (37-Q.Lake, 55-B.Fiske).",run,-2.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(6:59) (Shotgun) 15-P.Mahomes pass short left to 12-J.Downs pushed ob at LA 38 for 9 yards (37-Q.Lake).,pass,9.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(6:25) 15-P.Mahomes pass deep right intended for 4-R.Rice INTERCEPTED by 37-Q.Lake at LA 22. 37-Q.Lake to LA 22 for no gain (87-T.Kelce).,pass,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(6:17) 9-M.Stafford pass short middle to 84-C.Parkinson to LA 25 for 3 yards (32-N.Bolton; 96-M.Harris).,pass,3.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(5:37) (Shotgun) 24-B.Corum left end to LA 21 for -4 yards (32-N.Bolton).,run,-4.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(4:52) (Shotgun) 9-M.Stafford sacked at LA 11 for -10 yards (56-G.Karlaftis).,pass,-10.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,"(4:22) 42-E.Evans punts 48 yards to KC 41, Center-49-J.Cardona. 12-J.Downs pushed ob at LA 41 for 18 yards (49-J.Cardona).",punt,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(4:10) (Shotgun) 9-K.Walker left tackle to LA 37 for 4 yards (55-B.Fiske).,run,4.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(3:37) (Shotgun) 9-K.Walker left tackle to LA 35 for 2 yards (10-J.Stewart).,run,2.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(2:56) (Shotgun) 15-P.Mahomes pass short right to 12-J.Downs to LA 29 for 6 yards (37-Q.Lake).,pass,6.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,"(2:20) 10-E.Johnson right end to LA 31 for -2 yards (0-B.Young, 22-T.McDuffie).",run,-2.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(1:41) (Shotgun) 15-P.Mahomes pass incomplete short left to 4-R.Rice (1-E.Forbes).,pass,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(1:38) (Shotgun) 15-P.Mahomes pass incomplete short left to 87-T.Kelce.,pass,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,"(1:30) 25-J.Tucker 49 yard field goal is No Good, Wide Right, Center-41-J.Winchester, Holder-14-M.Araiza.",field_goal,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(1:25) 9-M.Stafford pass short left to 24-B.Corum to LA 38 for -1 yards (56-G.Karlaftis).,pass,-1.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,"(1:02) (No Huddle, Shotgun) 9-M.Stafford pass short middle to 24-B.Corum to LA 42 for 4 yards (97-A.Gillotte; 32-N.Bolton) [56-G.Karlaftis].",pass,4.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,"(:35) (No Huddle, Shotgun) 9-M.Stafford pass incomplete short left to 89-T.Higbee (30-C.Roland-Wallace) [95-C.Jones].",pass,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,"(:31) (Punt formation) PENALTY on LA-48-O.Speights, False Start, 5 yards, enforced at LA 42 - No Play.",no_play,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,"(:31) 42-E.Evans punts 48 yards to KC 15, Center-49-J.Cardona. 12-J.Downs to KC 20 for 5 yards (5-K.Kinchens).",punt,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(:19) 15-P.Mahomes pass deep right to 1-X.Worthy pushed ob at LA 42 for 38 yards (37-Q.Lake).,pass,38.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,END QUARTER 3,,,
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(15:00) (Shotgun) 9-K.Walker left guard to LA 38 for 4 yards (99-A.Donald).,run,4.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(14:23) (Shotgun) 15-P.Mahomes pass incomplete deep left to 13-C.Allen (30-J.Wallace).,pass,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(14:18) (Shotgun) 15-P.Mahomes pass short left to 12-J.Downs to LA 31 for 7 yards (30-J.Wallace).,pass,7.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(13:41) 9-K.Walker left guard to LA 29 for 2 yards (55-B.Fiske; 53-N.Landman).,run,2.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(13:00) 66-M.Caliendo reported in as eligible. 15-P.Mahomes pass short right to 9-K.Walker to LA 22 for 7 yards (37-Q.Lake).,pass,7.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(12:18) 15-P.Mahomes pass incomplete short right.,pass,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(12:14) (Shotgun) 15-P.Mahomes pass short middle to 87-T.Kelce to LA 14 for 8 yards (47-W.Bailey).,pass,8.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(11:40) (Shotgun) 15-P.Mahomes pass short left to 13-C.Allen to LA 5 for 9 yards (47-W.Bailey).,pass,9.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,"(11:00) 9-K.Walker left end for 5 yards, TOUCHDOWN.",run,5.0,1.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,TWO-POINT CONVERSION ATTEMPT. 15-P.Mahomes pass to 87-T.Kelce is complete. ATTEMPT SUCCEEDS.,pass,2.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,"25-J.Tucker kicks 65 yards from KC 35 to landing zone to end zone, Touchback to the LA 20. The touchback was assisted by replay.",kickoff,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(10:55) (Shotgun) 24-B.Corum up the middle to LA 26 for 6 yards (17-A.Gilman; 27-C.Conner).,run,6.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(10:20) (Shotgun) 24-B.Corum up the middle to LA 29 for 3 yards (92-K.Tonga; 27-C.Conner).,run,3.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(9:40) 24-B.Corum right tackle to LA 35 for 6 yards (27-C.Conner; 32-N.Bolton).,run,6.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(8:59) 24-B.Corum up the middle to LA 38 for 3 yards (56-G.Karlaftis; 32-N.Bolton).,run,3.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(8:18) 24-B.Corum right guard to LA 41 for 3 yards (27-C.Conner; 97-A.Gillotte).,run,3.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(7:33) (Shotgun) 9-M.Stafford pass short right to 4-K.Mumpfield to LA 46 for 5 yards (20-N.Williams; 23-D.Tranquill).,pass,5.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(6:50) 9-M.Stafford pass deep right to 89-T.Higbee to KC 37 for 17 yards (27-C.Conner).,pass,17.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(6:06) 23-K.Williams up the middle to KC 34 for 3 yards (23-D.Tranquill; 94-B.Eason).,run,3.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(5:22) (Shotgun) 9-M.Stafford pass incomplete deep right to 4-K.Mumpfield (20-N.Williams).,pass,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(5:17) 24-B.Corum up the middle to KC 29 for 5 yards (23-D.Tranquill; 17-A.Gilman).,run,5.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,LA,KC,(4:32) (Shotgun) 9-M.Stafford sacked at KC 38 for -9 yards (95-C.Jones).,pass,-9.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(4:26) 9-K.Walker right guard to KC 49 for 11 yards (37-Q.Lake).,run,11.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(3:40) (Shotgun) 15-P.Mahomes left tackle to LA 42 for 9 yards (22-T.McDuffie).,run,9.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,,,Timeout #1 by LA at 03:34.,no_play,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(3:34) (Shotgun) 9-K.Walker up the middle to LA 42 for no gain (99-A.Donald; 48-O.Speights).,run,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,,,Timeout #2 by LA at 03:25.,no_play,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(3:25) 66-M.Caliendo reported in as eligible. 9-K.Walker up the middle to LA 37 for 5 yards (53-N.Landman; 3-K.Curl).,run,5.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(2:43) (Shotgun) 9-K.Walker left tackle to LA 36 for 1 yard (55-B.Fiske; 90-T.Davis).,run,1.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,,,Timeout #3 by LA at 02:39.,no_play,0.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(2:39) (Shotgun) 15-P.Mahomes pass short left to 4-R.Rice to LA 29 for 7 yards (3-K.Curl).,pass,7.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(2:00) 15-P.Mahomes scrambles right end to LA 18 for 11 yards (37-Q.Lake).,run,11.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(1:16) 15-P.Mahomes kneels to LA 19 for -1 yards.,qb_kneel,-1.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,(:38) 15-P.Mahomes kneels to LA 20 for -1 yards.,qb_kneel,-1.0,0.0
+2026_13_KC_LA,13,2026-12-03,Thursday,KC,LA,END GAME,,,
