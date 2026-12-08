@@ -31758,6 +31758,163 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_13_CIN_CLE,13,2026-12-06,Sunday,CIN,CLE,(1:23) (Shotgun) 25-T.Brooks up the middle to CLE 47 for 1 yard (24-D.Thomas; 59-W.Reid).,run,1.0,0.0
 2026_13_CIN_CLE,13,2026-12-06,Sunday,CIN,CLE,(:43) (Shotgun) 16-J.Flacco pass deep left to 86-C.Young to CLE 24 for 23 yards (31-D.McMillon).,pass,23.0,0.0
 2026_13_CIN_CLE,13,2026-12-06,Sunday,CIN,CLE,END GAME,,,
+2026_13_DAL_SEA,13,2026-12-07,Monday,,,GAME,,,
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,5-J.Myers kicks 61 yards from SEA 35 to DAL 4. 80-C.Brown pushed ob at DAL 26 for 22 yards (38-B.Russell).,kickoff,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(14:54) 33-J.Williams left guard to DAL 28 for 2 yards (0-D.Lawrence).,run,2.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(14:23) 33-J.Williams left end to DAL 33 for 5 yards (13-E.Jones).,run,5.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,"(13:42) (Shotgun) 4-D.Prescott pass deep left to 88-C.Lamb for 67 yards, TOUCHDOWN.",pass,67.0,1.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,"17-B.Aubrey extra point is GOOD, Center-44-T.Sieg, Holder-5-B.Anger.",extra_point,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,17-B.Aubrey kicks 63 yards from DAL 35 to SEA 2. 22-R.Shaheed ran ob at DAL 30 for 68 yards (1-P.Locke).,kickoff,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(13:23) 26-Z.Charbonnet left end to DAL 26 for 4 yards (34-J.Thompson; 13-C.Downs).,run,4.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(12:46) (Shotgun) 14-S.Darnold pass short right to 11-J.Smith-Njigba to DAL 18 for 8 yards (7-R.Gary).,pass,8.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,"(12:08) (Shotgun) 14-S.Darnold pass short left to 33-V.Jones pushed ob at DAL 10 for 8 yards (2-C.Durant). Penalty on DAL-91-O.Ogbonnia, Defensive Offside, declined.",pass,8.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(11:45) 26-Z.Charbonnet up the middle to DAL 9 for 1 yard (7-R.Gary).,run,1.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,"(11:04) 55-O.Oluwatimi and 68-B.Hart reported in as eligible. Direct snap to 88-A.Barner. 88-A.Barner up the middle to DAL 8 for 1 yard (6-D.Ezeiruaku). PENALTY on DAL-91-O.Ogbonnia, Defensive Offside, 5 yards, enforced at DAL 9 - No Play.",no_play,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,"(10:52) 14-S.Darnold up the middle to DAL 7 for -3 yards (92-Q.Williams). PENALTY on DAL-92-Q.Williams, Defensive Offside, 2 yards, enforced at DAL 4 - No Play.",no_play,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,"(10:32) 26-Z.Charbonnet left end for 2 yards, TOUCHDOWN.",run,2.0,1.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,"5-J.Myers extra point is GOOD, Center-46-J.Bobenmoyer, Holder-4-M.Dickson. PENALTY on DAL-28-S.Revel, Running Into the Kicker, 5 yards, enforced between downs.",extra_point,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,5-J.Myers kicks 58 yards from SEA 40 to DAL 2. 80-C.Brown to DAL 34 for 32 yards (28-N.Pritchett; 52-P.O'Connell).,kickoff,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(10:20) 33-J.Williams up the middle to DAL 38 for 4 yards (32-D.Thomas; 91-B.Murphy).,run,4.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(9:38) 77-B.Jones reported in as eligible. 4-D.Prescott pass short left to 88-C.Lamb pushed ob at DAL 45 for 7 yards (32-D.Thomas).,pass,7.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(9:09) 33-J.Williams left guard to DAL 49 for 4 yards (3-N.Emmanwori).,run,4.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(8:34) (Shotgun) 4-D.Prescott pass deep left to 88-C.Lamb to SEA 30 for 21 yards (20-J.Love).,pass,21.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(7:54) 33-J.Williams up the middle to SEA 28 for 2 yards (20-J.Love).,run,2.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,"(7:19) (Shotgun) 33-J.Williams up the middle to SEA 21 for 7 yards (21-D.Witherspoon, 20-J.Love). The ball spot was assisted by replay.",run,7.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(6:45) Direct snap to 89-B.Spann-Ford. 89-B.Spann-Ford up the middle to SEA 20 for 1 yard (13-E.Jones; 99-L.Williams). The first down was assisted by replay.,run,1.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(6:07) (Shotgun) 4-D.Prescott pass short left to 3-G.Pickens pushed ob at SEA 14 for 6 yards (29-J.Jobe).,pass,6.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(5:39) 33-J.Williams up the middle to SEA 11 for 3 yards (3-N.Emmanwori).,run,3.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(5:04) 4-D.Prescott pass incomplete short left to 89-B.Spann-Ford.,pass,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,"(4:58) 17-B.Aubrey 29 yard field goal is GOOD, Center-44-T.Sieg, Holder-5-B.Anger.",field_goal,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,17-B.Aubrey kicks 60 yards from DAL 35 to SEA 5. 33-V.Jones to SEA 21 for 16 yards (41-J.Houston).,kickoff,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(4:49) 26-Z.Charbonnet left guard to SEA 25 for 4 yards (90-J.Bullard).,run,4.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(4:13) 14-S.Darnold pass deep left to 22-R.Shaheed pushed ob at SEA 44 for 19 yards (34-J.Thompson).,pass,19.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(3:37) 26-Z.Charbonnet left tackle to SEA 48 for 4 yards (13-C.Downs).,run,4.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(3:03) (Shotgun) 14-S.Darnold pass incomplete short left to 88-A.Barner.,pass,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,"(2:59) (Shotgun) 14-S.Darnold pass short right to 11-J.Smith-Njigba to DAL 47 for 5 yards (13-C.Downs). PENALTY on DAL-13-C.Downs, Defensive Holding, 5 yards, enforced at SEA 48 - No Play.",no_play,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(2:31) 26-Z.Charbonnet up the middle to DAL 36 for 11 yards (50-S.James).,run,11.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(1:53) 23-E.Wilson right guard to DAL 33 for 3 yards (92-Q.Williams).,run,3.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,"(1:16) (Shotgun) 23-E.Wilson right end pushed ob at DAL 2 for 31 yards (13-C.Downs). Penalty on DAL-92-Q.Williams, Defensive Offside, declined.",run,31.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(:52) 26-Z.Charbonnet up the middle to DAL 1 for 1 yard (50-S.James).,run,1.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,"(:09) 55-O.Oluwatimi and 68-B.Hart reported in as eligible. Direct snap to 88-A.Barner. 88-A.Barner up the middle for 1 yard, TOUCHDOWN.",run,1.0,1.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,"5-J.Myers extra point is GOOD, Center-46-J.Bobenmoyer, Holder-4-M.Dickson.",extra_point,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,5-J.Myers kicks 61 yards from SEA 35 to DAL 4. 80-C.Brown to DAL 22 for 18 yards (57-C.O'Toole).,kickoff,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,END QUARTER 1,,,
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(15:00) 31-K.Miller up the middle to DAL 25 for 3 yards (98-R.Mills; 13-E.Jones).,run,3.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(14:25) (Shotgun) 4-D.Prescott pass incomplete deep left to 3-G.Pickens.,pass,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(14:21) (Shotgun) 4-D.Prescott pass short left to 19-R.Flournoy to DAL 29 for 4 yards (39-T.Okada).,pass,4.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,"(13:40) 5-B.Anger punts 48 yards to SEA 23, Center-44-T.Sieg. 22-R.Shaheed pushed ob at SEA 35 for 12 yards (50-S.James).",punt,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(13:29) 14-S.Darnold pass deep right to 88-A.Barner to DAL 31 for 34 yards (53-D.Winters).,pass,34.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(12:47) 26-Z.Charbonnet up the middle to DAL 27 for 4 yards (53-D.Winters; 2-C.Durant).,run,4.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(12:15) 26-Z.Charbonnet right end to DAL 24 for 3 yards (50-S.James). DAL-7-R.Gary was injured during the play.,run,3.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(11:30) (Shotgun) 14-S.Darnold pass short left to 26-Z.Charbonnet pushed ob at DAL 4 for 20 yards (24-M.Hooker). DAL-34-J.Thompson was injured during the play.,pass,20.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(10:56) 26-Z.Charbonnet up the middle to DAL 2 for 2 yards (57-M.Lawrence; 93-E.Garcia).,run,2.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,"(10:16) 26-Z.Charbonnet left end for 2 yards, TOUCHDOWN. ** Injury Update: DAL-34-J.Thompson has returned to the game.",run,2.0,1.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,"5-J.Myers extra point is GOOD, Center-46-J.Bobenmoyer, Holder-4-M.Dickson.",extra_point,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,5-J.Myers kicks 59 yards from SEA 35 to DAL 6. 80-C.Brown to DAL 36 for 30 yards (44-C.Surratt).,kickoff,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(10:05) (Shotgun) 4-D.Prescott scrambles up the middle to DAL 41 for 5 yards (94-M.Morris).,run,5.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(9:29) 4-D.Prescott pass short right to 88-C.Lamb to DAL 40 for -1 yards (29-J.Jobe).,pass,-1.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,"(8:50) (Shotgun) 4-D.Prescott sacked at DAL 34 for -6 yards (56-D.Fowler). FUMBLES (56-D.Fowler), RECOVERED by SEA-91-B.Murphy at DAL 32.",pass,-8.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(8:43) 14-S.Darnold pass incomplete short right to 22-R.Shaheed [13-C.Downs].,pass,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(8:39) (Shotgun) 14-S.Darnold pass incomplete deep left to 11-J.Smith-Njigba (25-J.Porter).,pass,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(8:35) (Shotgun) 14-S.Darnold pass short right to 10-C.Kupp pushed ob at DAL 20 for 12 yards (1-P.Locke).,pass,12.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(7:56) 26-Z.Charbonnet left guard to DAL 19 for 1 yard (2-C.Durant). ** Injury Update: DAL-7-R.Gary has returned to the game.,run,1.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,"(7:16) (Shotgun) 14-S.Darnold pass incomplete short right to 88-A.Barner (90-J.Bullard). PENALTY on DAL-7-R.Gary, Defensive Offside, 5 yards, enforced at DAL 19 - No Play.",no_play,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(7:13) (Shotgun) 26-Z.Charbonnet left guard to DAL 9 for 5 yards (53-D.Winters; 1-P.Locke).,run,5.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(6:30) (Shotgun) 26-Z.Charbonnet right guard to DAL 7 for 2 yards (91-O.Ogbonnia; 50-S.James).,run,2.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(5:53) 23-E.Wilson right end to DAL 1 for 6 yards (57-M.Lawrence; 50-S.James).,run,6.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,,,Timeout #1 by SEA at 05:09.,no_play,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(5:09) 55-O.Oluwatimi and 68-B.Hart reported in as eligible. Direct snap to 88-A.Barner. 88-A.Barner up the middle to DAL 1 for no gain (7-R.Gary; 92-Q.Williams).,run,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,"(4:29) 55-O.Oluwatimi and 68-B.Hart reported in as eligible. Direct snap to 88-A.Barner. 88-A.Barner up the middle to DAL 1 for no gain (7-R.Gary). DAL-91-O.Ogbonnia was injured during the play. PENALTY on DAL-90-J.Bullard, Defensive Offside, 0 yards, enforced at DAL 1 - No Play.",no_play,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,"(4:12) 55-O.Oluwatimi and 68-B.Hart reported in as eligible. Direct snap to 88-A.Barner. 88-A.Barner left guard for 1 yard, TOUCHDOWN.",run,1.0,1.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,"5-J.Myers extra point is No Good, Wide Left, Center-46-J.Bobenmoyer, Holder-4-M.Dickson.",extra_point,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,5-J.Myers kicks 58 yards from SEA 35 to DAL 7. 31-K.Miller to DAL 28 for 21 yards (38-B.Russell).,kickoff,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(4:03) (Shotgun) 33-J.Williams right guard to DAL 29 for 1 yard (0-D.Lawrence; 3-N.Emmanwori).,run,1.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(3:29) (Shotgun) 4-D.Prescott pass incomplete short right to 88-C.Lamb [21-D.Witherspoon].,pass,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(3:25) (Shotgun) 4-D.Prescott pass incomplete short right to 3-G.Pickens (29-J.Jobe).,pass,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,"(3:20) 5-B.Anger punts 43 yards to SEA 28, Center-44-T.Sieg, fair catch by 22-R.Shaheed.",punt,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,"(3:13) 23-E.Wilson left tackle to SEA 35 for 7 yards (50-S.James; 97-K.Clark). PENALTY on DAL-97-K.Clark, Defensive Offside, 5 yards, enforced at SEA 28 - No Play.",no_play,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(2:54) 23-E.Wilson up the middle to SEA 40 for 7 yards (92-Q.Williams).,run,7.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(2:24) 23-E.Wilson right guard to SEA 46 for 6 yards (6-D.Ezeiruaku; 0-D.Overshown).,run,6.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(2:00) 26-Z.Charbonnet right end to DAL 20 for 34 yards (53-D.Winters).,run,34.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(1:15) (Shotgun) 14-S.Darnold pass incomplete short right.,pass,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(1:10) 26-Z.Charbonnet right tackle to DAL 11 for 9 yards (13-C.Downs; 0-D.Overshown).,run,9.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,,,Timeout #1 by DAL at 01:02.,no_play,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(1:02) 68-B.Hart reported in as eligible. 23-E.Wilson up the middle to DAL 8 for 3 yards (92-Q.Williams; 90-J.Bullard).,run,3.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,,,Timeout #2 by DAL at 00:57.,no_play,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(:57) 26-Z.Charbonnet left tackle to DAL 1 for 7 yards (7-R.Gary; 1-P.Locke).,run,7.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,,,Timeout #3 by DAL at 00:49.,no_play,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,"(:49) 55-O.Oluwatimi and 68-B.Hart reported in as eligible. PENALTY on SEA-67-C.Cross, False Start, 5 yards, enforced at DAL 1 - No Play.",no_play,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,"(:49) 14-S.Darnold pass incomplete short left. PENALTY on DAL-25-J.Porter, Defensive Holding, 3 yards, enforced at DAL 6 - No Play.",no_play,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,"(:42) 26-Z.Charbonnet left end to DAL 4 for -1 yards (92-Q.Williams). FUMBLES (92-Q.Williams), recovered by SEA-89-N.Kallerup at DAL 4.",run,-1.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,,,Timeout #2 by SEA at 00:18.,no_play,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(:18) (Shotgun) 14-S.Darnold pass short middle to 22-R.Shaheed pushed ob at DAL 1 for 3 yards (34-J.Thompson).,pass,3.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,"(:13) 26-Z.Charbonnet left guard to DAL 1 for no gain (90-J.Bullard, 6-D.Ezeiruaku).",run,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,,,Timeout #3 by SEA at 00:03.,no_play,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,"(:03) 5-J.Myers 19 yard field goal is GOOD, Center-46-J.Bobenmoyer, Holder-4-M.Dickson.",field_goal,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,,,END QUARTER 2,,,
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,17-B.Aubrey kicks 58 yards from DAL 35 to SEA 7. 33-V.Jones to SEA 19 for 12 yards (35-M.Liufau).,kickoff,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(14:55) 26-Z.Charbonnet left end to SEA 22 for 3 yards (92-Q.Williams; 57-M.Lawrence).,run,3.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(14:16) (Shotgun) 14-S.Darnold pass short right to 26-Z.Charbonnet to SEA 16 for -6 yards (53-D.Winters).,pass,-6.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(13:32) (Shotgun) 14-S.Darnold pass deep middle to 11-J.Smith-Njigba to SEA 40 for 24 yards (28-S.Revel).,pass,24.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,"(12:54) ** Injury Update: DAL-91-O.Ogbonnia has returned to the game. PENALTY on SEA-53-Q.Nelson, False Start, 5 yards, enforced at SEA 40 - No Play.",no_play,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(12:37) 14-S.Darnold pass short middle to 23-E.Wilson to 50 for 15 yards (50-S.James) [13-C.Downs].,pass,15.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(11:53) 23-E.Wilson right tackle to DAL 45 for 5 yards (41-J.Houston).,run,5.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(11:10) 14-S.Darnold sacked at SEA 46 for -9 yards (93-E.Garcia).,pass,-9.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(10:28) (Shotgun) 14-S.Darnold scrambles right end ran ob at DAL 46 for 8 yards (13-C.Downs).,run,8.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,"(9:49) 4-M.Dickson punts 39 yards to DAL 7, Center-46-J.Bobenmoyer, out of bounds.",punt,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(9:41) 33-J.Williams left tackle to DAL 8 for 1 yard (32-D.Thomas; 91-B.Murphy).,run,1.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,"(9:04) (Shotgun) PENALTY on SEA-0-D.Lawrence, Neutral Zone Infraction, 4 yards, enforced at DAL 8 - No Play.",no_play,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(8:56) (Shotgun) 4-D.Prescott scrambles left end to DAL 16 for 4 yards (29-J.Jobe).,run,4.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(8:13) 30-H.Luepke up the middle to DAL 20 for 4 yards (13-E.Jones).,run,4.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(7:39) 33-J.Williams right end to DAL 16 for -4 yards (99-L.Williams).,run,-4.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(6:58) (Shotgun) 4-D.Prescott scrambles up the middle to DAL 26 for 10 yards (29-J.Jobe).,run,10.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(6:18) (Shotgun) 4-D.Prescott pass short right to 88-C.Lamb ran ob at DAL 31 for 5 yards.,pass,5.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(5:41) (Shotgun) 4-D.Prescott pass short right to 89-B.Spann-Ford to DAL 45 for 14 yards (32-D.Thomas; 56-D.Fowler).,pass,14.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(5:02) (Shotgun) 33-J.Williams up the middle to DAL 46 for 1 yard (98-R.Mills).,run,1.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(4:24) (Shotgun) 4-D.Prescott pass short left to 33-J.Williams pushed ob at DAL 49 for 3 yards (28-N.Pritchett).,pass,3.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(3:51) (Shotgun) 4-D.Prescott pass deep right to 86-L.Schoonmaker ran ob at SEA 32 for 19 yards.,pass,19.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(3:14) 77-B.Jones reported in as eligible. 31-K.Miller right guard to SEA 31 for 1 yard (13-E.Jones; 32-D.Thomas).,run,1.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(2:41) (Shotgun) 4-D.Prescott pass short left to 3-G.Pickens to SEA 23 for 8 yards (28-N.Pritchett; 21-D.Witherspoon).,pass,8.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(2:04) (Shotgun) 33-J.Williams up the middle to SEA 25 for -2 yards (56-D.Fowler).,run,-2.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(1:27) (Shotgun) 4-D.Prescott pass short left to 3-G.Pickens to SEA 16 for 9 yards (21-D.Witherspoon).,pass,9.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(:52) (Shotgun) 4-D.Prescott scrambles right guard to SEA 14 for 2 yards (91-B.Murphy).,run,2.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(:11) (Shotgun) 4-D.Prescott pass short right to 19-R.Flournoy to SEA 5 for 9 yards (39-T.Okada; 13-E.Jones).,pass,9.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,END QUARTER 3,,,
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(15:00) (Shotgun) 33-J.Williams right guard to SEA 5 for no gain (95-B.Pili).,run,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(14:20) (Shotgun) 4-D.Prescott sacked at SEA 10 for -5 yards (91-B.Murphy).,pass,-5.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(13:39) (Shotgun) 4-D.Prescott pass short left intended for 88-C.Lamb INTERCEPTED by 21-D.Witherspoon at SEA 0. 21-D.Witherspoon to SEA 49 for 49 yards (89-B.Spann-Ford).,pass,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(13:25) 26-Z.Charbonnet left guard to DAL 44 for 7 yards (0-D.Overshown).,run,7.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(12:46) 26-Z.Charbonnet up the middle to DAL 40 for 4 yards (0-D.Overshown; 92-Q.Williams).,run,4.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(12:07) 23-E.Wilson left tackle to DAL 35 for 5 yards (92-Q.Williams; 0-D.Overshown).,run,5.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(11:26) 23-E.Wilson left end to DAL 27 for 8 yards (13-C.Downs; 92-Q.Williams).,run,8.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(10:42) 23-E.Wilson up the middle to DAL 24 for 3 yards (7-R.Gary; 0-D.Overshown).,run,3.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(9:59) 26-Z.Charbonnet left end to DAL 22 for 2 yards (6-D.Ezeiruaku).,run,2.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(9:15) 23-E.Wilson left tackle to DAL 18 for 4 yards (93-E.Garcia).,run,4.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,,,Timeout #1 by SEA at 08:28.,no_play,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,"(8:28) 5-J.Myers 36 yard field goal is GOOD, Center-46-J.Bobenmoyer, Holder-4-M.Dickson.",field_goal,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,5-J.Myers kicks 62 yards from SEA 35 to DAL 3. 31-K.Miller to DAL 31 for 28 yards (57-C.O'Toole).,kickoff,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(8:17) (Shotgun) 4-D.Prescott pass short left to 33-J.Williams to DAL 37 for 6 yards (13-E.Jones; 28-N.Pritchett).,pass,6.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,"(7:49) (No Huddle, Shotgun) 4-D.Prescott pass short left to 33-J.Williams to DAL 42 for 5 yards (29-J.Jobe).",pass,5.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,"(7:25) (No Huddle, Shotgun) 33-J.Williams right guard to 50 for 8 yards (3-N.Emmanwori).",run,8.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,"(6:58) (No Huddle, Shotgun) 4-D.Prescott pass incomplete short left to 88-C.Lamb (29-J.Jobe).",pass,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(6:55) (Shotgun) 4-D.Prescott pass incomplete short left to 80-C.Brown (29-J.Jobe).,pass,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,,,Timeout #2 by SEA at 06:51.,no_play,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(6:51) (Shotgun) 4-D.Prescott pass short middle to 19-R.Flournoy to SEA 39 for 11 yards (21-D.Witherspoon).,pass,11.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,"(6:27) (No Huddle, Shotgun) 4-D.Prescott pass short right intended for 88-C.Lamb INTERCEPTED by 7-U.Nwosu [20-J.Love] at SEA 32. 7-U.Nwosu to DAL 30 for 38 yards (56-C.Beebe).",pass,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(6:22) 23-E.Wilson left end pushed ob at DAL 28 for 2 yards (0-D.Overshown).,run,2.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(5:45) 23-E.Wilson right end to DAL 25 for 3 yards (7-R.Gary).,run,3.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,(5:01) 23-E.Wilson left end to DAL 24 for 1 yard (13-C.Downs).,run,1.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,SEA,DAL,"(4:19) 5-J.Myers 42 yard field goal is GOOD, Center-46-J.Bobenmoyer, Holder-4-M.Dickson.",field_goal,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,5-J.Myers kicks 56 yards from SEA 35 to DAL 9. 80-C.Brown to DAL 29 for 20 yards (52-P.O'Connell).,kickoff,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(4:10) 31-K.Miller left tackle to DAL 37 for 8 yards (95-B.Pili).,run,8.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(3:35) 31-K.Miller up the middle to DAL 39 for 2 yards (57-C.O'Toole).,run,2.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(2:55) (Shotgun) 16-S.Howell pass short right to 89-B.Spann-Ford to 50 for 11 yards (39-T.Okada; 48-T.Knight).,pass,11.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(2:20) 31-K.Miller right guard to SEA 48 for 2 yards (48-T.Knight).,run,2.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(2:00) (Shotgun) 16-S.Howell pass incomplete short left to 19-R.Flournoy (39-T.Okada).,pass,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(1:55) (Shotgun) 16-S.Howell pass short left to 19-R.Flournoy to SEA 39 for 9 yards (52-P.O'Connell).,pass,9.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(1:20) (Shotgun) 31-K.Miller left guard to SEA 39 for no gain (95-B.Pili).,run,0.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,(:42) (Shotgun) 31-K.Miller up the middle to SEA 37 for 2 yards (98-R.Mills; 48-T.Knight).,run,2.0,0.0
+2026_13_DAL_SEA,13,2026-12-07,Monday,DAL,SEA,END GAME,,,
 2026_13_DET_ATL,13,2026-12-06,Sunday,,,GAME,,,
 2026_13_DET_ATL,13,2026-12-06,Sunday,DET,ATL,39-J.Moody kicks 65 yards from ATL 35 to DET 0. 86-D.Carter to DET 27 for 27 yards (22-Y.Abdullah; 28-M.Ford).,kickoff,0.0,0.0
 2026_13_DET_ATL,13,2026-12-06,Sunday,DET,ATL,"(14:55) 16-J.Goff pass short right to 14-A.St. Brown to DET 26 for -1 yards (21-M.Hughes). Penalty on DET-73-C.Mahogany, Ineligible Downfield Pass, declined.",pass,-1.0,0.0
