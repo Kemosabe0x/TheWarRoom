@@ -32087,7 +32087,7 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_13_DET_ATL,13,2026-12-06,Sunday,ATL,DET,(2:35) (Shotgun) 13-A.Dalton pass incomplete deep right to 19-C.Blair (21-R.McCreary) [54-A.McNeill].,pass,0.0,0.0
 2026_13_DET_ATL,13,2026-12-06,Sunday,ATL,DET,"(2:30) 39-J.Moody 42 yard field goal is GOOD, Center-49-L.McCullough, Holder-16-J.Bailey.",field_goal,0.0,0.0
 2026_13_DET_ATL,13,2026-12-06,Sunday,DET,ATL,39-J.Moody kicks onside 13 yards from ATL 35 to ATL 48. 87-S.LaPorta (didn't try to advance) to ATL 48 for no gain.,kickoff,0.0,0.0
-2026_13_DET_ATL,13,2026-12-06,Sunday,DET,ATL,"(2:25) 33-S.Vaki left guard to ATL 38 for 10 yards (31-X.Watts). The Replay Official reviewed the first down ruling, and the play was REVERSED. 33-S.Vaki left guard to ATL 39 for 9 yards (31-X.Watts).",run,9.0,0.0
+2026_13_DET_ATL,13,2026-12-06,Sunday,DET,ATL,(2:25) 33-S.Vaki left guard to ATL 39 for 9 yards (31-X.Watts). The ball spot was assisted by replay.,run,9.0,0.0
 2026_13_DET_ATL,13,2026-12-06,Sunday,DET,ATL,(2:00) 16-J.Goff up the middle to ATL 37 for 2 yards (92-M.Smith).,run,2.0,0.0
 2026_13_DET_ATL,13,2026-12-06,Sunday,DET,ATL,(1:19) 16-J.Goff kneels to ATL 38 for -1 yards.,qb_kneel,-1.0,0.0
 2026_13_DET_ATL,13,2026-12-06,Sunday,DET,ATL,(:39) 16-J.Goff kneels to ATL 39 for -1 yards.,qb_kneel,-1.0,0.0
