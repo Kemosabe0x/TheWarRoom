@@ -33777,6 +33777,185 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_14_ATL_CLE,14,2026-12-13,Sunday,ATL,CLE,(:07) (Shotgun) 13-A.Dalton pass short right to 25-K.Herbert ran ob at CLE 47 for 7 yards (21-D.Ward).,pass,7.0,0.0
 2026_14_ATL_CLE,14,2026-12-13,Sunday,ATL,CLE,(:02) (Shotgun) 13-A.Dalton pass short right to 25-K.Herbert to CLE 24 for 23 yards (28-E.McNeil-Warren).,pass,23.0,0.0
 2026_14_ATL_CLE,14,2026-12-13,Sunday,ATL,CLE,END GAME,,,
+2026_14_BUF_GB,14,2026-12-13,Sunday,,,GAME,,,
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,28-T.Smack kicks 54 yards from GB 35 to BUF 11. 7-R.Davis to BUF 47 for 36 yards (36-K.Hadden; 31-N.Niemann).,kickoff,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"(14:55) (Shotgun) 2-D.Moore left end to BUF 43 for -4 yards (2-B.Cisse). FUMBLES (2-B.Cisse), RECOVERED by GB-1-M.Parsons at BUF 39. GB-2-B.Cisse was injured during the play. The fumble was assisted by replay.",run,-8.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(14:49) (Shotgun) 10-J.Love pass short right to 85-T.Kraft pushed ob at BUF 21 for 18 yards (8-T.Bernard; 22-A.Hooker).,pass,18.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(14:17) (Shotgun) 8-J.Jacobs right guard to BUF 17 for 4 yards (91-E.Oliver; 22-A.Hooker).,run,4.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(13:41) (Shotgun) 8-J.Jacobs left end to BUF 15 for 2 yards (23-D.Alford).,run,2.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(12:59) (Shotgun) 10-J.Love pass incomplete short left to 9-C.Watson (24-C.Bishop).,pass,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,"(12:54) 28-T.Smack 33 yard field goal is GOOD, Center-42-M.Orzech, Holder-19-D.Whelan.",field_goal,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,28-T.Smack kicks 56 yards from GB 35 to BUF 9. 7-R.Davis pushed ob at GB 42 for 49 yards (27-K.Oladapo).,kickoff,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(12:42) 4-J.Cook left guard to GB 39 for 3 yards (90-L.Van Ness; 95-D.Wyatt).,run,3.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"(12:09) (Shotgun) PENALTY on BUF-66-C.McGovern, False Start, 5 yards, enforced at GB 39 - No Play.",no_play,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(11:57) (Shotgun) 17-J.Allen pass short middle to 2-D.Moore to GB 26 for 18 yards (33-E.Williams; 7-J.Bullard) [90-L.Van Ness].,pass,18.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(11:32) 4-J.Cook left end pushed ob at GB 13 for 13 yards (25-K.Nixon).,run,13.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(11:00) 4-J.Cook left tackle to GB 13 for no gain (95-D.Wyatt).,run,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"(10:22) (Shotgun) 17-J.Allen pass short left to 4-J.Cook for 13 yards, TOUCHDOWN.",pass,13.0,1.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"16-T.Bass extra point is GOOD, Center-69-R.Ferguson, Holder-39-T.Doman.",extra_point,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,39-T.Doman kicks 59 yards from BUF 35 to GB 6. 16-B.Melton to GB 28 for 22 yards (52-K.Elarms-Orr).,kickoff,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(10:11) (Shotgun) 8-J.Jacobs left tackle to GB 33 for 5 yards (24-C.Bishop).,run,5.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(9:33) (Shotgun) 10-J.Love pass short middle to 85-T.Kraft to GB 43 for 10 yards (42-D.Williams; 8-T.Bernard).,pass,10.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(8:50) 10-J.Love pass short right to 8-J.Jacobs to GB 41 for -2 yards (8-T.Bernard).,pass,-2.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(8:05) (Shotgun) 10-J.Love pass short right to 9-C.Watson to GB 48 for 7 yards (21-D.Igbinosun; 8-T.Bernard).,pass,7.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(7:26) (Shotgun) 10-J.Love pass incomplete deep right to 9-C.Watson (24-C.Bishop).,pass,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,"(7:14) 19-D.Whelan punts 46 yards to BUF 6, Center-42-M.Orzech, downed by GB-87-J.Sturdivant. PENALTY on BUF-28-S.Franklin, Offensive Holding, 3 yards, enforced at BUF 6.",punt,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(7:05) 4-J.Cook left tackle to BUF 2 for -1 yards (57-B.Cox).,run,-1.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(6:26) 17-J.Allen pass short right to 88-D.Knox to BUF 7 for 5 yards (25-K.Nixon).,pass,5.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"(5:38) (Shotgun) 17-J.Allen pass incomplete short left to 2-D.Moore (24-C.Valentine). PENALTY on GB-24-C.Valentine, Defensive Pass Interference, 9 yards, enforced at BUF 7 - No Play.",no_play,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(5:33) 17-J.Allen pass short left to 10-K.Shakir ran ob at BUF 22 for 6 yards (58-I.McDuffie).,pass,6.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(5:02) (Shotgun) 10-K.Shakir left end to BUF 17 for -5 yards (24-C.Valentine).,run,-5.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(4:18) (Shotgun) 17-J.Allen pass incomplete deep left to 0-K.Coleman.,pass,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"(4:12) 39-T.Doman punts 52 yards to GB 31, Center-69-R.Ferguson. 13-C.Owen to GB 48 for 17 yards (55-M.Hoecht; 28-S.Franklin).",punt,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(4:01) 8-J.Jacobs up the middle to BUF 35 for 17 yards (24-C.Bishop; 22-A.Hooker).,run,17.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,"(3:34) (No Huddle, Shotgun) 8-J.Jacobs up the middle to BUF 29 for 6 yards (98-T.Sanders).",run,6.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(2:51) (Shotgun) 10-J.Love pass short left to 9-C.Watson to BUF 23 for 6 yards (37-J.Hancock).,pass,6.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(2:13) (Shotgun) 10-J.Love pass short right to 85-T.Kraft pushed ob at BUF 15 for 8 yards (22-A.Hooker).,pass,8.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(1:39) 8-J.Jacobs right guard to BUF 16 for -1 yards (96-D.Walker).,run,-1.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(:55) (Shotgun) 10-J.Love pass short right to 85-T.Kraft to BUF 5 for 11 yards (24-C.Bishop). GB-85-T.Kraft was injured during the play.,pass,11.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,"(:19) (Shotgun) PENALTY on BUF-91-E.Oliver, Neutral Zone Infraction, 2 yards, enforced at BUF 5 - No Play.",no_play,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,END QUARTER 1,,,
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,"(15:00) (Shotgun) 8-J.Jacobs up the middle for 3 yards, TOUCHDOWN.",run,3.0,1.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,"28-T.Smack extra point is GOOD, Center-42-M.Orzech, Holder-19-D.Whelan.",extra_point,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,28-T.Smack kicks 65 yards from GB 35 to BUF 0. 19-G.Dortch to BUF 29 for 29 yards (36-K.Hadden).,kickoff,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(14:51) 17-J.Allen pass short right to 10-K.Shakir ran ob at BUF 34 for 5 yards (25-K.Nixon).,pass,5.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(14:21) 4-J.Cook up the middle to BUF 49 for 15 yards (7-J.Bullard).,run,15.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(13:42) (Shotgun) 17-J.Allen pass short left to 86-D.Kincaid to GB 45 for 6 yards (44-Z.Franklin; 24-C.Valentine).,pass,6.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"(13:19) (No Huddle, Shotgun) 17-J.Allen pass incomplete deep middle to 0-K.Coleman.",pass,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"(13:11) (Shotgun) PENALTY on BUF, Delay of Game, 5 yards, enforced at GB 45 - No Play.",no_play,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(13:11) (Shotgun) 17-J.Allen scrambles up the middle to GB 49 for 1 yard (99-B.Sorrell).,run,1.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"(12:28) 39-T.Doman punts 38 yards to GB 11, Center-69-R.Ferguson, fair catch by 13-C.Owen.",punt,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(12:21) (Shotgun) 8-J.Jacobs left guard to GB 15 for 4 yards (99-T.Parker).,run,4.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(11:42) (Shotgun) 10-J.Love pass short left to 0-M.Golden to GB 35 for 20 yards (22-A.Hooker).,pass,20.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(11:02) (Shotgun) 10-J.Love pass short left to 30-C.Brooks to GB 41 for 6 yards (52-K.Elarms-Orr; 21-D.Igbinosun).,pass,6.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,"(10:16) (Shotgun) PENALTY on GB-70-K.Zeitler, False Start, 5 yards, enforced at GB 41 - No Play.",no_play,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(9:54) (Shotgun) 8-J.Jacobs left guard to GB 37 for 1 yard (9-B.Chubb; 42-D.Williams).,run,1.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(9:20) (Shotgun) 10-J.Love pass deep right to 83-S.Williams pushed ob at BUF 44 for 19 yards (1-M.Hairston).,pass,19.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(8:42) (Shotgun) 10-J.Love pass incomplete short right to 0-M.Golden (1-M.Hairston).,pass,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(8:38) (Shotgun) 10-J.Love pass incomplete deep right to 83-S.Williams.,pass,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,"(8:32) (Shotgun) 10-J.Love pass incomplete short right to 9-C.Watson [24-C.Bishop]. PENALTY on BUF-23-D.Alford, Taunting, 15 yards, enforced at BUF 44. Penalty on BUF-1-M.Hairston, Illegal Contact, declined.",pass,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(8:27) (Shotgun) 8-J.Jacobs right tackle to BUF 25 for 4 yards (96-D.Walker).,run,4.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(7:51) 83-S.Williams left end pushed ob at BUF 1 for 24 yards (47-C.Benford).,run,24.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,"(7:13) 10-J.Love right guard for 1 yard, TOUCHDOWN.",run,1.0,1.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,"28-T.Smack extra point is GOOD, Center-42-M.Orzech, Holder-19-D.Whelan.",extra_point,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"28-T.Smack kicks 65 yards from GB 35 to end zone, Touchback to the BUF 35.",kickoff,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(7:12) 4-J.Cook left guard to BUF 37 for 2 yards (55-C.McClellan).,run,2.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(6:31) 17-J.Allen pass short left to 88-D.Knox pushed ob at BUF 38 for 1 yard (7-J.Bullard).,pass,1.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(5:51) (Shotgun) 17-J.Allen pass short middle to 86-D.Kincaid to GB 48 for 14 yards (44-Z.Franklin).,pass,14.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"(5:28) (No Huddle, Shotgun) 17-J.Allen pass incomplete short right to 2-D.Moore.",pass,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(5:22) (Shotgun) 26-T.Johnson right end to GB 47 for 1 yard (57-B.Cox).,run,1.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(4:40) (Shotgun) 17-J.Allen pass deep middle intended for 86-D.Kincaid INTERCEPTED by 29-X.McKinney [1-M.Parsons] at GB 28. 29-X.McKinney to BUF 49 for 23 yards (10-K.Shakir). BUF-66-C.McGovern was injured during the play.,pass,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,"(4:29) (Shotgun) 10-J.Love pass incomplete deep right to 18-J.Smith. PENALTY on GB-70-K.Zeitler, Offensive Holding, 10 yards, enforced at BUF 49 - No Play.",no_play,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,,,Timeout #1 by GB at 04:19.,no_play,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(4:19) (Shotgun) 10-J.Love pass short left to 86-M.Redman to BUF 47 for 12 yards (8-T.Bernard).,pass,12.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(3:40) (Shotgun) 30-C.Brooks left guard to BUF 38 for 9 yards (8-T.Bernard; 42-D.Williams).,run,9.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,"(2:57) (Shotgun) 10-J.Love pass short middle to 0-M.Golden for 38 yards, TOUCHDOWN.",pass,38.0,1.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,"28-T.Smack extra point is No Good, Wide Right, Center-42-M.Orzech, Holder-19-D.Whelan.",extra_point,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,28-T.Smack kicks 65 yards from GB 35 to BUF 0. 7-R.Davis pushed ob at BUF 32 for 32 yards (87-J.Sturdivant).,kickoff,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(2:40) (Shotgun) 4-J.Cook right guard to BUF 34 for 2 yards (99-B.Sorrell; 63-M.Smith).,run,2.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(2:00) (Shotgun) 17-J.Allen scrambles up the middle to BUF 43 for 9 yards (29-X.McKinney).,run,9.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,,,Timeout #2 by GB at 01:34.,no_play,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(1:34) (Shotgun) 17-J.Allen pass short left to 2-D.Moore ran ob at GB 39 for 18 yards (29-X.McKinney).,pass,18.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"(1:28) (No Huddle, Shotgun) 17-J.Allen pass short right to 10-K.Shakir to GB 39 for no gain (90-L.Van Ness).",pass,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"(1:05) (No Huddle, Shotgun) 17-J.Allen pass short middle to 10-K.Shakir to GB 32 for 7 yards (29-X.McKinney).",pass,7.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,,,Timeout #1 by BUF at 00:58.,no_play,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(:58) (Shotgun) 17-J.Allen pass short left to 10-K.Shakir ran ob at GB 27 for 5 yards (29-X.McKinney).,pass,5.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(:53) (Shotgun) 17-J.Allen pass short middle to 10-K.Shakir to GB 19 for 8 yards (44-Z.Franklin).,pass,8.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"(:38) (No Huddle, Shotgun) 17-J.Allen pass incomplete short left.",pass,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(:34) (Shotgun) 17-J.Allen pass short middle to 2-D.Moore to GB 5 for 14 yards (44-Z.Franklin; 7-J.Bullard).,pass,14.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,,,Timeout #2 by BUF at 00:21.,no_play,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(:21) (Shotgun) 17-J.Allen pass short right to 26-T.Johnson to GB 5 for no gain (25-K.Nixon; 29-X.McKinney).,pass,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,,,Timeout #3 by BUF at 00:14.,no_play,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"(:14) (Shotgun) 17-J.Allen pass short left to 10-K.Shakir for 5 yards, TOUCHDOWN.",pass,5.0,1.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"16-T.Bass extra point is No Good, Wide Left, Center-69-R.Ferguson, Holder-39-T.Doman.",extra_point,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,39-T.Doman kicks 61 yards from BUF 35 to GB 4. 87-J.Sturdivant to GB 29 for 25 yards (56-J.Solomon).,kickoff,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(:02) 10-J.Love kneels to GB 28 for -1 yards.,qb_kneel,-1.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,,,END QUARTER 2,,,
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,39-T.Doman kicks 57 yards from BUF 35 to GB 8. 87-J.Sturdivant to GB 31 for 23 yards (28-S.Franklin; 44-J.Andreessen).,kickoff,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(14:55) (Shotgun) 83-S.Williams right end to GB 33 for 2 yards (23-D.Alford). BUF-23-D.Alford was injured during the play.,run,2.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(14:22) (Shotgun) 10-J.Love pass short left to 83-S.Williams to GB 41 for 8 yards (21-D.Igbinosun).,pass,8.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(13:42) (Shotgun) 8-J.Jacobs left guard to GB 43 for 2 yards (96-D.Walker; 42-D.Williams).,run,2.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,"(13:16) (No Huddle, Shotgun) 10-J.Love pass short left to 8-J.Jacobs to BUF 45 for 12 yards (24-C.Bishop).",pass,12.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(12:28) (Shotgun) 10-J.Love pass short left to 0-M.Golden to BUF 39 for 6 yards (42-D.Williams).,pass,6.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(11:50) (Shotgun) 8-J.Jacobs left tackle to BUF 34 for 5 yards (56-J.Solomon).,run,5.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(11:11) (Shotgun) 16-B.Melton right end to BUF 9 for 25 yards (37-J.Hancock).,run,25.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,"(10:27) (Shotgun) 10-J.Love pass short middle to 9-C.Watson for 9 yards, TOUCHDOWN.",pass,9.0,1.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,"28-T.Smack extra point is GOOD, Center-42-M.Orzech, Holder-19-D.Whelan.",extra_point,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,28-T.Smack kicks 60 yards from GB 35 to BUF 5. 7-R.Davis to BUF 29 for 24 yards (33-E.Williams; 36-K.Hadden).,kickoff,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(10:18) 17-J.Allen pass short middle to 0-K.Coleman to BUF 44 for 15 yards (59-T.Hopper). ** Injury Update: BUF-66-C.McGovern has returned to the game.,pass,15.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(9:45) (Shotgun) 17-J.Allen scrambles right end to BUF 46 for 2 yards (57-B.Cox; 63-M.Smith).,run,2.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(9:03) (Shotgun) 17-J.Allen pass short left to 2-D.Moore to GB 39 for 15 yards (7-J.Bullard).,pass,15.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(8:18) (Shotgun) 17-J.Allen pass short right to 10-K.Shakir to GB 13 for 26 yards (33-E.Williams; 59-T.Hopper).,pass,26.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(7:53) (No Huddle) 4-J.Cook right tackle to GB 8 for 5 yards (29-X.McKinney).,run,5.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"(7:17) PENALTY on BUF-17-J.Allen, False Start, 5 yards, enforced at GB 8 - No Play.",no_play,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(7:00) 17-J.Allen pass short middle to 86-D.Kincaid to GB 9 for 4 yards (59-T.Hopper).,pass,4.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"(6:19) (Shotgun) 17-J.Allen pass short right to 2-D.Moore for 9 yards, TOUCHDOWN.",pass,9.0,1.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"16-T.Bass extra point is GOOD, Center-69-R.Ferguson, Holder-39-T.Doman.",extra_point,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,"39-T.Doman kicks 65 yards from BUF 35 to end zone, Touchback to the GB 35.",kickoff,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,"(6:13) 8-J.Jacobs right tackle to GB 31 for -4 yards (99-T.Parker). PENALTY on BUF-99-T.Parker, Horse Collar Tackle, 15 yards, enforced at GB 35 - No Play.",no_play,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(5:44) (Shotgun) 8-J.Jacobs up the middle to BUF 45 for 5 yards (37-J.Hancock; 91-E.Oliver).,run,5.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(5:06) (Shotgun) 8-J.Jacobs right tackle to BUF 40 for 5 yards (99-T.Parker).,run,5.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(4:23) (Shotgun) 10-J.Love pass incomplete short left to 18-J.Smith.,pass,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(4:18) (Shotgun) 10-J.Love pass incomplete short middle to 9-C.Watson.,pass,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(4:15) (Shotgun) 10-J.Love pass short right to 30-C.Brooks to BUF 41 for -1 yards (3-D.Hamlin).,pass,-1.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,,,Timeout #1 by GB at 03:20.,no_play,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,"(3:20) 28-T.Smack 59 yard field goal is No Good, Short, Center-42-M.Orzech, Holder-19-D.Whelan.",field_goal,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(3:15) 4-J.Cook left guard to GB 46 for 5 yards (33-E.Williams).,run,5.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(2:41) 4-J.Cook up the middle to GB 42 for 4 yards (90-L.Van Ness).,run,4.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(2:10) 4-J.Cook right tackle to GB 34 for 8 yards (44-Z.Franklin).,run,8.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"(1:34) 4-J.Cook right end for 34 yards, TOUCHDOWN.",run,34.0,1.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"16-T.Bass extra point is GOOD, Center-69-R.Ferguson, Holder-39-T.Doman.",extra_point,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,"39-T.Doman kicks 65 yards from BUF 35 to landing zone to end zone, Touchback to the GB 20.",kickoff,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(1:25) 10-J.Love pass short right to 8-J.Jacobs to GB 25 for 5 yards (24-C.Bishop).,pass,5.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(:44) 8-J.Jacobs right tackle to GB 29 for 4 yards (52-K.Elarms-Orr).,run,4.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,END QUARTER 3,,,
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(15:00) 8-J.Jacobs right guard to GB 31 for 2 yards (42-D.Williams; 96-D.Walker).,run,2.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(14:18) (Shotgun) 10-J.Love pass short left to 9-C.Watson to GB 41 for 10 yards (42-D.Williams).,pass,10.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(13:38) (Shotgun) 8-J.Jacobs left guard to GB 46 for 5 yards (91-E.Oliver).,run,5.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(12:59) (Shotgun) 10-J.Love pass short right to 30-C.Brooks to 50 for 4 yards (21-D.Igbinosun).,pass,4.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(12:17) 10-J.Love pass short left to 9-C.Watson pushed ob at BUF 41 for 9 yards (37-J.Hancock).,pass,9.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(11:44) 83-S.Williams right end to BUF 39 for 2 yards (37-J.Hancock).,run,2.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,"(11:18) (No Huddle, Shotgun) 10-J.Love pass short right to 9-C.Watson to BUF 32 for 7 yards (47-C.Benford). BUF-47-C.Benford was injured during the play.",pass,7.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(10:42) (Shotgun) 8-J.Jacobs up the middle to BUF 30 for 2 yards (22-A.Hooker). BUF-22-A.Hooker was injured during the play.,run,2.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,"(10:06) (Shotgun) 10-J.Love pass deep right to 0-M.Golden for 30 yards, TOUCHDOWN [99-T.Parker].",pass,30.0,1.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,"28-T.Smack extra point is GOOD, Center-42-M.Orzech, Holder-19-D.Whelan.",extra_point,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"28-T.Smack kicks 38 yards from GB 35 to BUF 27, short of landing zone. PENALTY on GB-28-T.Smack, Kickoff Short of Landing Zone, placed at BUF 40.",kickoff,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(9:59) (Shotgun) 17-J.Allen pass short right to 4-J.Cook to BUF 45 for 5 yards (7-J.Bullard).,pass,5.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"(9:30) (No Huddle, Shotgun) 17-J.Allen pass short middle to 10-K.Shakir to GB 49 for 6 yards (7-J.Bullard).",pass,6.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"(9:09) (No Huddle, Shotgun) 17-J.Allen pass short right to 4-J.Cook ran ob at GB 46 for 3 yards (59-T.Hopper).",pass,3.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"(8:38) (Shotgun) 17-J.Allen pass short right to 86-D.Kincaid to GB 32 for 14 yards (25-K.Nixon). Penalty on GB-25-K.Nixon, Illegal Contact, declined.",pass,14.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(8:07) (Shotgun) 17-J.Allen scrambles up the middle to GB 16 for 16 yards (57-B.Cox).,run,16.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(7:38) (No Huddle) 7-R.Davis up the middle to GB 10 for 6 yards (44-Z.Franklin).,run,6.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"(7:00) (Shotgun) 17-J.Allen pass short right to 14-T.Shavers for 10 yards, TOUCHDOWN.",pass,10.0,1.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"16-T.Bass extra point is GOOD, Center-69-R.Ferguson, Holder-39-T.Doman.",extra_point,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,"39-T.Doman kicks 61 yards from BUF 35 to GB 4. 16-B.Melton pushed ob at GB 28 for 24 yards (44-J.Andreessen; 83-K.Latu). PENALTY on GB-36-K.Hadden, Unnecessary Roughness, 14 yards, enforced at GB 28.",kickoff,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(6:49) (Shotgun) 8-J.Jacobs up the middle to GB 15 for 1 yard (37-J.Hancock; 42-D.Williams). ** Injury Update: BUF-47-C.Benford has returned to the game. ** Injury Update: BUF-22-A.Hooker has returned to the game.,run,1.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(6:10) (Shotgun) 10-J.Love pass short right to 83-S.Williams ran ob at GB 22 for 7 yards (8-T.Bernard).,pass,7.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(5:39) (Shotgun) 10-J.Love pass incomplete short right to 9-C.Watson.,pass,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,"(5:36) 19-D.Whelan punts 47 yards to BUF 31, Center-42-M.Orzech, downed by GB-59-T.Hopper.",punt,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(5:25) (Shotgun) 17-J.Allen pass incomplete deep left to 0-K.Coleman.,pass,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"(5:20) (Shotgun) 17-J.Allen pass incomplete deep left to 86-D.Kincaid. PENALTY on GB-33-E.Williams, Defensive Pass Interference, 14 yards, enforced at BUF 31 - No Play.",no_play,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(5:15) 4-J.Cook right tackle to BUF 48 for 3 yards (55-C.McClellan).,run,3.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(4:37) (Shotgun) 17-J.Allen scrambles right end to GB 46 for 6 yards (58-I.McDuffie).,run,6.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"(4:08) (No Huddle) 17-J.Allen left guard to GB 44 for 2 yards (7-J.Bullard; 44-Z.Franklin). PENALTY on GB-55-C.McClellan, Defensive Offside, 6 yards, enforced at GB 46 - No Play.",no_play,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(4:04) (Shotgun) 17-J.Allen scrambles right guard to GB 31 for 9 yards (1-M.Parsons).,run,9.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(3:24) 4-J.Cook left guard to GB 28 for 3 yards (29-X.McKinney).,run,3.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(2:45) 17-J.Allen pass short right to 2-D.Moore to GB 13 for 15 yards (33-E.Williams).,pass,15.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(2:00) (Shotgun) 17-J.Allen right tackle to GB 8 for 5 yards (1-M.Parsons).,run,5.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,,,Timeout #2 by GB at 01:54.,no_play,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"(1:54) (Shotgun) 17-J.Allen FUMBLES (Aborted) at GB 13, and recovers at GB 14. 17-J.Allen to GB 11 for 3 yards (1-M.Parsons).",run,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,,,Timeout #3 by GB at 01:50.,no_play,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(1:50) (Shotgun) 17-J.Allen pass short middle to 2-D.Moore to GB 2 for 9 yards (25-K.Nixon).,pass,9.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"(1:08) PENALTY on GB-44-Z.Franklin, Encroachment, 1 yard, enforced at GB 2 - No Play.",no_play,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,(1:08) 17-J.Allen up the middle to GB 1 for no gain (90-L.Van Ness).,run,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,,,Timeout #1 by BUF at 00:24.,no_play,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"(:24) 17-J.Allen left guard for 1 yard, TOUCHDOWN. Penalty on GB-55-C.McClellan, Defensive Offside, declined.",run,1.0,1.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,BUF,GB,"16-T.Bass extra point is No Good, Wide Left, Center-69-R.Ferguson, Holder-39-T.Doman.",extra_point,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,"39-T.Doman kicks 65 yards from BUF 35 to landing zone to end zone, Touchback to the GB 20.",kickoff,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,"(:21) (Shotgun) 10-J.Love pass incomplete deep right to 0-M.Golden (22-A.Hooker, 37-J.Hancock).",pass,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(:14) (Shotgun) 10-J.Love pass incomplete deep left to 83-S.Williams.,pass,0.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,(:09) (Shotgun) 10-J.Love pass deep left to 13-C.Owen to GB 43 for 23 yards (37-J.Hancock).,pass,23.0,0.0
+2026_14_BUF_GB,14,2026-12-13,Sunday,GB,BUF,END GAME,,,
 2026_14_CHI_MIA,14,2026-12-13,Sunday,,,GAME,,,
 2026_14_CHI_MIA,14,2026-12-13,Sunday,CHI,MIA,"38-D.Carlson kicks 39 yards from MIA 35 to CHI 26, short of landing zone. PENALTY on MIA-38-D.Carlson, Kickoff Short of Landing Zone, placed at CHI 40.",kickoff,0.0,0.0
 2026_14_CHI_MIA,14,2026-12-13,Sunday,CHI,MIA,(15:00) 18-C.Williams pass short right to 15-R.Odunze to MIA 49 for 11 yards (8-J.Brents; 10-J.Rodriguez).,pass,11.0,0.0
@@ -34678,6 +34857,352 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_14_KC_CIN,14,2026-12-13,Sunday,CIN,KC,"2-E.McPherson extra point is GOOD, Center-46-W.Wagner, Holder-8-R.Rehkow.",extra_point,0.0,0.0
 2026_14_KC_CIN,14,2026-12-13,Sunday,KC,CIN,2-E.McPherson kicks 65 yards from CIN 35 to KC 0. 10-E.Johnson to KC 33 for 33 yards (37-P.Jules; 25-T.Brooks).,kickoff,0.0,0.0
 2026_14_KC_CIN,14,2026-12-13,Sunday,KC,CIN,END GAME,,,
+2026_14_LAC_LV,14,2026-12-13,Sunday,,,GAME,,,
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,"14-M.Gay kicks 58 yards from LV 35 to LAC 7. 34-K.Mitchell pushed ob at LV 11 for 82 yards (20-I.Pola-Mao). PENALTY on LAC-35-A.Johnson, Offensive Holding, 10 yards, enforced at LAC 30.",kickoff,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(14:45) 10-J.Herbert pass incomplete deep left to 1-Q.Johnston (28-J.McCoy).,pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,"(14:40) (Shotgun) PENALTY on LAC-83-D.Njoku, False Start, 5 yards, enforced at LAC 20 - No Play.",no_play,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(14:40) (Shotgun) 8-O.Hampton right guard to LAC 20 for 5 yards (69-A.Butler; 11-J.Chinn).,run,5.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(13:56) (Shotgun) 10-J.Herbert pass short right to 12-D.Davis to LAC 34 for 14 yards (5-E.Stokes).,pass,14.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(13:20) 8-O.Hampton right tackle to LAC 37 for 3 yards (7-Q.Walker; 11-J.Chinn).,run,3.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(12:46) 8-O.Hampton right guard to LAC 38 for 1 yard (31-T.Stukes).,run,1.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(12:05) (Shotgun) 10-J.Herbert scrambles left guard to LV 48 for 14 yards (11-J.Chinn).,run,14.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(11:25) (Shotgun) 10-J.Herbert pass short right to 15-L.McConkey to LV 42 for 6 yards (11-J.Chinn).,pass,6.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(10:48) (Shotgun) 10-J.Herbert pass short left to 1-Q.Johnston to LV 32 for 10 yards (3-T.Johnson).,pass,10.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(10:10) 8-O.Hampton left tackle to LV 24 for 8 yards (11-J.Chinn).,run,8.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(9:30) 8-O.Hampton up the middle to LV 19 for 5 yards (17-N.Dean).,run,5.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,"(8:50) (Shotgun) 10-J.Herbert pass deep left to 15-L.McConkey for 19 yards, TOUCHDOWN.",pass,19.0,1.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,"11-C.Dicker extra point is GOOD, Center-47-J.Harris, Holder-16-J.Scott.",extra_point,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,11-C.Dicker kicks 64 yards from LAC 35 to LV 1. 81-D.Young to LV 28 for 27 yards (44-S.Matlock; 32-K.Williamson).,kickoff,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(8:38) (Shotgun) 15-F.Mendoza pass short right to 18-J.Bech to LV 39 for 11 yards (4-T.Still; 6-D.Perryman).,pass,11.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(8:06) (No Huddle) 15-F.Mendoza left end ran ob at LV 48 for 9 yards (23-T.Jefferson).,run,9.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(7:36) (Shotgun) Direct snap to 2-A.Jeanty. 2-A.Jeanty up the middle to LAC 49 for 3 yards (23-T.Jefferson; 94-D.Tomlinson).,run,3.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(7:02) (Shotgun) Direct snap to 2-A.Jeanty. 2-A.Jeanty pass short middle to 83-D.Thompkins pushed ob at LAC 44 for 5 yards (6-D.Perryman).,pass,5.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(6:30) (Shotgun) 15-F.Mendoza sacked at LAC 47 for -3 yards (sack split by 99-J.Caldwell and 23-T.Jefferson).,pass,-3.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(5:49) (Shotgun) 15-F.Mendoza pass short right to 89-B.Bowers pushed ob at LAC 32 for 15 yards (20-C.Hart).,pass,15.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(5:21) (Shotgun) 2-A.Jeanty up the middle to LAC 21 for 11 yards (23-T.Jefferson).,run,11.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(5:01) (No Huddle) 2-A.Jeanty left guard to LAC 17 for 4 yards (58-M.Wax; 99-J.Caldwell).,run,4.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,"(4:22) 15-F.Mendoza pass incomplete short left. PENALTY on LV-70-S.Burford, Offensive Holding, 10 yards, enforced at LAC 17 - No Play.",no_play,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(4:16) (Shotgun) 15-F.Mendoza pass incomplete short right to 89-B.Bowers.,pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(4:12) (Shotgun) 2-A.Jeanty up the middle to LAC 20 for 7 yards (23-T.Jefferson).,run,7.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,"(3:34) 14-M.Gay 38 yard field goal is GOOD, Center-47-A.Ward, Holder-6-A.Cole.",field_goal,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,14-M.Gay kicks 62 yards from LV 35 to LAC 3. 34-K.Mitchell pushed ob at LAC 26 for 23 yards (23-D.Laube).,kickoff,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(3:25) (Shotgun) 8-O.Hampton up the middle to LAC 30 for 4 yards (69-A.Butler; 90-B.Cleveland).,run,4.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,"(2:45) (Shotgun) 10-J.Herbert pass deep left to 1-Q.Johnston for 70 yards, TOUCHDOWN.",pass,70.0,1.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,"11-C.Dicker extra point is GOOD, Center-47-J.Harris, Holder-16-J.Scott.",extra_point,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,"11-C.Dicker kicks 62 yards from LAC 35 to LV 3, out of bounds. PENALTY on LAC-11-C.Dicker, Kickoff Out of Bounds, placed at LV 40.",kickoff,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(2:34) 15-F.Mendoza pass incomplete deep left.,pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(2:27) (Shotgun) 15-F.Mendoza pass incomplete short middle to 89-B.Bowers.,pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,"(2:22) (Shotgun) 15-F.Mendoza pass incomplete short right. Penalty on LAC-43-T.Dye, Roughing the Passer, offsetting, enforced at LV 40 - No Play. Penalty on LV-15-F.Mendoza, Intentional Grounding, offsetting.",no_play,,
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(2:18) (Shotgun) 15-F.Mendoza pass short middle to 87-M.Mayer to 50 for 10 yards (43-T.Dye).,pass,10.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(1:37) 4-M.Washington right tackle to LAC 49 for 1 yard (2-E.Molden; 58-M.Wax).,run,1.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(1:01) (Shotgun) 15-F.Mendoza pass incomplete short middle to 89-B.Bowers (4-T.Still).,pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,"(:57) (Shotgun) 15-F.Mendoza pass incomplete deep right to 89-B.Bowers (38-K.Kelly). PENALTY on LAC-38-K.Kelly, Unsportsmanlike Conduct, 15 yards, enforced at LAC 49.",pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(:52) 2-A.Jeanty right end to LAC 26 for 8 yards (50-C.Murphy).,run,8.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(:12) (Shotgun) 2-A.Jeanty left guard to LAC 27 for -1 yards (58-M.Wax).,run,-1.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,END QUARTER 1,,,
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(15:00) (Shotgun) 2-A.Jeanty up the middle to LAC 25 for 2 yards (45-T.Tuipulotu; 93-T.Tart).,run,2.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,"(14:19) Direct snap to 87-M.Mayer. 87-M.Mayer up the middle to LAC 24 for 1 yard (99-J.Caldwell; 45-T.Tuipulotu). PENALTY on LAC-52-K.Mack, Defensive Offside, 6 yards, enforced at LAC 25 - No Play.",no_play,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(13:58) 15-F.Mendoza pass incomplete short left.,pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(13:53) (Shotgun) 4-M.Washington right guard to LAC 18 for 1 yard (99-J.Caldwell; 45-T.Tuipulotu).,run,1.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(13:15) (Shotgun) 15-F.Mendoza pass incomplete short middle to 2-A.Jeanty.,pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,"(13:11) 14-M.Gay 37 yard field goal is GOOD, Center-47-A.Ward, Holder-6-A.Cole.",field_goal,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,14-M.Gay kicks 57 yards from LV 35 to LAC 8. 34-K.Mitchell to LAC 27 for 19 yards (44-T.Eichenberg).,kickoff,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(13:01) 34-K.Mitchell right end to LAC 27 for no gain (69-A.Butler).,run,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(12:20) (Shotgun) 10-J.Herbert pass short left to 83-D.Njoku to LAC 32 for 5 yards (3-T.Johnson).,pass,5.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,"(11:41) (Shotgun) 10-J.Herbert pass incomplete deep right to 1-Q.Johnston. PENALTY on LV-98-M.Crosby, Roughing the Passer, 15 yards, enforced at LAC 32 - No Play.",no_play,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(11:35) (Shotgun) 10-J.Herbert pass incomplete deep left to 84-K.Lambert-Smith.,pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,"(11:29) (Shotgun) 10-J.Herbert pass short right to 8-O.Hampton to LAC 46 for -1 yards (5-E.Stokes; 3-T.Johnson). PENALTY on LV-7-Q.Walker, Illegal Contact, 5 yards, enforced at LAC 47 - No Play.",no_play,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(11:17) 10-J.Herbert scrambles right end pushed ob at LV 28 for 20 yards (31-T.Stukes).,run,20.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(10:38) 10-J.Herbert pass incomplete deep right to 83-D.Njoku.,pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(10:32) (Shotgun) 10-J.Herbert pass short right to 88-C.Kolar to LV 20 for 8 yards (7-Q.Walker).,pass,8.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,"(9:48) (Shotgun) 10-J.Herbert pass short middle to 83-D.Njoku to LV 1 for 19 yards (31-T.Stukes). Los Angeles Chargers challenged the short of the goal line ruling, and the play was Upheld. The ruling on the field stands. (Timeout #1.)",pass,19.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,"(9:11) PENALTY on LAC-69-C.Strange, False Start, 4 yards, enforced at LV 1 - No Play.",no_play,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(9:11) 8-O.Hampton up the middle to LV 3 for 2 yards (7-Q.Walker; 17-N.Dean).,run,2.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,"(8:35) 8-O.Hampton up the middle for 3 yards, TOUCHDOWN. The Replay Official reviewed the runner broke the plane ruling, and the play was REVERSED. 8-O.Hampton up the middle to LV 1 for 2 yards (17-N.Dean).",run,2.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,"(8:23) 10-J.Herbert up the middle for 1 yard, TOUCHDOWN.",run,1.0,1.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,"11-C.Dicker extra point is GOOD, Center-47-J.Harris, Holder-16-J.Scott.",extra_point,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,11-C.Dicker kicks 56 yards from LAC 35 to LV 9. 23-D.Laube to LV 23 for 14 yards (22-G.Smith).,kickoff,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(8:13) (Shotgun) 4-M.Washington up the middle to LV 37 for 14 yards (22-G.Smith).,run,14.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(7:44) 4-M.Washington right guard to LV 48 for 11 yards (90-A.Mesidor; 26-D.Jackson).,run,11.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(7:10) 15-F.Mendoza pass short left to 87-M.Mayer to LV 49 for 1 yard (23-T.Jefferson).,pass,1.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(6:30) 2-A.Jeanty left guard to LV 49 for no gain (99-J.Caldwell; 45-T.Tuipulotu).,run,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,"(5:52) (Shotgun) 15-F.Mendoza scrambles left end pushed ob at LAC 41 for 10 yards (22-G.Smith). PENALTY on LAC-26-D.Jackson, Illegal Contact, 5 yards, enforced at LAC 41.",run,10.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(5:31) (Shotgun) 15-F.Mendoza pass incomplete short middle to 80-I.Thomas.,pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(5:27) (Shotgun) 2-A.Jeanty up the middle to LAC 34 for 2 yards (45-T.Tuipulotu; 50-C.Murphy).,run,2.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(4:51) (Shotgun) 15-F.Mendoza pass short left to 2-A.Jeanty pushed ob at LAC 28 for 6 yards (2-E.Molden; 50-C.Murphy).,pass,6.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,,,Timeout #2 by LAC at 04:21.,no_play,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(4:21) (Shotgun) 15-F.Mendoza pass short right to 89-B.Bowers to LAC 22 for 6 yards (6-D.Perryman).,pass,6.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(3:46) (No Huddle) 2-A.Jeanty right end to LAC 26 for -4 yards (58-M.Wax).,run,-4.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(3:08) (Shotgun) 15-F.Mendoza pass short left to 80-I.Thomas to LAC 22 for 4 yards (45-T.Tuipulotu).,pass,4.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(2:27) (Shotgun) 15-F.Mendoza pass short left to 9-J.Nailor pushed ob at LAC 15 for 7 yards (20-C.Hart).,pass,7.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,,,Timeout #3 by LAC at 02:12.,no_play,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,,,Timeout #1 by LV at 02:12.,no_play,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(2:12) (Shotgun) 15-F.Mendoza pass incomplete short middle to 87-M.Mayer [52-K.Mack].,pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(2:06) 8-O.Hampton left end pushed ob at LAC 19 for 4 yards (17-N.Dean).,run,4.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(2:00) (Shotgun) 10-J.Herbert pass incomplete short middle to 1-Q.Johnston (97-T.Hemingway).,pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(1:56) (Shotgun) 10-J.Herbert pass short left to 1-Q.Johnston to LAC 34 for 15 yards (11-J.Chinn; 28-J.McCoy).,pass,15.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(1:49) (Shotgun) 10-J.Herbert pass deep right to 1-Q.Johnston to LV 30 for 36 yards (3-T.Johnson).,pass,36.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,"(1:15) (No Huddle, Shotgun) 10-J.Herbert pass short right to 8-O.Hampton to LV 23 for 7 yards (17-N.Dean).",pass,7.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,"(:51) (No Huddle, Shotgun) 10-J.Herbert pass incomplete deep right to 88-C.Kolar.",pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(:47) (Shotgun) 10-J.Herbert scrambles left end to LV 19 for 4 yards (17-N.Dean).,run,4.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,"(:23) (No Huddle, Shotgun) 10-J.Herbert pass deep left intended for 15-L.McConkey INTERCEPTED by 28-J.McCoy at LV -2. Touchback.",pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(:18) (Shotgun) 2-A.Jeanty right guard to LV 33 for 13 yards (52-K.Mack; 20-C.Hart).,run,13.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,,,Timeout #2 by LV at 00:12.,no_play,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,"(:12) (Shotgun) 15-F.Mendoza pass short right to 87-M.Mayer to LV 45 for 12 yards (43-T.Dye; 2-E.Molden) [93-T.Tart]. PENALTY on LV, Illegal Shift, 5 yards, enforced at LV 33 - No Play.",no_play,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(:05) (Shotgun) 2-A.Jeanty up the middle to LV 37 for 9 yards (27-R.Mickens).,run,9.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,,,END QUARTER 2,,,
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,11-C.Dicker kicks 58 yards from LAC 35 to LV 7. 23-D.Laube to LV 30 for 23 yards (43-T.Dye; 58-M.Wax).,kickoff,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(14:53) 15-F.Mendoza pass short left to 2-A.Jeanty to LV 34 for 4 yards (53-D.Phillips).,pass,4.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(14:14) 2-A.Jeanty left guard to LV 35 for 1 yard (53-D.Phillips).,run,1.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,"(13:36) (Shotgun) 15-F.Mendoza pass short right to 2-A.Jeanty to 50 for 15 yards (2-E.Molden). Penalty on LAC-90-A.Mesidor, Defensive Offside, declined.",pass,15.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(13:17) (Shotgun) 15-F.Mendoza pass deep middle to 89-B.Bowers pushed ob at LAC 16 for 34 yards (2-E.Molden).,pass,34.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(12:44) 4-M.Washington left guard to LAC 12 for 4 yards (27-R.Mickens).,run,4.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(12:08) 2-A.Jeanty up the middle to LAC 16 for -4 yards (46-A.Smith).,run,-4.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(11:25) (Shotgun) 15-F.Mendoza pass incomplete short middle to 9-J.Nailor.,pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,"(11:18) 14-M.Gay 34 yard field goal is GOOD, Center-47-A.Ward, Holder-6-A.Cole.",field_goal,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,"14-M.Gay kicks 59 yards from LV 35 to LAC 6, out of bounds. PENALTY on LV-14-M.Gay, Kickoff Out of Bounds, placed at LAC 40.",kickoff,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(11:14) 8-O.Hampton up the middle to LAC 39 for -1 yards (3-T.Johnson).,run,-1.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(10:37) (Shotgun) 10-J.Herbert sacked at LAC 33 for -6 yards (sack split by 97-T.Hemingway and 7-Q.Walker).,pass,-6.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(9:54) (Shotgun) 10-J.Herbert pass short left to 15-L.McConkey to LAC 38 for 5 yards (51-M.Koonce).,pass,5.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,"(9:13) 16-J.Scott punts 44 yards to LV 18, Center-47-J.Harris, fair catch by 83-D.Thompkins.",punt,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(9:04) (Shotgun) 4-M.Washington right guard to LV 22 for 4 yards (45-T.Tuipulotu; 58-M.Wax).,run,4.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(8:33) (Shotgun) 15-F.Mendoza pass short left to 34-C.Heyward pushed ob at LV 29 for 7 yards (53-D.Phillips).,pass,7.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(8:03) 15-F.Mendoza pass incomplete short right to 9-J.Nailor (26-D.Jackson).,pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(7:59) (Shotgun) 15-F.Mendoza pass short middle to 87-M.Mayer to LV 45 for 16 yards (2-E.Molden).,pass,16.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(7:20) 2-A.Jeanty right end to LV 40 for -5 yards (52-K.Mack).,run,-5.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(6:44) (Shotgun) 15-F.Mendoza pass incomplete deep right to 9-J.Nailor.,pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(6:36) (Shotgun) 15-F.Mendoza pass deep left to 1-T.Tucker pushed ob at LAC 41 for 19 yards (46-A.Smith).,pass,19.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,"(6:14) (No Huddle, Shotgun) 15-F.Mendoza pass short middle to 2-A.Jeanty to LAC 37 for 4 yards (46-A.Smith).",pass,4.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(5:31) 4-M.Washington left tackle to LAC 35 for 2 yards (92-J.Eboigbe).,run,2.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,"(4:49) (Shotgun) 15-F.Mendoza sacked at LAC 38 for -3 yards (52-K.Mack). FUMBLES (52-K.Mack) [52-K.Mack], touched at LAC 37, and recovers at LAC 36.",pass,-1.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,"(3:59) 14-M.Gay 54 yard field goal is GOOD, Center-47-A.Ward, Holder-6-A.Cole.",field_goal,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,14-M.Gay kicks 63 yards from LV 35 to LAC 2. 34-K.Mitchell to LAC 32 for 30 yards (55-C.Lindenberg).,kickoff,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(3:47) 10-J.Herbert pass short left to 15-L.McConkey to LAC 35 for 3 yards (11-J.Chinn).,pass,3.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(3:08) (Shotgun) 10-J.Herbert pass incomplete deep left to 1-Q.Johnston (28-J.McCoy).,pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(3:02) (Shotgun) 10-J.Herbert pass short right to 15-L.McConkey to LV 42 for 23 yards (3-T.Johnson).,pass,23.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(2:20) 8-O.Hampton right guard to LV 40 for 2 yards (17-N.Dean).,run,2.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(1:41) (Shotgun) 10-J.Herbert pass short right to 86-O.Gadsden to LV 34 for 6 yards (5-E.Stokes).,pass,6.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(1:00) (Shotgun) 10-J.Herbert scrambles right tackle pushed ob at LV 22 for 12 yards (17-N.Dean).,run,12.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(:18) 10-J.Herbert pass incomplete short left [98-M.Crosby].,pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(:14) (Shotgun) 10-J.Herbert pass short left to 1-Q.Johnston to LV 17 for 5 yards (3-T.Johnson).,pass,5.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,END QUARTER 3,,,
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,"(15:00) (Shotgun) 10-J.Herbert pass short left to 86-O.Gadsden for 17 yards, TOUCHDOWN [7-Q.Walker].",pass,17.0,1.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,TWO-POINT CONVERSION ATTEMPT. 10-J.Herbert pass to 34-K.Mitchell is incomplete. ATTEMPT FAILS.,pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,11-C.Dicker kicks 56 yards from LAC 35 to LV 9. 23-D.Laube to LV 38 for 29 yards (43-T.Dye).,kickoff,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(14:47) (Shotgun) 15-F.Mendoza sacked at LV 30 for -8 yards (52-K.Mack).,pass,-8.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(14:10) (Shotgun) 15-F.Mendoza pass deep middle to 18-J.Bech to LAC 27 for 43 yards (27-R.Mickens). LV-18-J.Bech was injured during the play.,pass,43.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(13:21) 15-F.Mendoza pass incomplete short middle to 2-A.Jeanty.,pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(13:16) (Shotgun) 15-F.Mendoza pass incomplete short middle to 2-A.Jeanty.,pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(13:13) (Shotgun) 15-F.Mendoza sacked at LAC 31 for -4 yards (sack split by 2-E.Molden and 50-C.Murphy).,pass,-4.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,"(12:36) 14-M.Gay 49 yard field goal is No Good, Wide Right, Center-47-A.Ward, Holder-6-A.Cole.",field_goal,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(12:31) 8-O.Hampton left tackle to LAC 39 for no gain (17-N.Dean).,run,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(11:54) (Shotgun) 10-J.Herbert pass short right to 15-L.McConkey to LAC 43 for 4 yards (3-T.Johnson).,pass,4.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(11:11) (Shotgun) 10-J.Herbert scrambles up the middle to LV 48 for 9 yards (5-E.Stokes).,run,9.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(10:32) (Shotgun) 8-O.Hampton left tackle to LV 42 for 6 yards (95-K.Paye).,run,6.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(9:53) (Shotgun) 8-O.Hampton up the middle to LV 37 for 5 yards (3-T.Johnson).,run,5.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(9:09) (Shotgun) 8-O.Hampton up the middle to LV 35 for 2 yards (95-K.Paye; 17-N.Dean).,run,2.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(8:27) 10-J.Herbert sacked at LV 36 for -1 yards (5-E.Stokes).,pass,-1.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,,,Timeout #1 by LAC at 07:40.,no_play,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(7:40) (Shotgun) 10-J.Herbert sacked at LV 42 for -6 yards (95-K.Paye).,pass,-6.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,"(6:53) (Punt formation) PENALTY on LAC, Delay of Game, 5 yards, enforced at LV 42 - No Play.",no_play,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,"(6:53) 16-J.Scott punts 42 yards to LV 5, Center-47-J.Harris, downed by LAC-84-K.Lambert-Smith.",punt,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(6:43) 15-F.Mendoza pass short middle to 80-I.Thomas to LV 14 for 9 yards (53-D.Phillips).,pass,9.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(6:16) (Shotgun) 15-F.Mendoza sacked at LV 4 for -10 yards (93-T.Tart).,pass,-10.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,"(5:47) (No Huddle, Shotgun) 15-F.Mendoza pass incomplete short middle to 2-A.Jeanty.",pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(5:42) (Shotgun) 15-F.Mendoza pass incomplete short right to 87-M.Mayer (53-D.Phillips).,pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,,,Timeout #2 by LAC at 05:36.,no_play,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,"(5:36) 8-O.Hampton up the middle for 4 yards, TOUCHDOWN.",run,4.0,1.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,"11-C.Dicker extra point is GOOD, Center-47-J.Harris, Holder-16-J.Scott.",extra_point,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,"11-C.Dicker kicks 65 yards from LAC 35 to end zone, Touchback to the LV 35.",kickoff,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(5:33) (Shotgun) 2-A.Jeanty left tackle to LV 43 for 8 yards (53-D.Phillips; 2-E.Molden).,run,8.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,"(5:12) (No Huddle, Shotgun) 12-A.O'Connell pass incomplete short left to 2-A.Jeanty (43-T.Dye).",pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(5:06) (Shotgun) 23-D.Laube up the middle to LV 45 for 2 yards (43-T.Dye).,run,2.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,"(4:44) (No Huddle, Shotgun) 12-A.O'Connell pass short middle intended for 87-M.Mayer INTERCEPTED by 53-D.Phillips at LAC 44. 53-D.Phillips to LAC 44 for no gain (87-M.Mayer). The Replay Official reviewed the interception ruling, and the play was REVERSED. (No Huddle, Shotgun) 12-A.O'Connell pass incomplete short middle to 87-M.Mayer (53-D.Phillips).",pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(4:38) (Shotgun) 12-A.O'Connell pass short left to 1-T.Tucker pushed ob at LAC 44 for 11 yards (22-G.Smith).,pass,11.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(4:32) (Shotgun) 12-A.O'Connell sacked at LV 48 for -8 yards (45-T.Tuipulotu).,pass,-8.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,"(4:05) (No Huddle, Shotgun) 12-A.O'Connell pass incomplete short left to 81-D.Young.",pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(4:00) (Shotgun) 12-A.O'Connell pass deep middle to 83-D.Thompkins to LAC 34 for 18 yards (26-D.Jackson).,pass,18.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,"(3:39) (No Huddle, Shotgun) 12-A.O'Connell pass deep right to 1-T.Tucker for 34 yards, TOUCHDOWN.",pass,34.0,1.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,TWO-POINT CONVERSION ATTEMPT. 12-A.O'Connell pass to 9-J.Nailor is incomplete. ATTEMPT FAILS.,pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,"44-T.Eichenberg kicks onside 3 yards from LV 35 to LV 38. 43-T.Dye for 38 yards, TOUCHDOWN.",kickoff,0.0,1.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,"11-C.Dicker extra point is GOOD, Center-47-J.Harris, Holder-16-J.Scott.",extra_point,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,"11-C.Dicker kicks 65 yards from LAC 35 to end zone, Touchback to the LV 35.",kickoff,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(3:27) (Shotgun) 12-A.O'Connell pass short right to 1-T.Tucker to LAC 48 for 17 yards (4-T.Still; 27-R.Mickens).,pass,17.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,"(3:07) (No Huddle, Shotgun) 12-A.O'Connell pass short right to 1-T.Tucker to LAC 42 for 6 yards (4-T.Still).",pass,6.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,"(2:48) (No Huddle, Shotgun) 12-A.O'Connell pass incomplete short right to 1-T.Tucker.",pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(2:43) (Shotgun) 12-A.O'Connell pass short left to 23-D.Laube pushed ob at LAC 36 for 6 yards (53-D.Phillips).,pass,6.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,"(2:37) (Shotgun) PENALTY on LV-76-C.Rogers, False Start, 5 yards, enforced at LAC 36 - No Play.",no_play,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(2:37) (Shotgun) 12-A.O'Connell pass incomplete deep right to 1-T.Tucker (4-T.Still).,pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(2:30) (Shotgun) 12-A.O'Connell sacked at LAC 48 for -7 yards (53-D.Phillips).,pass,-7.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(2:00) (Shotgun) 12-A.O'Connell pass incomplete short middle.,pass,0.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LV,LAC,(1:57) (Shotgun) 4-M.Washington up the middle to LAC 27 for 21 yards (22-G.Smith).,run,21.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(1:44) 10-J.Herbert kneels to LAC 26 for -1 yards.,qb_kneel,-1.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(1:03) 10-J.Herbert kneels to LAC 25 for -1 yards.,qb_kneel,-1.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,(:35) 10-J.Herbert kneels to LAC 24 for -1 yards.,qb_kneel,-1.0,0.0
+2026_14_LAC_LV,14,2026-12-13,Sunday,LAC,LV,END GAME,,,
+2026_14_LA_SF,14,2026-12-13,Sunday,,,GAME,,,
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,15-C.Waitman kicks 63 yards from SF 35 to LA 2. 20-R.Rivers to LA 30 for 28 yards (36-M.Sigle).,kickoff,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(14:53) 24-B.Corum up the middle to LA 34 for 4 yards (97-N.Bosa).,run,4.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(14:13) 9-M.Stafford sacked at LA 25 for -9 yards (92-O.Odighizuwa).,pass,-9.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(13:31) (Shotgun) 24-B.Corum left guard to LA 30 for 5 yards (94-R.Height; 99-D.Buckner).,run,5.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,"(12:58) 38-B.Baringer punts 52 yards to SF 18, Center-49-J.Cardona. 17-J.Watkins to SF 26 for 8 yards (44-G.Stuard; 58-J.Rhattigan).",punt,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,"(12:47) 23-C.McCaffrey right guard to SF 25 for -1 yards (55-B.Fiske, 99-A.Donald).",run,-1.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(12:06) (Shotgun) 13-B.Purdy pass short left to 44-K.Juszczyk to SF 31 for 6 yards (37-Q.Lake).,pass,6.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(11:28) (Shotgun) 13-B.Purdy pass incomplete short right to 5-M.Evans (22-T.McDuffie).,pass,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,"(11:24) 15-C.Waitman punts 49 yards to LA 20, Center-46-J.Weeks, out of bounds.",punt,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(11:17) 24-B.Corum up the middle pushed ob at SF 33 for 47 yards (0-R.Green).,run,47.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(10:36) 24-B.Corum up the middle to SF 24 for 9 yards (53-J.Dugger; 36-M.Sigle).,run,9.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(9:56) 23-K.Williams right guard to SF 16 for 8 yards (27-J.Brown).,run,8.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(9:10) 9-M.Stafford pass short left to 86-M.Klare to SF 5 for 11 yards (36-M.Sigle).,pass,11.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(8:29) 9-M.Stafford up the middle to SF 9 for -4 yards (65-M.Jackson).,run,-4.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(7:48) (Shotgun) 9-M.Stafford pass incomplete short middle to 84-C.Parkinson (54-F.Warner).,pass,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(7:43) (Shotgun) 9-M.Stafford pass incomplete short left to 6-C.Daniels.,pass,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,"(7:39) 19-B.McManus 27 yard field goal is GOOD, Center-49-J.Cardona, Holder-38-B.Baringer.",field_goal,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,"16-J.Karty kicks 65 yards from LA 35 to landing zone to end zone, Touchback to the SF 20.",kickoff,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(7:34) (Shotgun) 13-B.Purdy pass short left to 19-D.Samuel to SF 25 for 5 yards (53-N.Landman).,pass,5.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,"(6:55) (Shotgun) 13-B.Purdy pass incomplete short left. PENALTY on SF-77-D.Puni, Offensive Holding, 10 yards, enforced at SF 25 - No Play.",no_play,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,"(6:45) (Shotgun) 13-B.Purdy pass deep left to 19-D.Samuel to LA 33 for 52 yards (3-K.Curl). Penalty on LA-99-A.Donald, Defensive Offside, declined.",pass,52.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(6:21) (Shotgun) 13-B.Purdy pass short right to 3-K.Allen pushed ob at LA 20 for 13 yards (3-K.Curl).,pass,13.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(5:46) 19-D.Samuel left end pushed ob at LA 18 for 2 yards (1-E.Forbes).,run,2.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(5:05) 23-C.McCaffrey right guard to LA 13 for 5 yards (57-T.Hamilton).,run,5.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,"(4:21) (Shotgun) 13-B.Purdy pass short left to 85-G.Kittle for 13 yards, TOUCHDOWN.",pass,13.0,1.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,"18-E.Pineiro extra point is GOOD, Center-46-J.Weeks, Holder-15-C.Waitman.",extra_point,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,15-C.Waitman kicks 59 yards from SF 35 to LA 6. 20-R.Rivers to LA 28 for 22 yards (33-S.Neal).,kickoff,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(4:10) 23-K.Williams up the middle to LA 30 for 2 yards (65-M.Jackson; 92-O.Odighizuwa).,run,2.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(3:32) 9-M.Stafford pass short right to 89-T.Higbee to LA 30 for no gain (27-J.Brown).,pass,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,"(2:48) (Shotgun) 9-M.Stafford pass short left to 89-T.Higbee to SF 45 for 25 yards (20-U.Stout; 27-J.Brown). PENALTY on SF-97-N.Bosa, Roughing the Passer, 15 yards, enforced at SF 45.",pass,25.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(2:15) (Shotgun) 9-M.Stafford pass short left to 24-B.Corum to SF 12 for 18 yards (54-F.Warner).,pass,18.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(1:30) 24-B.Corum right guard to SF 9 for 3 yards (55-S.Valdez; 0-R.Green).,run,3.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,,,Timeout #1 by LA at 00:47.,no_play,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(:47) 23-K.Williams up the middle to SF 6 for 3 yards (97-N.Bosa; 99-D.Buckner).,run,3.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(:03) (Shotgun) 9-M.Stafford pass incomplete short left to 89-T.Higbee [97-N.Bosa].,pass,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,END QUARTER 1,,,
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,"(15:00) (Shotgun) PENALTY on LA, Delay of Game, 5 yards, enforced at SF 6 - No Play.",no_play,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,"(15:00) 19-B.McManus 29 yard field goal is GOOD, Center-49-J.Cardona, Holder-38-B.Baringer.",field_goal,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,16-J.Karty kicks 63 yards from LA 35 to SF 2. 17-J.Watkins to SF 27 for 25 yards (2-J.McCollough; 58-J.Rhattigan).,kickoff,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(14:50) (Shotgun) 26-K.Black up the middle to SF 30 for 3 yards (57-T.Hamilton).,run,3.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(14:21) (Shotgun) 13-B.Purdy pass short middle to 3-K.Allen to SF 42 for 12 yards (37-Q.Lake).,pass,12.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(13:42) 13-B.Purdy scrambles left end to LA 45 for 13 yards (3-K.Curl).,run,13.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(13:05) 23-C.McCaffrey right guard to LA 37 for 8 yards (37-Q.Lake).,run,8.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(12:33) 13-B.Purdy up the middle to LA 35 for 2 yards (0-B.Young).,run,2.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(11:53) 13-B.Purdy pass short middle to 23-C.McCaffrey to LA 29 for 6 yards (10-J.Stewart).,pass,6.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(11:08) 23-C.McCaffrey left tackle to LA 26 for 3 yards (53-N.Landman).,run,3.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(10:26) 23-C.McCaffrey right end to LA 15 for 11 yards (53-N.Landman).,run,11.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(9:48) (Shotgun) 13-B.Purdy pass short left to 19-D.Samuel to LA 6 for 9 yards (53-N.Landman).,pass,9.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(9:05) 44-K.Juszczyk up the middle to LA 6 for no gain (37-Q.Lake).,run,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(8:30) 13-B.Purdy up the middle to LA 5 for 1 yard (90-T.Davis).,run,1.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(7:46) (Shotgun) 23-C.McCaffrey left end to LA 5 for no gain (55-B.Fiske).,run,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,"(7:08) (Shotgun) 13-B.Purdy pass short middle to 44-K.Juszczyk for 5 yards, TOUCHDOWN.",pass,5.0,1.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,"18-E.Pineiro extra point is GOOD, Center-46-J.Weeks, Holder-15-C.Waitman.",extra_point,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,"15-C.Waitman kicks 65 yards from SF 35 to LA 0. 20-R.Rivers pushed ob at LA 26 for 26 yards (53-J.Dugger). PENALTY on LA-44-G.Stuard, Offensive Holding, 10 yards, enforced at LA 24.",kickoff,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(6:59) 24-B.Corum left end to LA 23 for 9 yards (54-F.Warner).,run,9.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(6:21) 24-B.Corum left guard to LA 28 for 5 yards (54-F.Warner).,run,5.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(5:42) 9-M.Stafford sacked at LA 20 for -8 yards (sack split by 20-U.Stout and 55-S.Valdez).,pass,-8.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,,,Timeout #2 by LA at 04:58.,no_play,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(4:58) (Shotgun) 9-M.Stafford pass short right to 4-K.Mumpfield to LA 29 for 9 yards (54-F.Warner).,pass,9.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(4:12) (Shotgun) 9-M.Stafford pass incomplete short left to 89-T.Higbee (99-D.Buckner).,pass,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,"(4:08) 38-B.Baringer punts 67 yards to SF 4, Center-49-J.Cardona. 17-J.Watkins to SF 13 for 9 yards (36-M.Pulley; 43-J.Stoll).",punt,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(3:55) 23-C.McCaffrey right tackle to SF 20 for 7 yards (53-N.Landman; 3-K.Curl).,run,7.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(3:17) 23-C.McCaffrey left guard to SF 28 for 8 yards (3-K.Curl).,run,8.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(2:35) 13-B.Purdy scrambles right end to SF 33 for 5 yards (1-E.Forbes).,run,5.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(2:00) (Shotgun) 13-B.Purdy pass deep left to 5-M.Evans to LA 49 for 18 yards (22-T.McDuffie).,pass,18.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(1:21) (Shotgun) 13-B.Purdy pass short left to 11-D.Robinson pushed ob at LA 33 for 16 yards (3-K.Curl).,pass,16.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(1:15) (Shotgun) 13-B.Purdy pass incomplete short right to 85-G.Kittle.,pass,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(1:10) (Shotgun) 13-B.Purdy pass short right to 23-C.McCaffrey to LA 32 for 1 yard (99-A.Donald).,pass,1.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(:28) (Shotgun) 13-B.Purdy pass incomplete deep right to 19-D.Samuel.,pass,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,"(:21) 18-E.Pineiro 51 yard field goal is GOOD, Center-46-J.Weeks, Holder-15-C.Waitman.",field_goal,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,15-C.Waitman kicks 62 yards from SF 35 to LA 3. 20-R.Rivers to LA 32 for 29 yards (51-L.Gifford; 29-J.James).,kickoff,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(:10) (Shotgun) 9-M.Stafford pass incomplete short middle to 89-T.Higbee (57-D.Greenlaw).,pass,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(:06) (Shotgun) 23-K.Williams up the middle to 50 for 18 yards (36-M.Sigle; 20-U.Stout).,run,18.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,,,END QUARTER 2,,,
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,16-J.Karty kicks 50 yards from LA 35 to SF 15. 17-J.Watkins to SF 27 for 12 yards (26-D.Williams).,kickoff,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(14:57) (Shotgun) 23-C.McCaffrey right guard to SF 27 for no gain (99-A.Donald; 91-K.Turner).,run,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(14:18) (Shotgun) 13-B.Purdy pass incomplete short right [3-K.Curl].,pass,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(14:13) (Shotgun) 13-B.Purdy pass short middle to 23-C.McCaffrey to LA 43 for 30 yards (22-T.McDuffie).,pass,30.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(13:28) (Shotgun) 13-B.Purdy pass short right to 19-D.Samuel pushed ob at LA 38 for 5 yards (53-N.Landman).,pass,5.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(12:50) 26-K.Black left end to LA 24 for 14 yards (90-T.Davis; 5-K.Kinchens).,run,14.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,,,Timeout #1 by SF at 12:06.,no_play,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,"(12:06) 26-K.Black right end for 24 yards, TOUCHDOWN.",run,24.0,1.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,"18-E.Pineiro extra point is GOOD, Center-46-J.Weeks, Holder-15-C.Waitman.",extra_point,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,15-C.Waitman kicks 61 yards from SF 35 to LA 4. 20-R.Rivers to LA 28 for 24 yards (53-J.Dugger).,kickoff,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(11:51) 9-M.Stafford sacked at LA 19 for -9 yards (36-M.Sigle).,pass,-9.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(11:07) (Shotgun) 9-M.Stafford pass deep right to 8-T.Atwell to LA 40 for 21 yards (0-R.Green).,pass,21.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,"(10:43) (No Huddle, Shotgun) 9-M.Stafford pass incomplete short right to 89-T.Higbee (57-D.Greenlaw).",pass,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(10:38) (Shotgun) 9-M.Stafford pass short middle to 14-X.Smith to LA 45 for 5 yards (2-D.Lenoir).,pass,5.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(9:56) (Shotgun) 9-M.Stafford pass incomplete short right to 89-T.Higbee.,pass,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,"(9:53) 38-B.Baringer punts 45 yards to SF 10, Center-49-J.Cardona, fair catch by 17-J.Watkins.",punt,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(9:45) (Shotgun) 13-B.Purdy pass incomplete short left to 44-K.Juszczyk.,pass,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(9:37) 23-C.McCaffrey up the middle to SF 16 for 6 yards (57-T.Hamilton).,run,6.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(8:56) (Shotgun) 13-B.Purdy pass incomplete short right to 23-C.McCaffrey [55-B.Fiske].,pass,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,"(8:50) 15-C.Waitman punts 54 yards to LA 30, Center-46-J.Weeks. 14-X.Smith to LA 47 for 17 yards (9-B.Willis; 44-K.Juszczyk).",punt,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(8:39) (Shotgun) 24-B.Corum up the middle to SF 46 for 7 yards (27-J.Brown; 20-U.Stout).,run,7.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(7:58) (Shotgun) 9-M.Stafford pass short left to 84-C.Parkinson to SF 39 for 7 yards (54-F.Warner; 57-D.Greenlaw).,pass,7.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(7:11) 24-B.Corum up the middle to SF 39 for no gain (27-J.Brown).,run,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(6:31) (Shotgun) 9-M.Stafford pass deep right to 8-T.Atwell to SF 23 for 16 yards (36-M.Sigle).,pass,16.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(5:44) 24-B.Corum right guard to SF 22 for 1 yard (20-U.Stout).,run,1.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(5:06) (Shotgun) 9-M.Stafford pass incomplete short right to 89-T.Higbee (54-F.Warner) [97-N.Bosa].,pass,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,"(5:02) (Shotgun) 9-M.Stafford pass deep left to 8-T.Atwell for 22 yards, TOUCHDOWN NULLIFIED by Penalty. PENALTY on LA-89-T.Higbee, Offensive Pass Interference, 10 yards, enforced at SF 22 - No Play.",no_play,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,,,Timeout #1 by LA at 04:57.,no_play,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(4:57) (Shotgun) 23-K.Williams up the middle to SF 31 for 1 yard (99-D.Buckner).,run,1.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,"(4:19) 19-B.McManus 49 yard field goal is GOOD, Center-49-J.Cardona, Holder-38-B.Baringer.",field_goal,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,"16-J.Karty kicks 65 yards from LA 35 to end zone, Touchback to the SF 35.",kickoff,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(4:13) (Shotgun) 26-K.Black up the middle to SF 37 for 2 yards (53-N.Landman).,run,2.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,"(3:31) (Shotgun) 13-B.Purdy pass short left to 26-K.Black to SF 43 for 6 yards (53-N.Landman; 1-E.Forbes). FUMBLES (53-N.Landman), and recovers at SF 43.",pass,6.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(2:49) (Shotgun) 13-B.Purdy pass short right to 85-G.Kittle to SF 47 for 4 yards (37-Q.Lake).,pass,4.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(2:05) 13-B.Purdy scrambles right tackle to 50 for 3 yards (3-K.Curl).,run,3.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(1:23) 23-C.McCaffrey right end to LA 45 for 5 yards (0-B.Young; 37-Q.Lake).,run,5.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(:39) (Shotgun) 13-B.Purdy pass short right to 85-G.Kittle to LA 42 for 3 yards (3-K.Curl).,pass,3.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,END QUARTER 3,,,
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(15:00) (Shotgun) Direct snap to 19-D.Samuel. 13-B.Purdy pass short left to 19-D.Samuel to LA 39 for 3 yards (3-K.Curl).,pass,3.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(14:19) (Shotgun) 23-C.McCaffrey up the middle to LA 34 for 5 yards (5-K.Kinchens; 56-S.Dolac).,run,5.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(13:37) 13-B.Purdy pass short right to 3-K.Allen pushed ob at LA 30 for 4 yards (1-E.Forbes) [91-K.Turner].,pass,4.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(12:56) 26-K.Black right end to LA 18 for 12 yards (37-Q.Lake; 57-T.Hamilton).,run,12.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(12:15) 26-K.Black right end to LA 19 for -1 yards (3-K.Curl).,run,-1.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(11:33) (Shotgun) 13-B.Purdy scrambles left guard to LA 16 for 3 yards (56-S.Dolac).,run,3.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(10:51) (Shotgun) 13-B.Purdy sacked at LA 24 for -8 yards (37-Q.Lake).,pass,-8.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,"(10:12) 18-E.Pineiro 42 yard field goal is GOOD, Center-46-J.Weeks, Holder-15-C.Waitman.",field_goal,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,"15-C.Waitman kicks 65 yards from SF 35 to end zone, Touchback to the LA 35.",kickoff,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(10:07) (Shotgun) 9-M.Stafford pass short right to 84-C.Parkinson pushed ob at LA 49 for 14 yards (0-R.Green).,pass,14.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,"(9:53) (No Huddle, Shotgun) 9-M.Stafford pass incomplete deep right to 8-T.Atwell.",pass,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(9:46) (Shotgun) 9-M.Stafford pass short middle intended for 84-C.Parkinson INTERCEPTED by 20-U.Stout at SF 45. 20-U.Stout ran ob at LA 41 for 14 yards (77-A.Jackson).,pass,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(9:36) 23-C.McCaffrey right tackle to LA 32 for 9 yards (37-Q.Lake; 0-B.Young).,run,9.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(8:57) 13-B.Purdy up the middle to LA 30 for 2 yards (55-B.Fiske).,run,2.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(8:17) 23-C.McCaffrey right tackle to LA 26 for 4 yards (0-B.Young).,run,4.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(7:34) 13-B.Purdy pass incomplete short right to 5-M.Evans.,pass,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(7:31) (Shotgun) 13-B.Purdy pass incomplete short middle to 19-D.Samuel.,pass,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,"(7:28) 18-E.Pineiro 45 yard field goal is No Good, Wide Right, Center-46-J.Weeks, Holder-15-C.Waitman.",field_goal,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(7:23) (Shotgun) 9-M.Stafford pass short left to 4-K.Mumpfield to LA 41 for 6 yards (2-D.Lenoir).,pass,6.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,"(6:59) (No Huddle, Shotgun) 9-M.Stafford pass short middle to 4-K.Mumpfield to 50 for 9 yards (2-D.Lenoir).",pass,9.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,"(6:37) (No Huddle, Shotgun) 9-M.Stafford pass incomplete deep left to 4-K.Mumpfield.",pass,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(6:31) (Shotgun) 9-M.Stafford pass short right to 8-T.Atwell to SF 39 for 11 yards (0-R.Green).,pass,11.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,"(6:04) (No Huddle, Shotgun) 9-M.Stafford pass short left to 14-X.Smith to SF 32 for 7 yards (20-U.Stout).",pass,7.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,"(5:33) (No Huddle, Shotgun) 9-M.Stafford pass short middle to 84-C.Parkinson to SF 24 for 8 yards (54-F.Warner).",pass,8.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,"(5:06) (No Huddle, Shotgun) 9-M.Stafford pass short right to 84-C.Parkinson to SF 10 for 14 yards (57-D.Greenlaw; 0-R.Green).",pass,14.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(4:22) 23-K.Williams right guard to SF 7 for 3 yards (27-J.Brown; 99-D.Buckner).,run,3.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(3:46) (Shotgun) 24-B.Corum left guard to SF 4 for 3 yards (36-M.Sigle; 57-D.Greenlaw).,run,3.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(3:05) (Shotgun) 9-M.Stafford sacked at SF 15 for -11 yards (97-N.Bosa).,pass,-11.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,"(2:25) 19-B.McManus 33 yard field goal is GOOD, Center-49-J.Cardona, Holder-38-B.Baringer.",field_goal,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,19-B.McManus kicks onside 11 yards from LA 35 to LA 46. 3-K.Allen (didn't try to advance) to LA 46 for no gain.,kickoff,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(2:19) 23-C.McCaffrey up the middle to LA 43 for 3 yards (3-K.Curl; 53-N.Landman).,run,3.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,,,Timeout #2 by LA at 02:14.,no_play,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(2:14) 23-C.McCaffrey left end to LA 47 for -4 yards (53-N.Landman).,run,-4.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,,,Timeout #3 by LA at 02:11.,no_play,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(2:11) (Shotgun) 13-B.Purdy pass short right to 19-D.Samuel to LA 41 for 6 yards (91-K.Turner; 90-T.Davis).,pass,6.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,"(2:00) (Punt formation) PENALTY on SF-22-N.Hobbs, False Start, 5 yards, enforced at LA 41 - No Play.",no_play,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,"(2:00) 15-C.Waitman punts 42 yards to LA 4, Center-46-J.Weeks, out of bounds.",punt,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(1:54) (Shotgun) 9-M.Stafford pass short middle to 4-K.Mumpfield to LA 9 for 5 yards (27-J.Brown).,pass,5.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,"(1:35) (No Huddle, Shotgun) 9-M.Stafford pass deep left to 4-K.Mumpfield pushed ob at LA 27 for 18 yards (22-N.Hobbs).",pass,18.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,"(1:29) (No Huddle, Shotgun) 9-M.Stafford pass short right to 89-T.Higbee to LA 39 for 12 yards (54-F.Warner) [92-O.Odighizuwa].",pass,12.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,"(1:03) (No Huddle, Shotgun) 9-M.Stafford pass incomplete short middle to 4-K.Mumpfield (0-R.Green). PENALTY on SF-0-R.Green, Illegal Use of Hands, 5 yards, enforced at LA 39 - No Play.",no_play,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(:58) (Shotgun) 9-M.Stafford pass incomplete short right to 6-C.Daniels.,pass,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,"(:52) (No Huddle, Shotgun) 9-M.Stafford pass short right to 23-K.Williams to LA 49 for 5 yards (49-G.Wallow). PENALTY on SF-0-R.Green, Defensive Holding, 5 yards, enforced at LA 44 - No Play.",no_play,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,"(:45) (Shotgun) PENALTY on LA-6-C.Daniels, False Start, 5 yards, enforced at LA 49 - No Play.",no_play,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(:45) (Shotgun) 9-M.Stafford pass incomplete deep right to 4-K.Mumpfield.,pass,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(:38) (Shotgun) 9-M.Stafford pass short middle to 6-C.Daniels to SF 36 for 20 yards (27-J.Brown).,pass,20.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,"(:19) (No Huddle) PENALTY on SF-97-N.Bosa, Neutral Zone Infraction, 5 yards, enforced at SF 36 - No Play.",no_play,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,LA,SF,(:19) (Shotgun) 9-M.Stafford pass deep right intended for 8-T.Atwell INTERCEPTED by 27-J.Brown at SF -4. Touchback.,pass,0.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,(:13) 13-B.Purdy kneels to SF 19 for -1 yards.,qb_kneel,-1.0,0.0
+2026_14_LA_SF,14,2026-12-13,Sunday,SF,LA,END GAME,,,
 2026_14_MIN_NE,14,2026-12-10,Thursday,,,GAME,,,
 2026_14_MIN_NE,14,2026-12-10,Thursday,MIN,NE,8-A.Borregales kicks 65 yards from NE 35 to MIN 0. 13-T.Felton to MIN 25 for 25 yards (41-B.Schooler; 33-M.Brown).,kickoff,0.0,0.0
 2026_14_MIN_NE,14,2026-12-10,Thursday,MIN,NE,(14:55) (Shotgun) 8-K.Cousins pass incomplete deep left to 18-J.Jefferson.,pass,0.0,0.0
@@ -35030,6 +35555,168 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_14_NO_CAR,14,2026-12-13,Sunday,CAR,NO,(1:14) 9-B.Young kneels to NO 26 for -1 yards.,qb_kneel,-1.0,0.0
 2026_14_NO_CAR,14,2026-12-13,Sunday,CAR,NO,(:37) 9-B.Young kneels to NO 27 for -1 yards.,qb_kneel,-1.0,0.0
 2026_14_NO_CAR,14,2026-12-13,Sunday,CAR,NO,END GAME,,,
+2026_14_NYG_SEA,14,2026-12-13,Sunday,,,GAME,,,
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"5-J.Myers kicks 38 yards from SEA 35 to NYG 27, short of landing zone. PENALTY on SEA-5-J.Myers, Kickoff Short of Landing Zone, placed at NYG 40.",kickoff,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(15:00) 44-C.Skattebo up the middle to NYG 43 for 3 yards (99-L.Williams).,run,3.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(14:23) 29-T.Tracy right tackle to NYG 47 for 4 yards (32-D.Thomas).,run,4.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(13:42) (Shotgun) 18-J.McCarthy pass short left to 1-M.Nabers to SEA 48 for 5 yards (39-T.Okada).,pass,5.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(13:05) (Shotgun) 29-T.Tracy right guard to SEA 49 for -1 yards (94-M.Morris).,run,-1.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(12:26) (Shotgun) 18-J.McCarthy pass short middle to 9-I.Likely to SEA 44 for 5 yards (13-E.Jones).,pass,5.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(11:44) (Shotgun) 18-J.McCarthy sacked at NYG 47 for -9 yards (21-D.Witherspoon).,pass,-9.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"(11:05) 15-J.Stout punt is BLOCKED by 85-I.Charles, Center-58-B.Mann, RECOVERED by SEA-85-I.Charles at NYG 32. 85-I.Charles pushed ob at NYG 29 for 3 yards (27-T.Nubin).",punt,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(10:55) 14-S.Darnold pass incomplete short left to 88-A.Barner.,pass,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(10:52) (Shotgun) 26-Z.Charbonnet up the middle to NYG 28 for 1 yard (41-M.McFadden; 3-A.Carter).,run,1.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(10:07) (Shotgun) 14-S.Darnold pass short right to 88-A.Barner to NYG 18 for 10 yards (24-A.Washington).,pass,10.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,"(9:19) 26-Z.Charbonnet left end to NYG 14 for 4 yards (52-A.Reese). PENALTY on NYG-97-B.Jamison-Travis, Defensive Holding, 5 yards, enforced at NYG 14.",run,4.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(9:00) 26-Z.Charbonnet right end to NYG 6 for 3 yards (52-A.Reese).,run,3.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,"(8:17) 14-S.Darnold pass short middle to 26-Z.Charbonnet for 6 yards, TOUCHDOWN.",pass,6.0,1.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,"5-J.Myers extra point is GOOD, Center-46-J.Bobenmoyer, Holder-4-M.Dickson.",extra_point,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,5-J.Myers kicks 62 yards from SEA 35 to NYG 3. 80-X.Gipson to NYG 30 for 27 yards (48-T.Knight).,kickoff,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"(8:06) (Shotgun) 18-J.McCarthy pass short left to 1-M.Nabers pushed ob at NYG 41 for 11 yards (13-E.Jones). PENALTY on NYG, Illegal Shift, 5 yards, enforced at NYG 30 - No Play.",no_play,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"(7:41) (Shotgun) 18-J.McCarthy pass incomplete deep right to 44-C.Skattebo. PENALTY on SEA-29-J.Jobe, Illegal Use of Hands, 5 yards, enforced at NYG 25 - No Play.",no_play,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(7:35) 80-X.Gipson right end to NYG 31 for 1 yard (21-D.Witherspoon).,run,1.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(6:57) (Shotgun) 44-C.Skattebo up the middle to NYG 39 for 8 yards (13-E.Jones; 20-J.Love). The ball spot was assisted by replay.,run,8.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(6:29) 61-J.Schmitz reported in as eligible. 19-J.Winston right guard to NYG 40 for 1 yard (0-D.Lawrence).,run,1.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"(5:42) PENALTY on NYG-45-P.Ricard, False Start, 5 yards, enforced at NYG 40 - No Play.",no_play,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(5:20) (Shotgun) 18-J.McCarthy pass incomplete short middle to 9-I.Likely.,pass,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(5:15) (Shotgun) 18-J.McCarthy pass short right to 1-M.Nabers to NYG 41 for 6 yards (29-J.Jobe).,pass,6.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"(4:30) (Shotgun) PENALTY on NYG-60-B.Hudson, False Start, 5 yards, enforced at NYG 41 - No Play.",no_play,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"(4:17) (Shotgun) 18-J.McCarthy pass short right to 9-I.Likely pushed ob at NYG 46 for 10 yards (20-J.Love). PENALTY on SEA-58-D.Hall, Unnecessary Roughness, 15 yards, enforced at NYG 46.",pass,10.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(3:48) 44-C.Skattebo right guard to SEA 27 for 12 yards (20-J.Love; 39-T.Okada).,run,12.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(3:08) 44-C.Skattebo up the middle to SEA 21 for 6 yards (32-D.Thomas).,run,6.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(2:26) 44-C.Skattebo right end to SEA 19 for 2 yards (32-D.Thomas; 13-E.Jones).,run,2.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"(1:45) (Shotgun) 18-J.McCarthy pass deep left to 9-I.Likely for 19 yards, TOUCHDOWN.",pass,19.0,1.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"34-D.Zvada extra point is GOOD, Center-58-B.Mann, Holder-15-J.Stout.",extra_point,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,34-D.Zvada kicks 63 yards from NYG 35 to SEA 2. 22-R.Shaheed ran ob at NYG 49 for 49 yards (12-C.Hood).,kickoff,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,"(1:29) PENALTY on SEA-88-A.Barner, False Start, 5 yards, enforced at NYG 49 - No Play.",no_play,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(1:29) (Shotgun) 26-Z.Charbonnet right guard to NYG 46 for 8 yards (8-J.Holland; 2-D.Banks).,run,8.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(:54) (Shotgun) 14-S.Darnold pass short left to 11-J.Smith-Njigba to NYG 29 for 17 yards (24-A.Washington; 8-J.Holland).,pass,17.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(:15) (Shotgun) 26-Z.Charbonnet right guard to NYG 23 for 6 yards (97-B.Jamison-Travis).,run,6.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,END QUARTER 1,,,
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(15:00) 26-Z.Charbonnet up the middle to NYG 11 for 12 yards (21-P.Adebo).,run,12.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(14:20) (Shotgun) 26-Z.Charbonnet left tackle to NYG 10 for 1 yard (5-K.Thibodeaux; 2-D.Banks).,run,1.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,"(13:44) 26-Z.Charbonnet right end to NYG 12 for -2 yards (98-D.Reader, 52-A.Reese).",run,-2.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(13:01) (Shotgun) 14-S.Darnold pass incomplete short right to 11-J.Smith-Njigba (21-P.Adebo).,pass,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,"(12:58) 5-J.Myers 30 yard field goal is GOOD, Center-46-J.Bobenmoyer, Holder-4-M.Dickson.",field_goal,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,5-J.Myers kicks 60 yards from SEA 35 to NYG 5. 80-X.Gipson to NYG 30 for 25 yards (24-R.Thomas; 38-B.Russell).,kickoff,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(12:48) (Shotgun) 29-T.Tracy right guard to NYG 31 for 1 yard (3-N.Emmanwori).,run,1.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(12:05) (Shotgun) 18-J.McCarthy pass short middle to 80-X.Gipson to SEA 49 for 20 yards (39-T.Okada) [99-L.Williams].,pass,20.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(11:21) 18-J.McCarthy pass short left to 29-T.Tracy to SEA 42 for 7 yards (91-B.Murphy).,pass,7.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(10:38) (Shotgun) 44-C.Skattebo right guard to SEA 39 for 3 yards (91-B.Murphy; 99-L.Williams).,run,3.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"(9:53) PENALTY on SEA-99-L.Williams, Neutral Zone Infraction, 5 yards, enforced at SEA 39 - No Play.",no_play,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(9:40) (Shotgun) 44-C.Skattebo right guard to SEA 31 for 3 yards (29-J.Jobe; 32-D.Thomas).,run,3.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(9:01) 44-C.Skattebo up the middle to SEA 27 for 4 yards (39-T.Okada).,run,4.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(8:23) (Shotgun) 18-J.McCarthy pass short left to 1-M.Nabers to SEA 27 for no gain (13-E.Jones; 32-D.Thomas).,pass,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(7:47) (Shotgun) 18-J.McCarthy pass short right to 1-M.Nabers to SEA 22 for 5 yards (3-N.Emmanwori; 58-D.Hall).,pass,5.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(7:02) (Shotgun) 18-J.McCarthy sacked at SEA 29 for -7 yards (20-J.Love). NYG-72-J.Eluemunor was injured during the play.,pass,-7.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"(6:24) 34-D.Zvada 47 yard field goal is No Good, Wide Left, Center-58-B.Mann, Holder-15-J.Stout.",field_goal,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(6:20) (Shotgun) 26-Z.Charbonnet up the middle to SEA 40 for 3 yards (93-S.Harris; 54-M.Harrison).,run,3.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(5:43) 14-S.Darnold pass incomplete deep middle to 11-J.Smith-Njigba.,pass,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,"(5:39) (Shotgun) PENALTY on SEA-26-Z.Charbonnet, False Start, 5 yards, enforced at SEA 40 - No Play.",no_play,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(5:39) (Shotgun) 14-S.Darnold pass short right to 81-E.Saubert to SEA 45 for 10 yards (22-A.Phillips; 24-A.Washington).,pass,10.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,"(4:58) 4-M.Dickson punts 52 yards to NYG 3, Center-46-J.Bobenmoyer, downed by SEA-33-V.Jones.",punt,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"(4:47) ** Injury Update: NYG-72-J.Eluemunor has returned to the game. PENALTY on NYG-44-C.Skattebo, False Start, 1 yard, enforced at NYG 3 - No Play.",no_play,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(4:47) 44-C.Skattebo up the middle to NYG 4 for 2 yards (94-M.Morris; 99-L.Williams).,run,2.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(4:04) (Shotgun) 18-J.McCarthy pass short right to 9-I.Likely ran ob at NYG 12 for 8 yards (29-J.Jobe).,pass,8.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(3:30) 45-P.Ricard left guard to NYG 12 for no gain (13-E.Jones).,run,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"(2:54) 15-J.Stout punts 52 yards to SEA 36, Center-58-B.Mann. 22-R.Shaheed pushed ob at NYG 25 for 39 yards (15-J.Stout). PENALTY on NYG-52-A.Reese, Illegal Formation, 5 yards, enforced at NYG 25.",punt,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(2:41) 26-Z.Charbonnet right guard to NYG 18 for 2 yards (41-M.McFadden).,run,2.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(2:00) (Shotgun) 14-S.Darnold pass short left to 22-R.Shaheed to NYG 9 for 9 yards (8-J.Holland).,pass,9.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(1:19) 26-Z.Charbonnet left tackle to NYG 6 for 3 yards (3-A.Carter; 21-P.Adebo).,run,3.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,,,Timeout #1 by NYG at 01:13.,no_play,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(1:13) 26-Z.Charbonnet left end to NYG 2 for 4 yards (52-A.Reese).,run,4.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,,,Timeout #2 by NYG at 01:07.,no_play,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,"(1:07) (Shotgun) 14-S.Darnold pass short right to 10-C.Kupp to NYG 1 for 1 yard (21-P.Adebo). The Replay Official reviewed the short of the goal line ruling, and the play was REVERSED. (Shotgun) 14-S.Darnold pass short right to 10-C.Kupp for 2 yards, TOUCHDOWN.",pass,2.0,1.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,"5-J.Myers extra point is GOOD, Center-46-J.Bobenmoyer, Holder-4-M.Dickson.",extra_point,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,5-J.Myers kicks 61 yards from SEA 35 to NYG 4. 80-X.Gipson to NYG 33 for 29 yards (44-C.Surratt).,kickoff,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(:59) (Shotgun) 18-J.McCarthy pass incomplete short left to 1-M.Nabers (56-D.Fowler).,pass,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(:55) (Shotgun) 18-J.McCarthy pass incomplete short right to 9-I.Likely [99-L.Williams].,pass,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(:51) (Shotgun) 18-J.McCarthy scrambles right end to SEA 39 for 28 yards (20-J.Love).,run,28.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,,,Timeout #3 by NYG at 00:37.,no_play,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(:37) (Shotgun) 18-J.McCarthy pass incomplete deep right to 88-M.Fields.,pass,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(:31) (Shotgun) 18-J.McCarthy pass deep middle to 1-M.Nabers to SEA 7 for 32 yards (16-T.Diggs; 29-J.Jobe) [99-L.Williams].,pass,32.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(:11) (No Huddle) 18-J.McCarthy spiked the ball to stop the clock.,qb_spike,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,,,Timeout #1 by SEA at 00:10.,no_play,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(:10) (Shotgun) 18-J.McCarthy pass incomplete short middle to 1-M.Nabers.,pass,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"(:05) 34-D.Zvada 25 yard field goal is GOOD, Center-58-B.Mann, Holder-15-J.Stout.",field_goal,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,,,END QUARTER 2,,,
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,34-D.Zvada kicks 54 yards from NYG 35 to SEA 11. 15-T.Horton to SEA 34 for 23 yards (31-N.Jones; 48-T.Ford).,kickoff,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(14:55) 14-S.Darnold pass short left to 11-J.Smith-Njigba to SEA 46 for 12 yards (2-D.Banks).,pass,12.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(14:14) 26-Z.Charbonnet up the middle to NYG 49 for 5 yards (5-K.Thibodeaux).,run,5.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(13:32) 14-S.Darnold pass short middle to 26-Z.Charbonnet to NYG 31 for 18 yards (52-A.Reese) [5-K.Thibodeaux].,pass,18.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(12:47) 23-E.Wilson right guard to NYG 27 for 4 yards (52-A.Reese; 3-A.Carter).,run,4.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(12:02) (Shotgun) 14-S.Darnold pass short left to 11-J.Smith-Njigba to NYG 18 for 9 yards (52-A.Reese) [98-D.Reader].,pass,9.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(11:20) 26-Z.Charbonnet left end pushed ob at NYG 12 for 6 yards (24-A.Washington).,run,6.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(10:49) 26-Z.Charbonnet up the middle to NYG 11 for 1 yard (41-M.McFadden).,run,1.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,"(10:05) (Shotgun) 14-S.Darnold pass short right to 11-J.Smith-Njigba for 11 yards, TOUCHDOWN.",pass,11.0,1.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,"5-J.Myers extra point is GOOD, Center-46-J.Bobenmoyer, Holder-4-M.Dickson.",extra_point,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"5-J.Myers kicks 63 yards from SEA 35 to NYG 2. 12-C.Hood to NYG 26 for 24 yards (33-V.Jones; 57-C.O'Toole). FUMBLES (33-V.Jones), recovered by NYG-31-N.Jones at NYG 26.",kickoff,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"(9:49) (Shotgun) 44-C.Skattebo left guard to NYG 25 for -1 yards (91-B.Murphy, 99-L.Williams).",run,-1.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(9:08) (Shotgun) 18-J.McCarthy sacked at NYG 18 for -7 yards (99-L.Williams).,pass,-7.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(8:24) (Shotgun) 18-J.McCarthy pass incomplete short right to 86-T.Fidone (56-D.Fowler) [56-D.Fowler].,pass,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"(8:19) 15-J.Stout punts 50 yards to SEA 32, Center-58-B.Mann. 22-R.Shaheed ran ob at SEA 40 for 8 yards (27-T.Nubin).",punt,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(8:10) 23-E.Wilson left tackle to SEA 41 for 1 yard (97-B.Jamison-Travis; 54-M.Harrison).,run,1.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(7:30) (Shotgun) 14-S.Darnold pass incomplete short right to 23-E.Wilson (5-K.Thibodeaux).,pass,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,"(7:28) (Shotgun) PENALTY on NYG-3-A.Carter, Neutral Zone Infraction, 5 yards, enforced at SEA 41 - No Play.",no_play,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(7:28) (Shotgun) 14-S.Darnold sacked at SEA 36 for -10 yards (5-K.Thibodeaux).,pass,-10.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,"(6:48) (Punt formation) PENALTY on SEA-44-C.Surratt, False Start, 5 yards, enforced at SEA 36 - No Play.",no_play,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,"(6:41) 4-M.Dickson punts 44 yards to NYG 25, Center-46-J.Bobenmoyer, fair catch by 80-X.Gipson.",punt,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(6:33) 18-J.McCarthy sacked at NYG 15 for -10 yards (91-B.Murphy).,pass,-10.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(5:50) (Shotgun) 18-J.McCarthy pass incomplete deep left to 88-M.Fields.,pass,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(5:46) (Shotgun) 18-J.McCarthy pass incomplete deep right to 88-M.Fields.,pass,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"(5:40) 15-J.Stout punts 41 yards to SEA 44, Center-58-B.Mann. 22-R.Shaheed to NYG 49 for 7 yards (86-T.Fidone).",punt,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(5:31) 14-S.Darnold sacked at SEA 49 for -2 yards (41-M.McFadden).,pass,-2.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(4:45) (Shotgun) 14-S.Darnold pass short left to 11-J.Smith-Njigba pushed ob at NYG 36 for 15 yards (21-P.Adebo).,pass,15.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(4:12) (Shotgun) 26-Z.Charbonnet left end to NYG 36 for no gain (21-P.Adebo; 41-M.McFadden).,run,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(3:36) (Shotgun) 14-S.Darnold pass short right to 22-R.Shaheed pushed ob at NYG 28 for 8 yards (22-A.Phillips).,pass,8.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(3:01) (Shotgun) 26-Z.Charbonnet up the middle to NYG 25 for 3 yards (8-J.Holland).,run,3.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(2:16) (Shotgun) 23-E.Wilson right guard to NYG 23 for 2 yards (24-A.Washington; 97-B.Jamison-Travis).,run,2.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(1:34) (Shotgun) 26-Z.Charbonnet up the middle to NYG 18 for 5 yards (97-B.Jamison-Travis; 93-S.Harris).,run,5.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,"(:54) (Shotgun) 14-S.Darnold pass short left to 11-J.Smith-Njigba for 18 yards, TOUCHDOWN.",pass,18.0,1.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,"5-J.Myers extra point is GOOD, Center-46-J.Bobenmoyer, Holder-4-M.Dickson.",extra_point,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,5-J.Myers kicks 61 yards from SEA 35 to NYG 4. 80-X.Gipson to NYG 30 for 26 yards (94-M.Morris).,kickoff,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"(:42) (Shotgun) 18-J.McCarthy sacked at NYG 22 for -8 yards (98-R.Mills). FUMBLES (98-R.Mills), touched at NYG 22, recovered by NYG-60-B.Hudson at NYG 25.",pass,-8.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,END QUARTER 3,,,
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"(15:00) (Shotgun) 18-J.McCarthy pass incomplete deep left to 1-M.Nabers (39-T.Okada). SEA-39-T.Okada was injured during the play. PENALTY on SEA-56-D.Fowler, Roughing the Passer, 15 yards, enforced at NYG 25 - No Play. Penalty on SEA-58-D.Hall, Defensive Offside, declined.",no_play,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(14:51) (Shotgun) 18-J.McCarthy scrambles right tackle to NYG 47 for 7 yards (13-E.Jones).,run,7.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"(14:24) (No Huddle, Shotgun) 18-J.McCarthy pass short right to 9-I.Likely to SEA 47 for 6 yards (32-D.Thomas).",pass,6.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"(14:03) (No Huddle, Shotgun) PENALTY on NYG-72-J.Eluemunor, False Start, 5 yards, enforced at SEA 47 - No Play.",no_play,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(14:03) (Shotgun) 18-J.McCarthy pass incomplete short middle to 88-M.Fields (13-E.Jones).,pass,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(13:58) (Shotgun) 18-J.McCarthy pass incomplete deep right to 9-I.Likely (3-N.Emmanwori).,pass,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(13:51) (Shotgun) 18-J.McCarthy pass short middle to 9-I.Likely to SEA 40 for 12 yards (24-R.Thomas).,pass,12.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(13:03) (Shotgun) 18-J.McCarthy pass deep right intended for 9-I.Likely INTERCEPTED by 24-R.Thomas at SEA 11. 24-R.Thomas to SEA 11 for no gain (9-I.Likely).,pass,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,"(12:56) 14-S.Darnold pass deep left to 11-J.Smith-Njigba for 89 yards, TOUCHDOWN.",pass,89.0,1.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,"5-J.Myers extra point is GOOD, Center-46-J.Bobenmoyer, Holder-4-M.Dickson.",extra_point,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,5-J.Myers kicks 64 yards from SEA 35 to NYG 1. 12-C.Hood to NYG 32 for 31 yards (81-E.Saubert).,kickoff,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(12:38) (Shotgun) 29-T.Tracy left guard to NYG 33 for 1 yard (56-D.Fowler; 7-U.Nwosu). ** Injury Update: NYG-88-M.Fields has returned to the game.,run,1.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"(11:59) (Shotgun) 18-J.McCarthy pass incomplete short right to 9-I.Likely. PENALTY on SEA-13-E.Jones, Illegal Contact, 5 yards, enforced at NYG 33 - No Play.",no_play,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(11:53) (Shotgun) 18-J.McCarthy pass short left to 44-C.Skattebo pushed ob at NYG 45 for 7 yards (3-N.Emmanwori).,pass,7.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(11:25) (Shotgun) 18-J.McCarthy pass short right to 1-M.Nabers to SEA 46 for 9 yards (21-D.Witherspoon).,pass,9.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"(10:58) (No Huddle, Shotgun) 18-J.McCarthy pass short right to 1-M.Nabers to SEA 37 for 9 yards (13-E.Jones) [3-N.Emmanwori].",pass,9.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"(10:28) (No Huddle, Shotgun) 44-C.Skattebo right tackle to SEA 34 for 3 yards (94-M.Morris; 3-N.Emmanwori).",run,3.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"(10:00) (No Huddle, Shotgun) 18-J.McCarthy sacked at SEA 40 for -6 yards (56-D.Fowler).",pass,-6.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(9:21) (Shotgun) 18-J.McCarthy pass short middle to 9-I.Likely to SEA 34 for 6 yards (13-E.Jones; 21-D.Witherspoon).,pass,6.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(8:40) (Shotgun) 18-J.McCarthy pass incomplete deep left to 17-D.Mooney (20-J.Love) [57-C.O'Toole].,pass,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,,,Timeout #1 by NYG at 08:28.,no_play,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"(8:28) (Shotgun) 18-J.McCarthy pass incomplete deep left to 81-J.Hyatt (21-D.Witherspoon) [7-U.Nwosu]. PENALTY on SEA-21-D.Witherspoon, Defensive Pass Interference, 33 yards, enforced at SEA 34 - No Play.",no_play,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,"(8:22) 61-J.Schmitz reported in as eligible. 19-J.Winston to SEA 5 for -4 yards. FUMBLES, and recovers at SEA 9. 19-J.Winston pass intended for 9-I.Likely INTERCEPTED by 13-E.Jones at SEA -3. Touchback.",pass,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(8:16) 23-E.Wilson left guard to SEA 22 for 2 yards (24-A.Washington).,run,2.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,"(7:33) 23-E.Wilson left end to SEA 21 for -1 yards (52-A.Reese, 8-J.Holland).",run,-1.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,,,Timeout #1 by SEA at 06:47.,no_play,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(6:47) (Shotgun) 23-E.Wilson up the middle to NYG 32 for 47 yards (21-P.Adebo).,run,47.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(6:01) 23-E.Wilson left end to NYG 29 for 3 yards (41-M.McFadden; 52-A.Reese).,run,3.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(5:27) 33-V.Jones left tackle to NYG 28 for 1 yard (97-B.Jamison-Travis).,run,1.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(4:44) (Shotgun) 23-E.Wilson left guard to NYG 20 for 8 yards (97-B.Jamison-Travis).,run,8.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,"(4:01) 33-V.Jones left end to NYG 22 for -2 yards (41-M.McFadden, 91-D.Alexander).",run,-2.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(3:15) 6-J.Milroe pass incomplete short right to 89-N.Kallerup [3-A.Carter].,pass,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(3:10) (Shotgun) 23-E.Wilson right end to NYG 21 for 1 yard (52-A.Reese; 98-D.Reader).,run,1.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,,,Timeout #2 by SEA at 02:22.,no_play,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,SEA,NYG,(2:22) (Shotgun) 23-E.Wilson up the middle to NYG 16 for 5 yards (41-M.McFadden).,run,5.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(2:16) 26-D.Singletary right guard to NYG 20 for 3 yards (98-R.Mills).,run,3.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(2:00) (Shotgun) 26-D.Singletary left guard to NYG 26 for 6 yards (52-P.O'Connell; 20-J.Love).,run,6.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(1:24) (Shotgun) 26-D.Singletary left guard to NYG 26 for no gain (52-P.O'Connell).,run,0.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(:42) 26-D.Singletary left tackle to NYG 30 for 4 yards (98-R.Mills; 57-C.O'Toole).,run,4.0,0.0
+2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,END GAME,,,
 2026_14_TB_BAL,14,2026-12-13,Sunday,,,GAME,,,
 2026_14_TB_BAL,14,2026-12-13,Sunday,BAL,TB,4-C.McLaughlin kicks 61 yards from TB 35 to BAL 4. 81-D.Walker to BAL 26 for 22 yards (84-B.Sharp; 51-D.Walker).,kickoff,0.0,0.0
 2026_14_TB_BAL,14,2026-12-13,Sunday,BAL,TB,"(14:54) (Shotgun) PENALTY on TB-0-Y.Diaby, Neutral Zone Infraction, 5 yards, enforced at BAL 26 - No Play.",no_play,0.0,0.0
