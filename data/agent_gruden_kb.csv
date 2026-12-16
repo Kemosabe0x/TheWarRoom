@@ -35717,6 +35717,163 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(1:24) (Shotgun) 26-D.Singletary left guard to NYG 26 for no gain (52-P.O'Connell).,run,0.0,0.0
 2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,(:42) 26-D.Singletary left tackle to NYG 30 for 4 yards (98-R.Mills; 57-C.O'Toole).,run,4.0,0.0
 2026_14_NYG_SEA,14,2026-12-13,Sunday,NYG,SEA,END GAME,,,
+2026_14_PIT_JAX,14,2026-12-14,Monday,,,GAME,,,
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,9-C.Boswell kicks 62 yards from PIT 35 to JAX 3. 20-A.Abdullah to JAX 41 for 38 yards (37-R.Nowakowski).,kickoff,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(14:54) (Shotgun) 33-B.Tuten up the middle to JAX 46 for 5 yards (28-R.Spears-Jennings; 90-T.Watt).,run,5.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(14:23) (Shotgun) 16-T.Lawrence pass incomplete deep left to 7-Bri.Thomas.,pass,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(14:17) (Shotgun) 16-T.Lawrence pass incomplete short right to 7-Bri.Thomas.,pass,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,"(14:14) 9-L.Cooke punts 42 yards to PIT 12, Center-46-R.Matiscik, downed by JAX-27-C.Ransaw. PENALTY on PIT-31-L.Nichols, Offensive Holding, 6 yards, enforced at PIT 12.",punt,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(14:04) 30-J.Warren up the middle to PIT 12 for 6 yards (99-R.Orhorhoro).,run,6.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(13:18) 30-J.Warren left guard to PIT 12 for no gain (23-F.Oluokun).,run,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(12:37) (Shotgun) 2-M.Rudolph sacked at PIT 10 for -2 yards (41-J.Hines-Allen).,pass,-2.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,"(11:57) 19-C.Johnston punts 44 yards to JAX 46, Center-46-C.Kuntz. 81-A.Trammell to JAX 44 for -2 yards (40-D.Slaughter).",punt,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(11:49) (Shotgun) 33-B.Tuten up the middle to JAX 47 for 3 yards (6-P.Queen).,run,3.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,"(11:26) (No Huddle, Shotgun) 16-T.Lawrence pass incomplete deep right to 85-B.Strange (35-J.Dean).",pass,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(11:22) (Shotgun) 16-T.Lawrence pass short left to 3-J.Meyers to PIT 45 for 8 yards (23-D.Everette).,pass,8.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(10:42) 33-B.Tuten left guard to PIT 41 for 4 yards (41-P.Wilson; 97-C.Heyward).,run,4.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,"(10:02) (Shotgun) 16-T.Lawrence to PIT 46 for -5 yards (56-A.Highsmith). FUMBLES (56-A.Highsmith), RECOVERED by PIT-56-A.Highsmith at JAX 39. The backward pass was assisted by replay.",run,-20.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(9:57) 2-M.Rudolph pass incomplete short middle to 80-D.Washington.,pass,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,"(9:53) (Shotgun) 13-R.Dowdle right tackle to JAX 36 for 3 yards (41-J.Hines-Allen). PENALTY on PIT, Illegal Formation, 5 yards, enforced at JAX 39 - No Play.",no_play,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(9:36) (Shotgun) 2-M.Rudolph pass short right to 88-P.Freiermuth to JAX 36 for 8 yards (51-V.Miller).,pass,8.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(9:03) (Shotgun) 2-M.Rudolph pass deep right to 14-R.Wilson pushed ob at JAX 16 for 20 yards (12-T.Hunter).,pass,20.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(8:30) 13-R.Dowdle left end to JAX 18 for -2 yards (47-D.Gardeck).,run,-2.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,"(7:52) (Shotgun) 2-M.Rudolph pass incomplete short right. Penalty on PIT-71-M.Iheanachor, Ineligible Downfield Pass, declined.",pass,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(7:43) (Shotgun) 2-M.Rudolph pass short right to 88-P.Freiermuth to JAX 14 for 4 yards (2-J.Lewis).,pass,4.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,"(7:08) 9-C.Boswell 32 yard field goal is GOOD, Center-46-C.Kuntz, Holder-19-C.Johnston.",field_goal,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,9-C.Boswell kicks 60 yards from PIT 35 to JAX 5. 81-A.Trammell to JAX 28 for 23 yards (92-K.Jobity).,kickoff,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(7:00) 17-J.Dobbins up the middle to JAX 34 for 6 yards (94-Y.Black).,run,6.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(6:20) (Shotgun) 17-J.Dobbins left tackle to PIT 49 for 17 yards (5-J.Ramsey). The player down by contact was assisted by replay.,run,17.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(5:37) 33-B.Tuten up the middle to PIT 45 for 4 yards (3-J.Brisker; 6-P.Queen).,run,4.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(4:52) 33-B.Tuten right end to PIT 44 for 1 yard (90-T.Watt; 6-P.Queen).,run,1.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(4:08) (Shotgun) 16-T.Lawrence pass short right to 5-L.Allen ran ob at PIT 33 for 11 yards.,pass,11.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(3:37) 16-T.Lawrence pass incomplete short left.,pass,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,"(3:30) 33-B.Tuten right end pushed ob at PIT 24 for 9 yards (3-J.Brisker). PENALTY on PIT-3-J.Brisker, Unnecessary Roughness, 12 yards, enforced at PIT 24.",run,9.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(3:11) (Shotgun) 17-J.Dobbins left end to PIT 10 for 2 yards (6-P.Queen; 23-D.Everette).,run,2.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(2:28) (Shotgun) 16-T.Lawrence pass incomplete short right to 3-J.Meyers.,pass,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(2:25) (Shotgun) 16-T.Lawrence pass incomplete short left.,pass,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,"(2:17) 39-C.Little 28 yard field goal is GOOD, Center-46-R.Matiscik, Holder-9-L.Cooke.",field_goal,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,39-C.Little kicks 62 yards from JAX 35 to PIT 3. 84-M.Hurleman to PIT 28 for 25 yards (31-J.Tavai; 50-B.Combs).,kickoff,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(2:08) 30-J.Warren left end to PIT 29 for 1 yard (44-T.Walker; 97-W.Williams).,run,1.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,"(1:24) (Shotgun) 2-M.Rudolph pass short right to 30-J.Warren to PIT 27 for -2 yards (44-T.Walker, 2-J.Lewis). PENALTY on PIT-67-B.Hoffman, Chop Block, 14 yards, enforced at PIT 29 - No Play.",no_play,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(1:06) (Shotgun) 30-J.Warren up the middle to PIT 23 for 8 yards (6-A.Johnson).,run,8.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,"(:29) (Shotgun) 2-M.Rudolph pass short left to 30-J.Warren pushed ob at PIT 40 for 17 yards (0-J.Bates). PENALTY on PIT-30-J.Warren, Taunting, 15 yards, enforced at PIT 40.",pass,17.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(:01) 30-J.Warren up the middle to PIT 26 for 1 yard (90-J.Davis).,run,1.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,END QUARTER 1,,,
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(15:00) (Shotgun) 2-M.Rudolph pass deep left to 4-D.Metcalf pushed ob at JAX 20 for 54 yards (12-T.Hunter).,pass,54.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,"(14:14) PENALTY on PIT, Delay of Game, 5 yards, enforced at JAX 20 - No Play.",no_play,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(14:05) (Shotgun) 2-M.Rudolph pass short right to 11-M.Pittman to JAX 18 for 7 yards (47-D.Gardeck).,pass,7.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(13:25) (Shotgun) 13-R.Dowdle up the middle to JAX 11 for 7 yards (6-A.Johnson).,run,7.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,,,Timeout #1 by JAX at 12:45.,no_play,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(12:45) 2-M.Rudolph sacked at JAX 18 for -7 yards (44-T.Walker).,pass,-7.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,"(12:05) 9-C.Boswell 36 yard field goal is GOOD, Center-46-C.Kuntz, Holder-19-C.Johnston.",field_goal,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,9-C.Boswell kicks 62 yards from PIT 35 to JAX 3. 81-A.Trammell to JAX 30 for 27 yards (23-D.Everette; 92-K.Jobity).,kickoff,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(11:54) 16-T.Lawrence pass short middle to 19-J.Cameron to PIT 46 for 24 yards (35-J.Dean; 3-J.Brisker) [6-P.Queen].,pass,24.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(11:13) (Shotgun) 33-B.Tuten up the middle to PIT 49 for -3 yards (6-P.Queen).,run,-3.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(10:34) (Shotgun) 16-T.Lawrence pass short left to 3-J.Meyers to PIT 44 for 5 yards (35-J.Dean).,pass,5.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(9:50) (Shotgun) 16-T.Lawrence pass short left to 3-J.Meyers to PIT 35 for 9 yards (41-P.Wilson).,pass,9.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(9:04) 33-B.Tuten right tackle to PIT 18 for 17 yards (41-P.Wilson).,run,17.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(8:19) 17-J.Dobbins up the middle to PIT 10 for 8 yards (6-P.Queen; 41-P.Wilson).,run,8.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(7:40) 17-J.Dobbins up the middle to PIT 8 for 2 yards (93-E.Otomewo; 5-J.Ramsey).,run,2.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,"(6:59) (Shotgun) 17-J.Dobbins up the middle for 8 yards, TOUCHDOWN.",run,8.0,1.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,"39-C.Little extra point is GOOD, Center-46-R.Matiscik, Holder-9-L.Cooke.",extra_point,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,39-C.Little kicks 55 yards from JAX 35 to PIT 10. 84-M.Hurleman to PIT 35 for 25 yards (97-W.Williams; 25-R.Lane).,kickoff,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(6:47) 2-M.Rudolph pass incomplete short right [92-D.Striggow].,pass,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(6:39) (Shotgun) 2-M.Rudolph pass incomplete short right to 30-J.Warren.,pass,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(6:35) (Shotgun) 2-M.Rudolph pass short right to 30-J.Warren to PIT 39 for 4 yards (12-T.Hunter).,pass,4.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,"(5:55) 19-C.Johnston punts 44 yards to JAX 17, Center-46-C.Kuntz, out of bounds. PENALTY on PIT-40-D.Slaughter, Player Out of Bounds on Kick, 5 yards, enforced at JAX 17.",punt,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(5:49) 16-T.Lawrence pass short middle to 3-J.Meyers ran ob at JAX 46 for 24 yards (41-P.Wilson).,pass,24.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(5:05) 33-B.Tuten up the middle to JAX 46 for no gain (6-P.Queen; 56-A.Highsmith).,run,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(4:26) (Shotgun) 33-B.Tuten up the middle to PIT 49 for 5 yards (41-P.Wilson; 3-J.Brisker).,run,5.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(3:44) (Shotgun) 16-T.Lawrence pass short left to 3-J.Meyers pushed ob at PIT 40 for 9 yards (35-J.Dean).,pass,9.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(3:13) 17-J.Dobbins up the middle to PIT 41 for -1 yards (35-J.Dean).,run,-1.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(2:29) (Shotgun) 16-T.Lawrence pass short left to 7-Bri.Thomas to PIT 31 for 10 yards (35-J.Dean).,pass,10.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(2:00) 64-W.Milum reported in as eligible. 16-T.Lawrence pass short right to 87-N.Boerkircher to PIT 14 for 17 yards (5-J.Ramsey).,pass,17.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(1:21) 33-B.Tuten left tackle to PIT 9 for 5 yards (6-P.Queen).,run,5.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,,,Timeout #1 by PIT at 01:15.,no_play,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(1:15) (Shotgun) 33-B.Tuten up the middle to PIT 5 for 4 yards (5-J.Ramsey; 94-Y.Black).,run,4.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,,,Timeout #2 by PIT at 01:10.,no_play,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,"(1:10) 64-W.Milum reported in as eligible. Direct snap to 33-B.Tuten. 33-B.Tuten left guard for 5 yards, TOUCHDOWN.",run,5.0,1.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,"39-C.Little extra point is GOOD, Center-46-R.Matiscik, Holder-9-L.Cooke.",extra_point,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,39-C.Little kicks 64 yards from JAX 35 to PIT 1. 84-M.Hurleman to PIT 28 for 27 yards (25-R.Lane; 36-Jay.Jones).,kickoff,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(1:01) (Shotgun) 2-M.Rudolph pass short right to 13-R.Dowdle pushed ob at PIT 29 for 1 yard (12-T.Hunter).,pass,1.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(:56) (Shotgun) 2-M.Rudolph pass short left to 88-P.Freiermuth to PIT 36 for 7 yards (2-J.Lewis; 23-F.Oluokun).,pass,7.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,"(:33) (No Huddle, Shotgun) 2-M.Rudolph pass deep left to 88-P.Freiermuth to JAX 31 for 33 yards (0-J.Bates; 27-C.Ransaw) [41-J.Hines-Allen].",pass,33.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,,,Timeout #3 by PIT at 00:25.,no_play,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(:25) (Shotgun) 2-M.Rudolph pass incomplete short right.,pass,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,"(:20) (Shotgun) 2-M.Rudolph sacked at JAX 39 for -8 yards (44-T.Walker). FUMBLES (44-T.Walker), recovered by PIT-54-Z.Frazier at JAX 39.",pass,-8.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(:01) (No Huddle) 2-M.Rudolph spiked the ball to stop the clock.,qb_spike,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,,,END QUARTER 2,,,
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,39-C.Little kicks 58 yards from JAX 35 to PIT 7. 84-M.Hurleman to PIT 31 for 24 yards (50-B.Combs).,kickoff,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(14:54) 30-J.Warren right end to PIT 37 for 6 yards (12-T.Hunter).,run,6.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(14:16) 30-J.Warren left guard to PIT 33 for -4 yards (0-J.Bates).,run,-4.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(13:32) (Shotgun) 2-M.Rudolph pass short right to 4-D.Metcalf to PIT 49 for 16 yards (2-J.Lewis; 27-C.Ransaw).,pass,16.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(12:55) 30-J.Warren right tackle to JAX 46 for 5 yards (90-J.Davis).,run,5.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,"(12:15) 2-M.Rudolph pass incomplete deep right. PENALTY on JAX-47-D.Gardeck, Defensive Holding, 5 yards, enforced at JAX 46 - No Play.",no_play,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,"(12:07) 13-R.Dowdle up the middle to JAX 42 for -1 yards (94-D.Godchaux, 23-F.Oluokun).",run,-1.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(11:24) (Shotgun) 2-M.Rudolph scrambles right end to JAX 36 for 6 yards (97-W.Williams).,run,6.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,"(10:57) (No Huddle, Shotgun) 2-M.Rudolph pass incomplete short right to 4-D.Metcalf (12-T.Hunter).",pass,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,"(10:54) 9-C.Boswell 54 yard field goal is GOOD, Center-46-C.Kuntz, Holder-19-C.Johnston.",field_goal,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,9-C.Boswell kicks 58 yards from PIT 35 to JAX 7. 20-A.Abdullah to JAX 34 for 27 yards (55-C.Holcomb; 44-C.Bruener).,kickoff,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(10:44) 16-T.Lawrence pass short middle to 3-J.Meyers to JAX 45 for 11 yards (3-J.Brisker).,pass,11.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(10:04) 16-T.Lawrence scrambles left end ran ob at PIT 43 for 12 yards (28-R.Spears-Jennings).,run,12.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(9:25) (Shotgun) 33-B.Tuten up the middle to PIT 46 for -3 yards (90-T.Watt).,run,-3.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(8:50) (Shotgun) 16-T.Lawrence pass short left to 3-J.Meyers to PIT 36 for 10 yards (35-J.Dean).,pass,10.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,"(8:04) (Shotgun) PENALTY on JAX, Delay of Game, 5 yards, enforced at PIT 36 - No Play.",no_play,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(8:04) (Shotgun) 16-T.Lawrence pass short middle to 19-J.Cameron to PIT 33 for 8 yards (5-J.Ramsey).,pass,8.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(7:17) 16-T.Lawrence pass incomplete short left to 3-J.Meyers (97-C.Heyward).,pass,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(7:14) 17-J.Dobbins up the middle to PIT 30 for 3 yards (97-C.Heyward; 93-E.Otomewo).,run,3.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,,,Timeout #1 by JAX at 06:28.,no_play,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(6:28) (Shotgun) 16-T.Lawrence scrambles up the middle to PIT 24 for 6 yards (3-J.Brisker). The ball spot was assisted by replay.,run,6.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(5:46) 16-T.Lawrence up the middle to PIT 22 for 2 yards (93-E.Otomewo).,run,2.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(4:57) (Shotgun) 16-T.Lawrence pass short middle to 19-J.Cameron to PIT 21 for 1 yard (97-C.Heyward).,pass,1.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(4:13) (Shotgun) 16-T.Lawrence pass short middle to 19-J.Cameron to PIT 9 for 12 yards (23-D.Everette).,pass,12.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(3:27) 33-B.Tuten left guard to PIT 10 for -1 yards (51-N.Herbig).,run,-1.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,"(2:46) (Shotgun) PENALTY on JAX-68-D.Faalele, False Start, 5 yards, enforced at PIT 10 - No Play.",no_play,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(2:29) (Shotgun) 16-T.Lawrence up the middle to PIT 11 for 4 yards (90-T.Watt).,run,4.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(1:43) (Shotgun) 16-T.Lawrence pass short left to 3-J.Meyers to PIT 4 for 7 yards (23-D.Everette; 5-J.Ramsey).,pass,7.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,"(:54) 39-C.Little 22 yard field goal is GOOD, Center-46-R.Matiscik, Holder-9-L.Cooke.",field_goal,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,39-C.Little kicks 60 yards from JAX 35 to PIT 5. 84-M.Hurleman to PIT 27 for 22 yards (50-B.Combs).,kickoff,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(:45) 30-J.Warren up the middle to PIT 33 for 6 yards (41-J.Hines-Allen; 0-J.Bates).,run,6.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(:02) (Shotgun) 30-J.Warren up the middle to PIT 40 for 7 yards (23-F.Oluokun).,run,7.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,END QUARTER 3,,,
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(15:00) 30-J.Warren left end to PIT 42 for 2 yards (44-T.Walker).,run,2.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(14:24) 13-R.Dowdle left guard to PIT 43 for 1 yard (41-J.Hines-Allen).,run,1.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,"(13:43) (Shotgun) PENALTY on JAX-91-A.Armstead, Neutral Zone Infraction, 5 yards, enforced at PIT 43 - No Play.",no_play,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(13:31) (Shotgun) 2-M.Rudolph pass short right to 17-G.Bernard pushed ob at PIT 47 for -1 yards (1-M.Brown).,pass,-1.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(12:46) (Shotgun) 2-M.Rudolph pass incomplete deep left to 4-D.Metcalf (1-M.Brown).,pass,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(12:39) 16-T.Lawrence pass incomplete deep middle to 7-Bri.Thomas (35-J.Dean).,pass,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(12:32) (Shotgun) 16-T.Lawrence pass short right to 19-J.Cameron to PIT 42 for 4 yards (23-D.Everette).,pass,4.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(11:50) (Shotgun) 16-T.Lawrence pass incomplete short middle to 3-J.Meyers.,pass,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,"(11:47) 9-L.Cooke punts 38 yards to PIT 4, Center-46-R.Matiscik, fair catch by 84-M.Hurleman.",punt,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(11:40) 2-M.Rudolph pass short middle to 80-D.Washington to PIT 10 for 6 yards (47-D.Gardeck; 51-V.Miller).,pass,6.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(11:04) 30-J.Warren up the middle to PIT 13 for 3 yards (44-T.Walker).,run,3.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(10:19) (Shotgun) 2-M.Rudolph pass deep left to 17-G.Bernard to PIT 33 for 20 yards (2-J.Lewis).,pass,20.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(9:46) (Shotgun) 30-J.Warren right end to PIT 34 for 1 yard (92-D.Striggow; 23-F.Oluokun).,run,1.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(9:05) (Shotgun) 2-M.Rudolph pass short right intended for 17-G.Bernard INTERCEPTED by 12-T.Hunter at PIT 35. 12-T.Hunter ran ob at PIT 7 for 28 yards (13-R.Dowdle; 2-M.Rudolph).,pass,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,"(8:57) 33-B.Tuten up the middle to PIT 8 for -1 yards (6-P.Queen, 94-Y.Black).",run,-1.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(8:15) (Shotgun) 33-B.Tuten up the middle to PIT 5 for 3 yards (97-C.Heyward; 95-K.Benton).,run,3.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,"(7:30) (Shotgun) 16-T.Lawrence pass short middle to 3-J.Meyers for 5 yards, TOUCHDOWN.",pass,5.0,1.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,"39-C.Little extra point is GOOD, Center-46-R.Matiscik, Holder-9-L.Cooke.",extra_point,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,39-C.Little kicks 60 yards from JAX 35 to PIT 5. 84-M.Hurleman to PIT 27 for 22 yards (31-J.Tavai).,kickoff,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(7:19) (Shotgun) 2-M.Rudolph pass short right to 13-R.Dowdle to PIT 27 for no gain (1-M.Brown; 23-F.Oluokun).,pass,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,"(6:52) (No Huddle, Shotgun) 2-M.Rudolph pass deep left to 4-D.Metcalf ran ob at PIT 48 for 21 yards (1-M.Brown).",pass,21.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,"(6:47) (No Huddle, Shotgun) 13-R.Dowdle left guard to 50 for 2 yards (91-A.Armstead).",run,2.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,"(6:27) (No Huddle, Shotgun) 2-M.Rudolph pass short left to 13-R.Dowdle to JAX 44 for 6 yards (94-D.Godchaux; 23-F.Oluokun) [44-T.Walker].",pass,6.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,"(6:03) (No Huddle, Shotgun) 13-R.Dowdle up the middle to JAX 43 for 1 yard (92-D.Striggow; 94-D.Godchaux).",run,1.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(5:26) (No Huddle) 2-M.Rudolph up the middle to JAX 43 for no gain (91-A.Armstead).,run,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(5:18) 17-J.Dobbins up the middle to JAX 45 for 2 yards (95-K.Benton; 35-J.Dean).,run,2.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(4:34) (Shotgun) 16-T.Lawrence pass incomplete short left to 19-J.Cameron (56-A.Highsmith).,pass,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,"(4:30) (Shotgun) 16-T.Lawrence pass short middle intended for 33-B.Tuten INTERCEPTED by 97-C.Heyward at JAX 38. 97-C.Heyward to JAX 31 for 7 yards (16-T.Lawrence). FUMBLES (16-T.Lawrence), touched at JAX 31, recovered by PIT-41-P.Wilson at JAX 33. 41-P.Wilson to JAX 31 for 2 yards (85-B.Strange; 75-E.Pregnon).",pass,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(4:17) (Shotgun) 2-M.Rudolph pass incomplete deep right to 4-D.Metcalf (1-M.Brown).,pass,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(4:11) (Shotgun) 2-M.Rudolph pass short middle to 17-G.Bernard to JAX 24 for 7 yards (6-A.Johnson).,pass,7.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,(3:40) (Shotgun) 2-M.Rudolph pass short middle to 30-J.Warren to JAX 23 for 1 yard (23-F.Oluokun).,pass,1.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,PIT,JAX,"(3:04) (No Huddle, Shotgun) 2-M.Rudolph pass incomplete short left to 30-J.Warren (41-J.Hines-Allen) [99-R.Orhorhoro].",pass,0.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(3:00) 64-W.Milum reported in as eligible. 33-B.Tuten left tackle to JAX 32 for 9 yards (5-J.Ramsey).,run,9.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(2:15) 33-B.Tuten up the middle to JAX 40 for 8 yards (23-D.Everette).,run,8.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(2:00) 33-B.Tuten right guard to JAX 45 for 5 yards (95-K.Benton; 41-P.Wilson).,run,5.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(1:15) 16-T.Lawrence kneels to JAX 44 for -1 yards.,qb_kneel,-1.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,(:33) 16-T.Lawrence kneels to JAX 43 for -1 yards.,qb_kneel,-1.0,0.0
+2026_14_PIT_JAX,14,2026-12-14,Monday,JAX,PIT,END GAME,,,
 2026_14_TB_BAL,14,2026-12-13,Sunday,,,GAME,,,
 2026_14_TB_BAL,14,2026-12-13,Sunday,BAL,TB,4-C.McLaughlin kicks 61 yards from TB 35 to BAL 4. 81-D.Walker to BAL 26 for 22 yards (84-B.Sharp; 51-D.Walker).,kickoff,0.0,0.0
 2026_14_TB_BAL,14,2026-12-13,Sunday,BAL,TB,"(14:54) (Shotgun) PENALTY on TB-0-Y.Diaby, Neutral Zone Infraction, 5 yards, enforced at BAL 26 - No Play.",no_play,0.0,0.0
