@@ -38099,6 +38099,190 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_15_MIA_GB,15,2026-12-20,Sunday,GB,MIA,(1:19) 6-T.Taylor kneels to MIA 18 for no gain.,qb_kneel,0.0,0.0
 2026_15_MIA_GB,15,2026-12-20,Sunday,GB,MIA,(:36) 6-T.Taylor kneels to MIA 18 for no gain.,qb_kneel,0.0,0.0
 2026_15_MIA_GB,15,2026-12-20,Sunday,GB,MIA,END GAME,,,
+2026_15_NE_KC,15,2026-12-21,Monday,,,GAME,,,
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,"8-A.Borregales kicks 60 yards from NE 35 to KC 5, out of bounds. PENALTY on NE-8-A.Borregales, Kickoff Out of Bounds, placed at KC 40.",kickoff,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(15:00) 9-K.Walker left end to KC 37 for -3 yards (97-M.Williams).,run,-3.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(14:28) (Shotgun) 15-P.Mahomes pass incomplete short right to 12-J.Downs.,pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(14:23) (Shotgun) 15-P.Mahomes pass short right to 87-T.Kelce to KC 43 for 6 yards (14-R.Spillane; 7-C.Davis).,pass,6.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,"(13:48) 14-M.Araiza punts 57 yards to end zone, Center-41-J.Winchester, Touchback.",punt,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(13:38) 18-K.Williams left end to NE 31 for 11 yards (17-A.Gilman).,run,11.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(13:05) 38-R.Stevenson left end to NE 32 for 1 yard (32-N.Bolton).,run,1.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(12:28) 16-T.DeVito pass incomplete short right to 82-E.Raridon (27-C.Conner).,pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(12:22) (Shotgun) 16-T.DeVito pass short left to 85-H.Henry to NE 42 for 10 yards (27-C.Conner).,pass,10.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(11:42) (Shotgun) 38-R.Stevenson left guard to NE 49 for 7 yards (27-C.Conner).,run,7.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(11:09) 38-R.Stevenson right end to KC 49 for 2 yards (44-C.McDonald).,run,2.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(10:34) 77-B.Brown reported in as eligible. 38-R.Stevenson up the middle to KC 49 for no gain (32-N.Bolton).,run,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,"(9:57) (Shotgun) 16-T.DeVito pass short left to 82-E.Raridon for 49 yards, TOUCHDOWN.",pass,49.0,1.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,"8-A.Borregales extra point is GOOD, Center-47-J.Ashby, Holder-19-M.Wishnowsky.",extra_point,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,8-A.Borregales kicks 55 yards from NE 35 to KC 10. 10-E.Johnson to KC 31 for 21 yards (41-B.Schooler; 44-R.Gilliam).,kickoff,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(9:44) 13-C.Allen right end pushed ob at KC 37 for 6 yards (0-C.Gonzalez).,run,6.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(9:19) 9-K.Walker up the middle to KC 42 for 5 yards (93-L.Taylor; 94-C.Durden).,run,5.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(8:44) 15-P.Mahomes pass incomplete short middle to 87-T.Kelce.,pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(8:40) 15-P.Mahomes pass short right to 87-T.Kelce to NE 45 for 13 yards (53-C.Elliss).,pass,13.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(8:01) 9-K.Walker up the middle to NE 41 for 4 yards (97-M.Williams; 53-C.Elliss).,run,4.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(7:24) (Shotgun) 9-K.Walker right end to NE 40 for 1 yard (5-Dr.Jones; 50-G.Jacas).,run,1.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(6:47) (Shotgun) 15-P.Mahomes scrambles up the middle to NE 37 for 3 yards (5-Dr.Jones).,run,3.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(6:06) (Shotgun) 15-P.Mahomes pass incomplete short left to 13-C.Allen (25-M.Jones).,pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(6:02) 16-T.DeVito pass incomplete short right to 82-E.Raridon.,pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,"(5:54) 16-T.DeVito FUMBLES (Aborted) at NE 34, touched at NE 34, RECOVERED by KC-23-D.Tranquill at NE 35. 23-D.Tranquill to NE 11 for 24 yards (55-J.Wilson).",run,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(5:45) 15-P.Mahomes pass incomplete short left to 87-T.Kelce.,pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(5:41) 9-K.Walker up the middle to NE 5 for 6 yards (94-C.Durden).,run,6.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(4:58) (Shotgun) 9-K.Walker right guard to NE 2 for 3 yards (25-M.Jones; 7-C.Davis).,run,3.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,"(4:12) 9-K.Walker right end for 2 yards, TOUCHDOWN.",run,2.0,1.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,"25-J.Tucker extra point is GOOD, Center-41-J.Winchester, Holder-14-M.Araiza.",extra_point,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,25-J.Tucker kicks 62 yards from KC 35 to NE 3. 18-K.Williams to NE 30 for 27 yards (22-J.Canady).,kickoff,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(4:03) 38-R.Stevenson up the middle to NE 32 for 2 yards (23-D.Tranquill).,run,2.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(3:26) (Shotgun) 16-T.DeVito pass incomplete short left to 13-M.Hollins (5-M.Delane).,pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(3:22) (Shotgun) 16-T.DeVito pass short left to 87-R.Doubs to NE 45 for 13 yards (5-M.Delane).,pass,13.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,"(2:44) 13-M.Hollins left end to NE 44 for -1 yards (56-G.Karlaftis, 32-N.Bolton).",run,-1.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(2:05) (Shotgun) 16-T.DeVito pass short middle to 82-E.Raridon to KC 44 for 12 yards (5-M.Delane; 32-N.Bolton).,pass,12.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(1:30) 38-R.Stevenson up the middle to KC 42 for 2 yards (43-J.Cochrane).,run,2.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(:50) 38-R.Stevenson up the middle to KC 38 for 4 yards (23-D.Tranquill).,run,4.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(:14) (Shotgun) 38-R.Stevenson right guard to KC 31 for 7 yards (20-N.Williams; 27-C.Conner).,run,7.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,END QUARTER 1,,,
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(15:00) 38-R.Stevenson left end to KC 28 for 3 yards (5-M.Delane).,run,3.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(14:20) (Shotgun) 16-T.DeVito pass incomplete deep left to 38-R.Stevenson.,pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(14:15) (Shotgun) 16-T.DeVito pass short right to 38-R.Stevenson to KC 27 for 1 yard (30-C.Roland-Wallace).,pass,1.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,"(13:33) 8-A.Borregales 45 yard field goal is GOOD, Center-47-J.Ashby, Holder-19-M.Wishnowsky.",field_goal,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,8-A.Borregales kicks 54 yards from NE 35 to KC 11. 34-J.Ott pushed ob at KC 34 for 23 yards (23-J.Reed).,kickoff,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(13:23) 9-K.Walker left end pushed ob at KC 43 for 9 yards (0-C.Gonzalez).,run,9.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(12:55) 64-H.Nourzad reported in as eligible. 9-K.Walker up the middle to KC 46 for 3 yards (93-L.Taylor).,run,3.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(12:24) 15-P.Mahomes sacked ob at KC 46 for 0 yards (91-E.Ponder).,pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(11:52) 9-K.Walker left end pushed ob at NE 45 for 9 yards (7-C.Davis).,run,9.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(11:23) (Shotgun) 9-K.Walker up the middle to NE 42 for 3 yards (91-E.Ponder; 53-C.Elliss).,run,3.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(10:45) 15-P.Mahomes pass incomplete short left to 10-E.Johnson.,pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(10:39) (Shotgun) 15-P.Mahomes pass deep left to 87-T.Kelce pushed ob at NE 23 for 19 yards (4-C.Woodson) [14-R.Spillane].,pass,19.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(10:09) (Shotgun) 15-P.Mahomes pass short right to 4-R.Rice to NE 20 for 3 yards (53-C.Elliss).,pass,3.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(9:34) 9-K.Walker up the middle to NE 10 for 10 yards (97-M.Williams).,run,10.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,"(8:55) (Shotgun) 9-K.Walker up the middle for 10 yards, TOUCHDOWN.",run,10.0,1.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,"25-J.Tucker extra point is GOOD, Center-41-J.Winchester, Holder-14-M.Araiza.",extra_point,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,25-J.Tucker kicks 62 yards from KC 35 to NE 3. 18-K.Williams to NE 30 for 27 yards (85-A.Armstrong).,kickoff,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(8:47) 9-C.Kiner up the middle to NE 36 for 6 yards (56-G.Karlaftis; 17-A.Gilman).,run,6.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,"(8:14) 9-C.Kiner left end to NE 36 for no gain (56-G.Karlaftis). PENALTY on NE-13-M.Hollins, Offensive Holding, 10 yards, enforced at NE 36 - No Play.",no_play,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(7:52) (Shotgun) 16-T.DeVito sacked at NE 23 for -3 yards (sack split by 95-C.Jones and 91-F.Anudike-Uzomah).,pass,-3.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(7:26) (Shotgun) 38-R.Stevenson up the middle to NE 38 for 15 yards (30-C.Roland-Wallace; 20-N.Williams).,run,15.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,"(6:38) 19-M.Wishnowsky punts 43 yards to KC 19, Center-47-J.Ashby. 12-J.Downs to KC 18 for -1 yards (41-B.Schooler).",punt,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(6:29) 15-P.Mahomes pass incomplete short right to 83-N.Gray.,pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(6:24) 15-P.Mahomes scrambles up the middle to KC 22 for 4 yards (50-G.Jacas).,run,4.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,"(5:47) (Shotgun) 15-P.Mahomes pass short right intended for 13-C.Allen INTERCEPTED by 14-R.Spillane (91-E.Ponder) at KC 22. 14-R.Spillane to KC 11 for 11 yards (9-K.Walker). PENALTY on NE-0-C.Gonzalez, Illegal Contact, 5 yards, enforced at KC 22 - No Play.",no_play,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(5:39) 9-K.Walker right guard to KC 39 for 12 yards (4-C.Woodson; 25-M.Jones).,run,12.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,"(5:01) 64-H.Nourzad reported in as eligible. 1-X.Worthy left end to NE 47 for 14 yards (31-K.Byard). PENALTY on KC-70-K.Benson, Illegal Block Above the Waist, 10 yards, enforced at KC 41. Penalty on KC-4-R.Rice, Offensive Holding, declined.",run,2.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(4:40) (Shotgun) 15-P.Mahomes pass incomplete short right.,pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(4:37) (Shotgun) 15-P.Mahomes pass short middle to 12-J.Downs to KC 37 for 6 yards (53-C.Elliss; 14-R.Spillane).,pass,6.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(4:00) (Shotgun) 15-P.Mahomes pass incomplete short left to 4-R.Rice.,pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,"(3:57) 14-M.Araiza punts 48 yards to NE 15, Center-41-J.Winchester. 25-M.Jones to NE 35 for 20 yards (21-J.Hicks; 14-M.Araiza).",punt,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(3:44) 9-C.Kiner up the middle to NE 39 for 4 yards (96-M.Harris; 27-C.Conner).,run,4.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(3:10) 9-C.Kiner up the middle to NE 42 for 3 yards (95-C.Jones).,run,3.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(2:27) (Shotgun) 16-T.DeVito pass short middle to 38-R.Stevenson to KC 41 for 17 yards (32-N.Bolton; 97-A.Gillotte).,pass,17.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(2:00) 38-R.Stevenson up the middle to KC 38 for 3 yards (44-C.McDonald).,run,3.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(1:17) (Shotgun) 16-T.DeVito pass short left to 38-R.Stevenson pushed ob at KC 32 for 6 yards (92-K.Tonga).,pass,6.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(1:10) 16-T.DeVito up the middle to KC 30 for 2 yards (96-M.Harris).,run,2.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,,,Timeout #1 by KC at 00:55.,no_play,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(:55) (Shotgun) 16-T.DeVito pass incomplete short right.,pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(:49) (Shotgun) 16-T.DeVito pass short middle to 85-H.Henry to KC 28 for 2 yards (23-D.Tranquill; 97-A.Gillotte).,pass,2.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,,,Timeout #2 by KC at 00:42.,no_play,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(:42) (Shotgun) 16-T.DeVito pass short right to 18-K.Williams pushed ob at KC 16 for 12 yards (20-N.Williams).,pass,12.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(:37) (Shotgun) 16-T.DeVito pass short middle to 13-M.Hollins to KC 8 for 8 yards (17-A.Gilman).,pass,8.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,,,Timeout #1 by NE at 00:24.,no_play,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(:24) (Shotgun) 38-R.Stevenson up the middle to KC 4 for 4 yards (30-C.Roland-Wallace).,run,4.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,,,Timeout #2 by NE at 00:18.,no_play,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(:18) (Shotgun) 16-T.DeVito pass incomplete short right to 85-H.Henry (17-A.Gilman).,pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,"(:13) (Shotgun) 16-T.DeVito pass short right to 82-E.Raridon for 4 yards, TOUCHDOWN NULLIFIED by Penalty. PENALTY on NE-87-R.Doubs, Offensive Pass Interference, 10 yards, enforced at KC 4 - No Play.",no_play,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,"(:09) (Shotgun) PENALTY on NE-75-A.Vera-Tucker, False Start, 5 yards, enforced at KC 14 - No Play.",no_play,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(:09) (Shotgun) 38-R.Stevenson up the middle to KC 17 for 2 yards (97-A.Gillotte).,run,2.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,,,Timeout #3 by NE at 00:05.,no_play,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,"(:05) 8-A.Borregales 35 yard field goal is GOOD, Center-47-J.Ashby, Holder-19-M.Wishnowsky.",field_goal,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,8-A.Borregales kicks 66 yards from NE 35 to KC -1. 10-E.Johnson to KC 22 for 23 yards (48-N.Obiazor; 41-B.Schooler).,kickoff,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,,,END QUARTER 2,,,
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,"25-J.Tucker kicks 65 yards from KC 35 to end zone, Touchback to the NE 35.",kickoff,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(15:00) 38-R.Stevenson up the middle to NE 38 for 3 yards (56-G.Karlaftis; 20-N.Williams).,run,3.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(14:28) 16-T.DeVito pass short right to 87-R.Doubs pushed ob at NE 38 for no gain (32-N.Bolton).,pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(13:50) (Shotgun) 16-T.DeVito sacked at NE 30 for -8 yards (95-C.Jones).,pass,-8.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,"(13:12) 19-M.Wishnowsky punts 52 yards to KC 18, Center-47-J.Ashby. 12-J.Downs ran ob at KC 28 for 10 yards (54-D.Muasau).",punt,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(13:03) 9-K.Walker left guard to KC 32 for 4 yards (97-M.Williams; 91-E.Ponder).,run,4.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(12:35) 9-K.Walker left guard to KC 38 for 6 yards (99-Da.Jones; 14-R.Spillane).,run,6.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(12:00) 9-K.Walker up the middle to KC 44 for 6 yards (53-C.Elliss).,run,6.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(11:26) (Shotgun) 10-E.Johnson up the middle to KC 47 for 3 yards (4-C.Woodson). KC-52-C.Humphrey was injured during the play.,run,3.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(11:09) (Shotgun) 9-K.Walker up the middle to KC 49 for 2 yards (94-C.Durden).,run,2.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(10:36) 9-K.Walker up the middle to NE 40 for 11 yards (4-C.Woodson; 53-C.Elliss).,run,11.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(9:58) 10-E.Johnson right end to NE 38 for 2 yards (14-R.Spillane; 25-M.Jones).,run,2.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(9:23) (Shotgun) 15-P.Mahomes pass short left to 1-X.Worthy to NE 28 for 10 yards (25-M.Jones).,pass,10.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(8:47) 9-K.Walker up the middle to NE 25 for 3 yards (31-K.Byard).,run,3.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(8:12) (Shotgun) 15-P.Mahomes pass short right to 13-C.Allen pushed ob at NE 16 for 9 yards (7-C.Davis).,pass,9.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(7:40) 66-M.Caliendo reported in as eligible. 9-K.Walker up the middle to NE 13 for 3 yards (50-G.Jacas).,run,3.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(6:59) (Shotgun) 15-P.Mahomes pass incomplete short left to 9-K.Walker [50-G.Jacas].,pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(6:54) (Shotgun) 15-P.Mahomes pass short right to 4-R.Rice to NE 9 for 4 yards (14-R.Spillane).,pass,4.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,"(6:12) 25-J.Tucker 27 yard field goal is GOOD, Center-41-J.Winchester, Holder-14-M.Araiza.",field_goal,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,25-J.Tucker kicks 61 yards from KC 35 to NE 4. 34-L.Larison to NE 39 for 35 yards (25-J.Tucker).,kickoff,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(6:02) 38-R.Stevenson up the middle to NE 39 for no gain (32-N.Bolton).,run,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(5:21) (Shotgun) 16-T.DeVito pass incomplete short middle to 82-E.Raridon.,pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(5:16) (Shotgun) 16-T.DeVito pass short right to 13-M.Hollins pushed ob at NE 48 for 9 yards (20-N.Williams).,pass,9.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,,,Timeout #1 by NE at 04:39.,no_play,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(4:39) (Shotgun) 16-T.DeVito sacked at NE 35 for -13 yards (95-C.Jones).,pass,-13.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,"(4:33) 9-K.Walker left end to NE 36 for -1 yards (53-C.Elliss, 94-C.Durden). ** Injury Update: KC-52-C.Humphrey has returned to the game.",run,-1.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(3:57) (Shotgun) 15-P.Mahomes pass incomplete short left to 9-K.Walker.,pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(3:53) (Shotgun) 15-P.Mahomes pass short middle to 87-T.Kelce to NE 30 for 6 yards (53-C.Elliss).,pass,6.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,"(3:11) 25-J.Tucker 48 yard field goal is GOOD, Center-41-J.Winchester, Holder-14-M.Araiza.",field_goal,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,"25-J.Tucker kicks 65 yards from KC 35 to NE 0. 9-C.Kiner to NE 45 for 45 yards (25-J.Tucker). PENALTY on NE-49-E.Hunter, Illegal Block Above the Waist, 10 yards, enforced at NE 25.",kickoff,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(2:59) 9-C.Kiner left end to NE 24 for 9 yards (17-A.Gilman; 23-D.Tranquill).,run,9.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(2:29) 9-C.Kiner up the middle to NE 24 for no gain (27-C.Conner). NE-9-C.Kiner was injured during the play.,run,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(2:09) (Shotgun) 77-B.Brown reported in as eligible. Direct snap to 38-R.Stevenson. 38-R.Stevenson left tackle to NE 31 for 7 yards (20-N.Williams; 5-M.Delane). NE-44-R.Gilliam was injured during the play.,run,7.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(1:32) 38-R.Stevenson up the middle to NE 34 for 3 yards (43-J.Cochrane; 32-N.Bolton).,run,3.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(:54) (Shotgun) 16-T.DeVito pass short right to 85-H.Henry to NE 43 for 9 yards (32-N.Bolton).,pass,9.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(:17) 38-R.Stevenson left end to NE 48 for 5 yards (27-C.Conner; 17-A.Gilman).,run,5.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,END QUARTER 3,,,
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(15:00) 34-L.Larison left guard to 50 for 2 yards (95-C.Jones).,run,2.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(14:23) 38-R.Stevenson up the middle to NE 48 for -2 yards (38-L.Sneed).,run,-2.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,"(13:48) 19-M.Wishnowsky punts 36 yards to KC 16, Center-47-J.Ashby, out of bounds.",punt,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(13:41) 15-P.Mahomes pass short left to 83-N.Gray to KC 23 for 7 yards (91-E.Ponder).,pass,7.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(13:02) (Shotgun) 9-K.Walker left end to KC 28 for 5 yards (4-C.Woodson).,run,5.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(12:28) 9-K.Walker right end to KC 28 for no gain (31-K.Byard).,run,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(11:50) 15-P.Mahomes pass incomplete short right to 4-R.Rice.,pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(11:46) (Shotgun) 15-P.Mahomes pass deep left to 87-T.Kelce to KC 46 for 18 yards (31-K.Byard).,pass,18.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(11:04) (Shotgun) 15-P.Mahomes pass short right to 83-N.Gray to KC 49 for 3 yards (25-M.Jones; 14-R.Spillane).,pass,3.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(10:21) 10-E.Johnson right guard to NE 41 for 10 yards (5-Dr.Jones).,run,10.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(9:44) 10-E.Johnson left end to NE 37 for 4 yards (91-E.Ponder).,run,4.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(9:07) (Shotgun) 15-P.Mahomes sacked at NE 42 for -5 yards (50-G.Jacas).,pass,-5.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(8:27) (Shotgun) 15-P.Mahomes pass incomplete short right.,pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,"(8:22) 14-M.Araiza punts 34 yards to NE 8, Center-41-J.Winchester, downed by KC-26-D.Perkins-McAllister.",punt,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(8:14) (Shotgun) 38-R.Stevenson up the middle to NE 10 for 2 yards (32-N.Bolton; 27-C.Conner).,run,2.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(7:39) (Shotgun) 16-T.DeVito pass short left to 13-M.Hollins to NE 17 for 7 yards (5-M.Delane; 23-D.Tranquill).,pass,7.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,"(7:06) (No Huddle, Shotgun) 38-R.Stevenson right tackle to NE 22 for 5 yards (20-N.Williams; 30-C.Roland-Wallace).",run,5.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(6:26) (Shotgun) 16-T.DeVito pass short right to 82-E.Raridon pushed ob at NE 36 for 14 yards (91-F.Anudike-Uzomah) [97-A.Gillotte].,pass,14.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(5:53) 38-R.Stevenson up the middle to NE 37 for 1 yard (32-N.Bolton; 23-D.Tranquill). KC-91-F.Anudike-Uzomah was injured during the play.,run,1.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(5:31) (Shotgun) 16-T.DeVito pass short right to 13-M.Hollins to NE 45 for 8 yards (20-N.Williams).,pass,8.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,"(5:09) (No Huddle, Shotgun) 16-T.DeVito pass short right to 87-R.Doubs to KC 41 for 14 yards (17-A.Gilman).",pass,14.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(4:25) (Shotgun) 16-T.DeVito pass incomplete short right to 18-K.Williams [56-G.Karlaftis].,pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(4:21) (Shotgun) 16-T.DeVito pass short middle to 85-H.Henry to KC 31 for 10 yards (27-C.Conner).,pass,10.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(3:43) 38-R.Stevenson up the middle to KC 26 for 5 yards (5-M.Delane).,run,5.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(3:03) 16-T.DeVito sacked at KC 38 for -12 yards (23-D.Tranquill).,pass,-12.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(2:20) (Shotgun) 16-T.DeVito pass incomplete short right to 38-R.Stevenson [95-C.Jones].,pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,"(2:14) 8-A.Borregales 56 yard field goal is GOOD, Center-47-J.Ashby, Holder-19-M.Wishnowsky.",field_goal,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,8-A.Borregales kicks 64 yards from NE 35 to KC 1. 10-E.Johnson pushed ob at 50 for 49 yards (23-J.Reed).,kickoff,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(2:01) 15-P.Mahomes pass short middle to 9-K.Walker to NE 45 for 5 yards (97-M.Williams).,pass,5.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,"(1:55) 9-K.Walker left end to NE 40 for 5 yards (0-C.Gonzalez). PENALTY on KC-76-K.Suamataia, Offensive Holding, 10 yards, enforced at NE 45 - No Play.",no_play,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,"(1:49) (Shotgun) 15-P.Mahomes scrambles right end pushed ob at NE 41 for 14 yards (4-C.Woodson). The Replay Official reviewed the short of the line to gain ruling, and the play was Upheld. The ruling on the field stands.",run,14.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(1:42) 9-K.Walker right tackle to NE 41 for no gain (14-R.Spillane).,run,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,,,Timeout #2 by NE at 01:34.,no_play,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(1:34) 15-P.Mahomes pass incomplete short middle to 87-T.Kelce (54-D.Muasau).,pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(1:30) (Shotgun) 16-T.DeVito pass short left to 38-R.Stevenson ran ob at 50 for 9 yards (51-R.Thomas).,pass,9.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(1:22) (Shotgun) 16-T.DeVito pass short middle to 3-D.Douglas to KC 39 for 11 yards (51-R.Thomas).,pass,11.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,"(1:02) (No Huddle, Shotgun) 16-T.DeVito sacked at KC 48 for -9 yards (38-L.Sneed). FUMBLES (38-L.Sneed) [38-L.Sneed], touched at KC 46, RECOVERED by KC-38-L.Sneed at KC 48. 38-L.Sneed to KC 48 for no gain (38-R.Stevenson). The Replay Official reviewed the fumble ruling, and the play was REVERSED. (No Huddle, Shotgun) 16-T.DeVito pass incomplete short right to 13-M.Hollins (38-L.Sneed) [38-L.Sneed].",pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(:59) (Shotgun) 16-T.DeVito pass incomplete short right to 82-E.Raridon [97-A.Gillotte].,pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(:56) (Shotgun) 16-T.DeVito pass incomplete short right to 38-R.Stevenson [95-C.Jones].,pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(:52) (Shotgun) 16-T.DeVito pass short left to 3-D.Douglas to KC 25 for 14 yards (38-L.Sneed) [56-G.Karlaftis].,pass,14.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,"(:31) (No Huddle, Shotgun) 16-T.DeVito pass incomplete deep left to 18-K.Williams.",pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,"(:27) (Shotgun) 16-T.DeVito pass incomplete short right to 3-D.Douglas. PENALTY on KC-38-L.Sneed, Illegal Contact, 5 yards, enforced at KC 25 - No Play.",no_play,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,,,Timeout #1 by KC at 00:23.,no_play,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,(:23) (Shotgun) 16-T.DeVito pass short middle to 13-M.Hollins to KC 19 for 1 yard. Lateral to 38-R.Stevenson to KC 9 for 10 yards (30-C.Roland-Wallace; 27-C.Conner).,pass,11.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,,,Timeout #3 by NE at 00:13.,no_play,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,"(:13) (Shotgun) 16-T.DeVito pass short right to 85-H.Henry for 9 yards, TOUCHDOWN.",pass,9.0,1.0
+2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,"8-A.Borregales extra point is GOOD, Center-47-J.Ashby, Holder-19-M.Wishnowsky.",extra_point,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,"8-A.Borregales kicks 65 yards from NE 35 to end zone, Touchback to the KC 35.",kickoff,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(:08) (Shotgun) 15-P.Mahomes pass incomplete short middle to 1-X.Worthy.,pass,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,"(:05) (Shotgun) 15-P.Mahomes FUMBLES (Aborted) at KC 30, recovered by KC-76-K.Suamataia at KC 23. 76-K.Suamataia to KC 21 for -2 yards. Lateral to 9-K.Walker to KC 22 for 1 yard (14-R.Spillane; 4-C.Woodson). FUMBLES (14-R.Spillane), RECOVERED by NE-31-K.Byard at KC 22. PENALTY on NE-0-C.Gonzalez, Unnecessary Roughness, 15 yards, enforced at KC 35 - No Play.",no_play,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,"(:00) 25-J.Tucker 68 yard field goal is No Good, Short, Center-41-J.Winchester, Holder-14-M.Araiza.",field_goal,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,END GAME,,,
 2026_15_NO_TB,15,2026-12-20,Sunday,,,GAME,,,
 2026_15_NO_TB,15,2026-12-20,Sunday,NO,TB,4-C.McLaughlin kicks 59 yards from TB 35 to NO 6. 26-Z.White to NO 30 for 24 yards (38-K.Knowles; 19-K.Johnson).,kickoff,0.0,0.0
 2026_15_NO_TB,15,2026-12-20,Sunday,NO,TB,(14:54) 2-S.Rattler pass incomplete deep middle to 0-J.Tyson.,pass,0.0,0.0
