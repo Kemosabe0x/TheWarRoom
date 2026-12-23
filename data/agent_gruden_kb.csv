@@ -38280,7 +38280,7 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_15_NE_KC,15,2026-12-21,Monday,NE,KC,"8-A.Borregales extra point is GOOD, Center-47-J.Ashby, Holder-19-M.Wishnowsky.",extra_point,0.0,0.0
 2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,"8-A.Borregales kicks 65 yards from NE 35 to end zone, Touchback to the KC 35.",kickoff,0.0,0.0
 2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,(:08) (Shotgun) 15-P.Mahomes pass incomplete short middle to 1-X.Worthy.,pass,0.0,0.0
-2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,"(:05) (Shotgun) 15-P.Mahomes FUMBLES (Aborted) at KC 30, recovered by KC-76-K.Suamataia at KC 23. 76-K.Suamataia to KC 21 for -2 yards. Lateral to 9-K.Walker to KC 22 for 1 yard (14-R.Spillane; 4-C.Woodson). FUMBLES (14-R.Spillane), RECOVERED by NE-31-K.Byard at KC 22. PENALTY on NE-0-C.Gonzalez, Unnecessary Roughness, 15 yards, enforced at KC 35 - No Play.",no_play,0.0,0.0
+2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,"(:05) (Shotgun) 15-P.Mahomes to KC 30 for -5 yards (14-R.Spillane). FUMBLES (14-R.Spillane), recovered by KC-76-K.Suamataia at KC 23. 76-K.Suamataia to KC 21 for -2 yards. Lateral to 9-K.Walker to KC 22 for 1 yard (14-R.Spillane; 4-C.Woodson). FUMBLES (14-R.Spillane), RECOVERED by NE-31-K.Byard at KC 21. PENALTY on NE-0-C.Gonzalez, Unnecessary Roughness, 15 yards, enforced at KC 35 - No Play.",no_play,0.0,0.0
 2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,"(:00) 25-J.Tucker 68 yard field goal is No Good, Short, Center-41-J.Winchester, Holder-14-M.Araiza.",field_goal,0.0,0.0
 2026_15_NE_KC,15,2026-12-21,Monday,KC,NE,END GAME,,,
 2026_15_NO_TB,15,2026-12-20,Sunday,,,GAME,,,
