@@ -38995,6 +38995,356 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_15_SF_LAC,15,2026-12-17,Thursday,SF,LAC,(1:17) 10-M.Jones kneels to LAC 46 for -1 yards.,qb_kneel,-1.0,0.0
 2026_15_SF_LAC,15,2026-12-17,Thursday,SF,LAC,(:37) 10-M.Jones kneels to LAC 47 for -1 yards.,qb_kneel,-1.0,0.0
 2026_15_SF_LAC,15,2026-12-17,Thursday,SF,LAC,END GAME,,,
+2026_16_BUF_DEN,16,2026-12-25,Friday,,,GAME,,,
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,"39-T.Doman kicks 65 yards from BUF 35 to end zone, Touchback to the DEN 35.",kickoff,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(15:00) (Shotgun) 20-J.Coleman right tackle to DEN 37 for 2 yards (96-D.Walker; 21-D.Igbinosun).,run,2.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(14:22) (Shotgun) 10-B.Nix pass short left to 17-J.Waddle to DEN 43 for 6 yards (33-T.Couch; 21-D.Igbinosun) [15-G.Rousseau].,pass,6.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(13:40) (Shotgun) 10-B.Nix pass short left to 17-J.Waddle ran ob at 50 for 7 yards.,pass,7.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(13:09) (Shotgun) 10-B.Nix pass incomplete short middle to 17-J.Waddle.,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(13:07) (Shotgun) 12-R.Harvey right end to BUF 43 for 7 yards (47-C.Benford).,run,7.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(12:25) (Shotgun) 20-J.Coleman up the middle to BUF 41 for 2 yards (96-D.Walker; 91-E.Oliver).,run,2.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(11:44) 46-A.Prentice right guard to BUF 38 for 3 yards (8-T.Bernard; 56-J.Solomon).,run,3.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(11:13) 10-B.Nix pass short right to 12-R.Harvey to BUF 35 for 3 yards (21-D.Igbinosun).,pass,3.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(10:32) 10-B.Nix pass short left to 12-R.Harvey to BUF 4 for 31 yards (47-C.Benford).,pass,31.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(9:44) (Shotgun) 10-B.Nix pass incomplete short right to 14-C.Sutton (21-D.Igbinosun).,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,"(9:39) (Shotgun) 63-A.Palczewski reported in as eligible. Direct snap to 12-R.Harvey. 12-R.Harvey right tackle to BUF 5 for -1 yards (99-T.Parker, 22-A.Hooker).",run,-1.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(8:56) (Shotgun) 10-B.Nix pass incomplete short right to 1-E.Engram.,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,"(8:52) 3-W.Lutz 23 yard field goal is GOOD, Center-48-M.Fraboni, Holder-16-J.Crawshaw.",field_goal,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,3-W.Lutz kicks 65 yards from DEN 35 to BUF 0. 19-G.Dortch to BUF 27 for 27 yards (26-D.Key; 51-Q.Robinson).,kickoff,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(8:45) 17-J.Allen scrambles left end to BUF 44 for 17 yards (15-N.Bonitto).,run,17.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(7:58) 4-J.Cook right tackle to BUF 48 for 4 yards (55-J.Turner).,run,4.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(7:17) (Shotgun) 17-J.Allen pass short middle to 86-D.Kincaid to DEN 39 for 13 yards (21-R.Moss).,pass,13.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(6:36) 17-J.Allen pass short right to 4-J.Cook pushed ob at DEN 26 for 13 yards (29-J.McMillian).,pass,13.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(5:58) (Shotgun) 17-J.Allen sacked at DEN 26 for 0 yards (97-M.Roach).,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,"(5:15) (Shotgun) 17-J.Allen pass short right to 26-T.Johnson to DEN 27 for -1 yards (99-Z.Allen, 15-N.Bonitto).",pass,-1.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(4:30) (Shotgun) 17-J.Allen pass short right to 26-T.Johnson pushed ob at DEN 25 for 2 yards (9-T.Hufanga).,pass,2.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,"(3:57) 16-T.Bass 43 yard field goal is GOOD, Center-69-R.Ferguson, Holder-39-T.Doman.",field_goal,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,"39-T.Doman kicks 55 yards from BUF 35 to DEN 10. 28-T.Badie MUFFS catch, ball out of bounds at DEN 11.",kickoff,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(3:53) (Shotgun) 10-B.Nix pass short left to 20-J.Coleman to DEN 17 for 6 yards (42-D.Williams).,pass,6.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(3:14) (Shotgun) 20-J.Coleman left guard to DEN 22 for 5 yards (21-D.Igbinosun; 24-C.Bishop).,run,5.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(2:34) 10-B.Nix pass short right to 20-J.Coleman to DEN 29 for 7 yards (8-T.Bernard; 9-B.Chubb).,pass,7.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(1:51) 10-B.Nix pass incomplete short right.,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(1:47) (Shotgun) 10-B.Nix pass short left to 13-P.Bryant to DEN 43 for 14 yards (8-T.Bernard; 47-C.Benford).,pass,14.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(1:06) (Shotgun) 10-B.Nix pass incomplete deep left to 1-E.Engram (24-C.Bishop).,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,"(:58) (Shotgun) 10-B.Nix pass short right to 1-E.Engram to DEN 47 for 4 yards (21-D.Igbinosun). PENALTY on DEN-13-P.Bryant, Offensive Pass Interference, 10 yards, enforced at DEN 43 - No Play. Penalty on DEN-77-Q.Meinerz, Ineligible Downfield Pass, declined.",no_play,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(:39) (Shotgun) 10-B.Nix pass short middle to 14-C.Sutton to DEN 41 for 8 yards (8-T.Bernard).,pass,8.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,END QUARTER 1,,,
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(15:00) (Shotgun) 10-B.Nix pass incomplete deep right to 17-J.Waddle.,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,"(14:54) 16-J.Crawshaw punts 43 yards to BUF 16, Center-48-M.Fraboni. 19-G.Dortch to BUF 33 for 17 yards (26-D.Key).",punt,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,"(14:45) 68-T.Grable reported in as eligible. 4-J.Cook right end pushed ob at DEN 43 for 24 yards (9-T.Hufanga). PENALTY on BUF-70-A.Anderson, Offensive Holding, 10 yards, enforced at BUF 43.",run,10.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(14:18) (Shotgun) 17-J.Allen pass incomplete deep left to 10-K.Shakir.,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(14:11) (Shotgun) 17-J.Allen pass incomplete deep middle to 0-K.Coleman.,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(14:06) (Shotgun) 17-J.Allen pass incomplete deep right to 0-K.Coleman.,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,"(14:02) 39-T.Doman punts 56 yards to DEN 11, Center-69-R.Ferguson. 19-M.Mims to DEN 22 for 11 yards (44-J.Andreessen).",punt,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(13:51) (Shotgun) 10-B.Nix pass short right to 17-J.Waddle pushed ob at DEN 25 for 3 yards (47-C.Benford).,pass,3.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,"(13:32) (No Huddle, Shotgun) 10-B.Nix pass incomplete short left to 17-J.Waddle.",pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(13:28) (Shotgun) 10-B.Nix pass deep middle to 13-P.Bryant to DEN 46 for 21 yards (27-T.White; 3-D.Hamlin).,pass,21.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(12:46) 12-R.Harvey left end to BUF 45 for 9 yards (52-K.Elarms-Orr; 24-C.Bishop).,run,9.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(12:06) 12-R.Harvey up the middle to BUF 42 for 3 yards (72-P.Mathis; 47-C.Benford).,run,3.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(11:27) 10-B.Nix pass incomplete deep right to 13-P.Bryant.,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(11:19) (Shotgun) 10-B.Nix pass incomplete short left to 14-C.Sutton (98-T.Sanders).,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(11:15) (Shotgun) 10-B.Nix pass short right to 19-M.Mims to BUF 44 for -2 yards (33-T.Couch).,pass,-2.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,"(10:41) 16-J.Crawshaw punts 31 yards to BUF 13, Center-48-M.Fraboni, fair catch by 19-G.Dortch.",punt,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(10:35) 4-J.Cook left guard to BUF 13 for no gain (40-J.Strnad).,run,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(9:54) (Shotgun) 17-J.Allen pass deep right to 10-K.Shakir to BUF 32 for 19 yards (29-J.McMillian).,pass,19.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(9:08) (Shotgun) 17-J.Allen pass incomplete short right [51-Q.Robinson].,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,"(9:00) (Shotgun) 17-J.Allen pass short left to 10-K.Shakir to BUF 32 for no gain (21-R.Moss). PENALTY on DEN-21-R.Moss, Tripping, 15 yards, enforced at BUF 32 - No Play.",no_play,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(8:36) 17-J.Allen pass incomplete deep right to 14-T.Shavers (29-J.McMillian).,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(8:30) 4-J.Cook up the middle to DEN 38 for 15 yards (9-T.Hufanga).,run,15.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(7:50) 4-J.Cook up the middle to DEN 35 for 3 yards (96-E.Uwazurike).,run,3.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(7:08) 17-J.Allen pass incomplete deep left to 7-R.Davis.,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(7:01) (Shotgun) 17-J.Allen pass short right to 86-D.Kincaid to DEN 26 for 9 yards (21-R.Moss).,pass,9.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,"(6:17) (Shotgun) 17-J.Allen scrambles right end to DEN 20 for 6 yards (93-D.Jones; 15-N.Bonitto). PENALTY on DEN-2-P.Surtain, Defensive Holding, 5 yards, enforced at DEN 20.",run,6.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(5:48) 4-J.Cook right tackle to DEN 11 for 4 yards (2-P.Surtain; 55-J.Turner).,run,4.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(5:04) (Shotgun) 17-J.Allen pass short left to 86-D.Kincaid to DEN 6 for 5 yards (29-J.McMillian; 55-J.Turner). BUF-79-S.Brown was injured during the play.,pass,5.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(4:43) 4-J.Cook left end to DEN 4 for 2 yards (92-D.Tillman).,run,2.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(4:08) 68-T.Grable reported in as eligible. 4-J.Cook right guard to DEN 5 for -1 yards (55-J.Turner). ** Injury Update: BUF-79-S.Brown has returned to the game.,run,-1.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(3:29) 17-J.Allen pass incomplete short left to 86-D.Kincaid (21-R.Moss).,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,"(3:25) (Shotgun) 17-J.Allen pass short left to 86-D.Kincaid for 5 yards, TOUCHDOWN.",pass,5.0,1.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,"16-T.Bass extra point is GOOD, Center-69-R.Ferguson, Holder-39-T.Doman.",extra_point,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,39-T.Doman kicks 57 yards from BUF 35 to DEN 8. 19-M.Mims to DEN 27 for 19 yards (55-M.Hoecht).,kickoff,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(3:15) 20-J.Coleman right tackle to DEN 29 for 2 yards (56-J.Solomon).,run,2.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,"(2:37) (Shotgun) 10-B.Nix pass short left to 12-R.Harvey to DEN 31 for 2 yards (42-D.Williams). PENALTY on DEN-72-G.Bolles, Offensive Holding, 10 yards, enforced at DEN 29 - No Play.",no_play,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(2:12) (Shotgun) 10-B.Nix pass short right to 19-M.Mims to DEN 36 for 17 yards (47-C.Benford).,pass,17.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(2:00) 63-A.Palczewski reported in as eligible. 20-J.Coleman left tackle to DEN 42 for 6 yards (9-B.Chubb; 42-D.Williams).,run,6.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,"(1:29) (Shotgun) PENALTY on DEN-72-G.Bolles, False Start, 5 yards, enforced at DEN 42 - No Play. 10-second runoff.",no_play,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,"(1:18) (Shotgun) 10-B.Nix pass incomplete deep left to 11-T.Franklin (21-D.Igbinosun). The Replay Official reviewed the incomplete pass ruling, and the play was REVERSED. (Shotgun) 10-B.Nix pass deep left to 11-T.Franklin pushed ob at BUF 36 for 27 yards (21-D.Igbinosun).",pass,27.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(1:12) (Shotgun) 10-B.Nix pass deep right to 17-J.Waddle ran ob at BUF 14 for 22 yards (22-A.Hooker).,pass,22.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,"(1:07) (No Huddle, Shotgun) 10-B.Nix pass incomplete short left to 11-T.Franklin (21-D.Igbinosun).",pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(1:02) (Shotgun) 10-B.Nix pass short right to 13-P.Bryant to BUF 9 for 5 yards (47-C.Benford).,pass,5.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,,,Timeout #1 by DEN at 00:58.,no_play,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(:58) (Shotgun) 10-B.Nix pass incomplete short left to 12-R.Harvey (3-D.Hamlin).,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,"(:50) 3-W.Lutz 27 yard field goal is GOOD, Center-48-M.Fraboni, Holder-16-J.Crawshaw.",field_goal,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,"3-W.Lutz kicks 65 yards from DEN 35 to end zone, Touchback to the BUF 35.",kickoff,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(:47) (Shotgun) 17-J.Allen pass short right to 26-T.Johnson to BUF 41 for 6 yards (2-P.Surtain).,pass,6.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,"(:32) (No Huddle, Shotgun) 17-J.Allen pass incomplete deep left to 0-K.Coleman.",pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(:27) (Shotgun) 17-J.Allen sacked at BUF 41 for 0 yards (sack split by 40-J.Strnad and 51-Q.Robinson).,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,,,Timeout #2 by DEN at 00:21.,no_play,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,"(:21) 39-T.Doman punts 37 yards to DEN 22, Center-69-R.Ferguson, fair catch by 19-M.Mims. PENALTY on DEN-94-J.Jackson, Running Into the Kicker, 5 yards, enforced at BUF 41 - No Play.",no_play,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(:15) (Shotgun) 17-J.Allen scrambles left end to BUF 49 for 3 yards (29-J.McMillian; 92-D.Tillman).,run,3.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,,,Timeout #1 by BUF at 00:06.,no_play,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,"(:06) (Shotgun) 17-J.Allen pass incomplete short middle. PENALTY on BUF-70-A.Anderson, Offensive Holding, 10 yards, enforced at BUF 49 - No Play.",no_play,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(:02) (Shotgun) 17-J.Allen pass short right to 10-K.Shakir to DEN 46 for 15 yards (22-B.Jones).,pass,15.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,,,END QUARTER 2,,,
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,"3-W.Lutz kicks 56 yards from DEN 35 to BUF 9. 19-G.Dortch pushed ob at BUF 49 for 40 yards (34-J.Skinner). PENALTY on BUF-55-M.Hoecht, Offensive Holding, 10 yards, enforced at BUF 36.",kickoff,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(14:52) 17-J.Allen pass short right to 86-D.Kincaid to BUF 28 for 2 yards (51-Q.Robinson).,pass,2.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(14:13) (Shotgun) 17-J.Allen pass short left to 10-K.Shakir to 50 for 22 yards (9-T.Hufanga).,pass,22.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(13:32) 4-J.Cook left guard to DEN 46 for 4 yards (55-J.Turner).,run,4.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(12:54) 17-J.Allen pass incomplete short right [92-D.Tillman].,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(12:48) (Shotgun) 17-J.Allen pass short right to 26-T.Johnson to DEN 38 for 8 yards (22-B.Jones).,pass,8.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(12:11) 17-J.Allen pass short middle to 86-D.Kincaid to DEN 29 for 9 yards (40-J.Strnad).,pass,9.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,"(11:30) 17-J.Allen pass short left to 2-D.Moore to DEN 17 for 12 yards (40-J.Strnad). FUMBLES (40-J.Strnad), RECOVERED by DEN-2-P.Surtain at DEN 14. 2-P.Surtain to DEN 26 for 12 yards (73-D.Dawkins). BUF-2-D.Moore was injured during the play.",pass,12.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(11:20) 20-J.Coleman right end to DEN 29 for 3 yards (90-D.Carter).,run,3.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(10:44) (Shotgun) 10-B.Nix pass short right to 20-J.Coleman to DEN 38 for 9 yards (47-C.Benford).,pass,9.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(10:03) 20-J.Coleman up the middle to DEN 40 for 2 yards (33-T.Couch).,run,2.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,"(9:22) 10-B.Nix pass short right to 12-R.Harvey to DEN 37 for -3 yards (21-D.Igbinosun, 56-J.Solomon).",pass,-3.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(8:48) (Shotgun) 10-B.Nix pass short left to 11-T.Franklin to DEN 47 for 10 yards (21-D.Igbinosun).,pass,10.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(8:05) 12-R.Harvey up the middle to 50 for 3 yards (96-D.Walker).,run,3.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(7:30) (Shotgun) 10-B.Nix pass incomplete deep middle to 1-E.Engram (42-D.Williams).,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(7:26) (Shotgun) 12-R.Harvey up the middle to BUF 47 for 3 yards (24-C.Bishop).,run,3.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(6:46) (Shotgun) 10-B.Nix pass short right to 13-P.Bryant pushed ob at BUF 40 for 7 yards (47-C.Benford).,pass,7.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(6:13) (Shotgun) 10-B.Nix pass short right to 17-J.Waddle pushed ob at BUF 29 for 11 yards (33-T.Couch).,pass,11.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(5:38) 20-J.Coleman left tackle to BUF 27 for 2 yards (8-T.Bernard).,run,2.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(5:00) (Shotgun) 10-B.Nix pass short left to 13-P.Bryant pushed ob at BUF 21 for 6 yards (21-D.Igbinosun).,pass,6.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(4:28) (Shotgun) 10-B.Nix left end to BUF 21 for no gain (21-D.Igbinosun).,run,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,"(3:42) (Run formation) PENALTY on DEN, Delay of Game, 5 yards, enforced at BUF 21 - No Play.",no_play,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,"(3:21) 3-W.Lutz 44 yard field goal is GOOD, Center-48-M.Fraboni, Holder-16-J.Crawshaw.",field_goal,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,3-W.Lutz kicks 59 yards from DEN 35 to BUF 6. 19-G.Dortch to DEN 49 for 45 yards (6-T.Anderson).,kickoff,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(3:10) 4-J.Cook right tackle to BUF 48 for -3 yards (94-J.Jackson).,run,-3.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,"(2:30) (Shotgun) 17-J.Allen sacked at BUF 48 for 0 yards (96-E.Uwazurike). Penalty on BUF-79-S.Brown, Offensive Holding, declined.",pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(2:03) (Shotgun) 17-J.Allen pass short middle to 0-K.Coleman to DEN 40 for 12 yards (2-P.Surtain). ** Injury Update: BUF-2-D.Moore has returned to the game.,pass,12.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(1:25) 68-T.Grable reported in as eligible. 4-J.Cook right guard to DEN 35 for 5 yards (97-M.Roach).,run,5.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(:47) (Shotgun) 17-J.Allen pass short right to 4-J.Cook pushed ob at DEN 31 for 4 yards (40-J.Strnad).,pass,4.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(:17) (Shotgun) 17-J.Allen pass short right to 4-J.Cook pushed ob at DEN 13 for 18 yards (2-P.Surtain).,pass,18.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,END QUARTER 3,,,
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(15:00) (Shotgun) 17-J.Allen pass short left to 4-J.Cook ran ob at DEN 8 for 5 yards (55-J.Turner).,pass,5.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(14:30) (Shotgun) 26-T.Johnson right end to DEN 10 for -2 yards (51-Q.Robinson).,run,-2.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(13:46) (Shotgun) 17-J.Allen sacked at DEN 21 for -11 yards (99-Z.Allen).,pass,-11.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,"(13:02) 16-T.Bass 39 yard field goal is No Good, Wide Right, Center-69-R.Ferguson, Holder-39-T.Doman.",field_goal,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(12:58) (Shotgun) 10-B.Nix pass short middle to 13-P.Bryant to BUF 48 for 23 yards (22-A.Hooker).,pass,23.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(12:14) (Shotgun) 10-B.Nix pass incomplete short middle to 82-A.Trautman.,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(12:10) (Shotgun) 12-R.Harvey up the middle to BUF 41 for 7 yards (42-D.Williams).,run,7.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,"(11:30) (Shotgun) 10-B.Nix pass incomplete deep left to 11-T.Franklin. PENALTY on BUF-47-C.Benford, Defensive Pass Interference, 16 yards, enforced at BUF 41 - No Play.",no_play,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(11:25) (Shotgun) 10-B.Nix pass incomplete deep left to 82-A.Trautman.,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(11:20) (Shotgun) 10-B.Nix pass deep right to 13-P.Bryant ran ob at BUF 2 for 23 yards.,pass,23.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,"(10:44) 10-B.Nix pass short right to 13-P.Bryant for 2 yards, TOUCHDOWN.",pass,2.0,1.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,TWO-POINT CONVERSION ATTEMPT. 10-B.Nix rushes up the middle. ATTEMPT SUCCEEDS.,run,2.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,3-W.Lutz kicks 59 yards from DEN 35 to BUF 6. 7-R.Davis to BUF 29 for 23 yards (50-R.Murdock; 47-K.Reid).,kickoff,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(10:35) 4-J.Cook right guard to BUF 33 for 4 yards (94-J.Jackson; 93-D.Jones).,run,4.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(9:56) 4-J.Cook right guard to BUF 37 for 4 yards (55-J.Turner; 22-B.Jones).,run,4.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,"(9:17) (Shotgun) 17-J.Allen pass short right to 10-K.Shakir to BUF 46 for 9 yards (26-D.Key, 55-J.Turner). FUMBLES (55-J.Turner), and recovers at BUF 46.",pass,9.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(8:31) 68-T.Grable reported in as eligible. 7-R.Davis left guard to BUF 49 for 3 yards (94-J.Jackson).,run,3.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(7:52) 4-J.Cook right end to DEN 48 for 3 yards (97-M.Roach; 99-Z.Allen).,run,3.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(7:08) (Shotgun) 17-J.Allen pass short left to 10-K.Shakir pushed ob at DEN 42 for 6 yards (31-K.Abrams-Draine). DEN-99-Z.Allen was injured during the play.,pass,6.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(6:39) (Shotgun) 17-J.Allen pass incomplete deep middle to 10-K.Shakir.,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(6:34) (Shotgun) 17-J.Allen pass incomplete short right to 10-K.Shakir (51-Q.Robinson).,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(6:30) (Shotgun) 17-J.Allen pass short left to 10-K.Shakir to DEN 17 for 25 yards (22-B.Jones). ** Injury Update: DEN-99-Z.Allen has returned to the game.,pass,25.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(5:44) 4-J.Cook right tackle to DEN 14 for 3 yards (55-J.Turner).,run,3.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(5:05) (Shotgun) 17-J.Allen pass short middle to 86-D.Kincaid to DEN 6 for 8 yards (55-J.Turner).,pass,8.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,"(4:23) 4-J.Cook right tackle to DEN 7 for -1 yards (40-J.Strnad, 93-D.Jones).",run,-1.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(3:44) (Shotgun) 17-J.Allen pass incomplete short right to 2-D.Moore.,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,"(3:40) (Shotgun) 17-J.Allen pass short left to 10-K.Shakir for 7 yards, TOUCHDOWN.",pass,7.0,1.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,"16-T.Bass extra point is GOOD, Center-69-R.Ferguson, Holder-39-T.Doman.",extra_point,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,"39-T.Doman kicks 65 yards from BUF 35 to end zone, Touchback to the DEN 35.",kickoff,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(3:35) (Shotgun) 20-J.Coleman right tackle to DEN 39 for 4 yards (15-G.Rousseau).,run,4.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(2:57) (Shotgun) 10-B.Nix pass incomplete short right [9-B.Chubb].,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(2:53) (Shotgun) 10-B.Nix pass incomplete short right to 1-E.Engram (22-A.Hooker).,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,"(2:45) 16-J.Crawshaw punts 45 yards to BUF 16, Center-48-M.Fraboni. 19-G.Dortch to BUF 33 for 17 yards (34-J.Skinner). FUMBLES (34-J.Skinner), RECOVERED by DEN-48-M.Fraboni at BUF 35.",punt,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(2:33) 12-R.Harvey up the middle to BUF 33 for 2 yards (9-B.Chubb).,run,2.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(2:00) (Shotgun) 10-B.Nix pass incomplete short right to 14-C.Sutton (21-D.Igbinosun).,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,,,Timeout #1 by DEN at 01:56.,no_play,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,"(1:56) (Shotgun) 10-B.Nix pass incomplete short middle to 17-J.Waddle (3-D.Hamlin). PENALTY on BUF-3-D.Hamlin, Defensive Pass Interference, 14 yards, enforced at BUF 33 - No Play.",no_play,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(1:51) 20-J.Coleman left guard to BUF 17 for 2 yards (72-P.Mathis; 96-D.Walker).,run,2.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,,,Timeout #1 by BUF at 01:47.,no_play,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(1:47) 10-B.Nix pass short left to 12-R.Harvey to BUF 14 for 3 yards (8-T.Bernard; 24-C.Bishop).,pass,3.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,,,Timeout #2 by BUF at 01:38.,no_play,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,"(1:38) (Shotgun) 10-B.Nix pass incomplete short right. Penalty on DEN-72-G.Bolles, Offensive Holding, declined.",pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,"(1:33) 3-W.Lutz 32 yard field goal is GOOD, Center-48-M.Fraboni, Holder-16-J.Crawshaw.",field_goal,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,3-W.Lutz kicks 63 yards from DEN 35 to BUF 2. 19-G.Dortch pushed ob at BUF 37 for 35 yards (46-A.Prentice).,kickoff,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(1:25) (Shotgun) 17-J.Allen pass incomplete short right to 26-T.Johnson.,pass,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(1:21) (Shotgun) 17-J.Allen pass short left to 2-D.Moore ran ob at BUF 49 for 12 yards (9-T.Hufanga).,pass,12.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,"(1:17) (Shotgun) PENALTY on DEN-15-N.Bonitto, Neutral Zone Infraction, 5 yards, enforced at BUF 49 - No Play.",no_play,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,"(1:17) (Shotgun) 17-J.Allen pass deep middle to 2-D.Moore for 46 yards, TOUCHDOWN [97-M.Roach].",pass,46.0,1.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,"16-T.Bass extra point is GOOD, Center-69-R.Ferguson, Holder-39-T.Doman.",extra_point,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,39-T.Doman kicks 60 yards from BUF 35 to DEN 5. 19-M.Mims to DEN 30 for 25 yards (42-D.Williams).,kickoff,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,(1:05) (Shotgun) 10-B.Nix pass deep middle to 13-P.Bryant to BUF 48 for 22 yards (3-D.Hamlin).,pass,22.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,"(:41) (No Huddle, Shotgun) 10-B.Nix pass short middle to 12-R.Harvey to BUF 33 for 15 yards (24-C.Bishop).",pass,15.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,,,Timeout #2 by DEN at 00:35.,no_play,0.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,"(:35) (Shotgun) 10-B.Nix pass short left to 13-P.Bryant to BUF 25 for 8 yards (8-T.Bernard). FUMBLES (8-T.Bernard), RECOVERED by BUF-22-A.Hooker at BUF 23.",pass,8.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(:28) 17-J.Allen kneels to BUF 22 for -1 yards.,qb_kneel,-1.0,0.0
+2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,END GAME,,,
+2026_16_GB_CHI,16,2026-12-25,Friday,,,GAME,,,
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"8-C.Santos kicks 62 yards from CHI 35 to GB 3. 23-S.Moore MUFFS catch, and recovers at GB 10. 23-S.Moore to GB 22 for 12 yards (9-J.Walker).",kickoff,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(14:54) (Shotgun) 10-J.Love pass short middle to 18-J.Smith to GB 29 for 7 yards (48-D.Jackson; 31-D.Thieneman).,pass,7.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(14:17) 8-J.Jacobs right guard to GB 33 for 4 yards (99-J.Simmons; 24-M.Muhammad).,run,4.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(13:41) 8-J.Jacobs right guard to GB 35 for 2 yards (99-J.Simmons; 21-C.Lewis).,run,2.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(13:05) 10-J.Love pass incomplete short middle.,pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(12:59) (Shotgun) 10-J.Love pass short right to 18-J.Smith to GB 38 for 3 yards (98-M.Sweat; 48-D.Jackson).,pass,3.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"(12:21) 19-D.Whelan punts 50 yards to CHI 12, Center-42-M.Orzech. 14-K.Raymond to CHI 25 for 13 yards (31-N.Niemann). PENALTY on CHI-16-I.Yiadom, Offensive Holding, 6 yards, enforced at CHI 12.",punt,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,"(12:10) PENALTY on CHI-80-Q.Ismail, False Start, 3 yards, enforced at CHI 6 - No Play.",no_play,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(12:10) 4-D.Swift right tackle to CHI 12 for 9 yards (25-K.Nixon; 55-C.McClellan).,run,9.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(11:36) 4-D.Swift left guard to CHI 19 for 7 yards (59-T.Hopper).,run,7.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(11:01) (Shotgun) 18-C.Williams pass incomplete short right.,pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,"(10:58) (Shotgun) 54-L.Jones to CHI 14 for -5 yards. FUMBLES, recovered by CHI-18-C.Williams at CHI 13. 18-C.Williams pass short left to 84-C.Loveland to CHI 27 for 8 yards (59-T.Hopper).",pass,8.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(10:22) (Shotgun) 25-K.Monangai right guard to CHI 30 for 3 yards (44-Z.Franklin).,run,3.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(9:42) 18-C.Williams scrambles right end ran ob at CHI 35 for 5 yards (99-B.Sorrell; 25-K.Nixon).,run,5.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(9:08) 25-K.Monangai right guard to CHI 39 for 4 yards (44-Z.Franklin; 91-W.Brinson).,run,4.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(8:29) (Shotgun) 25-K.Monangai left tackle to CHI 42 for 3 yards (29-X.McKinney).,run,3.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,"(7:57) 18-C.Williams pass incomplete deep middle to 84-C.Loveland (29-X.McKinney). Green Bay challenged the incomplete pass ruling, and the play was Upheld. The ruling on the field stands. (Timeout #1.)",pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,"(7:51) 4-D.Swift right tackle to CHI 41 for -1 yards (59-T.Hopper, 44-Z.Franklin).",run,-1.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(7:07) (Shotgun) 18-C.Williams pass incomplete short right to 14-K.Raymond.,pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,"(7:03) 19-T.Taylor punts 45 yards to GB 14, Center-46-S.Daly, out of bounds. PENALTY on GB-31-N.Niemann, Roughing the Kicker, 15 yards, enforced at CHI 41 - No Play.",no_play,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(6:57) (Shotgun) 4-D.Swift right guard to GB 41 for 3 yards (51-D.Dennis-Sutton; 33-E.Williams).,run,3.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(6:10) 4-D.Swift left tackle to GB 39 for 2 yards (33-E.Williams).,run,2.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(5:33) (Shotgun) 18-C.Williams pass short right to 4-D.Swift to GB 29 for 10 yards (1-M.Parsons; 29-X.McKinney).,pass,10.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(4:59) 18-C.Williams pass short left to 14-K.Raymond to GB 26 for 3 yards (25-K.Nixon).,pass,3.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(4:21) (Shotgun) 18-C.Williams pass short right to 84-C.Loveland to GB 13 for 13 yards (44-Z.Franklin).,pass,13.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,"(3:36) 18-C.Williams pass incomplete short right to 15-R.Odunze (33-E.Williams). PENALTY on GB-33-E.Williams, Defensive Pass Interference, 12 yards, enforced at GB 13 - No Play.",no_play,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,"(3:31) (Shotgun) 18-C.Williams pass short right to 15-R.Odunze for 1 yard, TOUCHDOWN.",pass,1.0,1.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,"(Kick formation) PENALTY on GB-29-X.McKinney, Unsportsmanlike Conduct, 8 yards, enforced at GB 15 - No Play.",no_play,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,"8-C.Santos extra point is GOOD, Center-46-S.Daly, Holder-19-T.Taylor.",extra_point,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,8-C.Santos kicks 59 yards from CHI 35 to GB 6. 16-B.Melton to GB 31 for 25 yards (23-R.Johnson).,kickoff,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(3:19) 8-J.Jacobs left tackle to GB 29 for -2 yards (97-J.Lynch).,run,-2.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(2:41) 10-J.Love pass short left to 9-C.Watson pushed ob at GB 42 for 13 yards (1-J.Johnson).,pass,13.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(2:06) (Shotgun) 8-J.Jacobs right guard to GB 43 for 1 yard (31-D.Thieneman; 99-J.Simmons).,run,1.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(1:22) (Shotgun) 10-J.Love pass incomplete deep middle to 86-M.Redman.,pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,,,Timeout #2 by GB at 01:18.,no_play,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(1:18) (Shotgun) 10-J.Love pass deep middle to 9-C.Watson to CHI 32 for 25 yards (24-M.Muhammad; 16-I.Yiadom) [98-M.Sweat].,pass,25.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(:34) 10-J.Love pass short left to 0-M.Golden pushed ob at CHI 20 for 12 yards (48-D.Jackson).,pass,12.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"(:02) (Shotgun) 8-J.Jacobs left end to CHI 18 for 2 yards (31-D.Thieneman). PENALTY on GB-77-J.Morgan, Illegal Block Above the Waist, 10 yards, enforced at CHI 18.",run,2.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,END QUARTER 1,,,
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"(15:00) (Shotgun) PENALTY on GB-86-M.Redman, False Start, 5 yards, enforced at CHI 28 - No Play.",no_play,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(15:00) 10-J.Love pass incomplete short right to 0-M.Golden.,pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(14:58) (Shotgun) 10-J.Love pass deep right intended for 83-S.Williams INTERCEPTED by 31-D.Thieneman [98-M.Sweat] at CHI 4. 31-D.Thieneman to CHI 21 for 17 yards (30-C.Brooks).,pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(14:46) 25-K.Monangai right end to CHI 27 for 6 yards (59-T.Hopper; 7-J.Bullard).,run,6.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(14:05) 25-K.Monangai right end pushed ob at CHI 39 for 12 yards (59-T.Hopper).,run,12.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(13:33) 18-C.Williams pass short right to 87-S.Roush to CHI 46 for 7 yards (25-K.Nixon).,pass,7.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(12:52) 25-K.Monangai right tackle to CHI 49 for 3 yards (44-Z.Franklin).,run,3.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(12:08) 25-K.Monangai right guard to 50 for 1 yard (93-A.Campbell; 63-M.Smith).,run,1.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(11:21) 25-K.Monangai right tackle to GB 46 for 4 yards (25-K.Nixon; 7-J.Bullard).,run,4.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,"(10:39) (Shotgun) 4-D.Swift left end to CHI 47 for -7 yards (1-M.Parsons, 91-W.Brinson).",run,-7.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,"(10:04) 19-T.Taylor punts 44 yards to GB 9, Center-46-S.Daly, fair catch by 23-S.Moore.",punt,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(9:58) 8-J.Jacobs left tackle to GB 12 for 3 yards (48-D.Jackson; 99-J.Simmons).,run,3.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"(9:28) (No Huddle, Shotgun) 10-J.Love pass incomplete short right to 83-S.Williams.",pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"(9:24) (No Huddle, Shotgun) 10-J.Love pass short left to 18-J.Smith to GB 29 for 17 yards (31-D.Thieneman).",pass,17.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"(8:37) 10-J.Love pass incomplete short middle to 8-J.Jacobs (21-C.Lewis). Penalty on GB-83-S.Williams, Illegal Shift, declined.",pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(8:33) 10-J.Love pass incomplete deep right to 9-C.Watson (1-J.Johnson).,pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,,,Timeout #3 by GB at 08:25.,no_play,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(8:25) (Shotgun) 10-J.Love pass short right to 18-J.Smith to GB 30 for 1 yard (1-J.Johnson; 53-T.Edwards).,pass,1.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"(7:48) 19-D.Whelan punts 47 yards to CHI 23, Center-42-M.Orzech, fair catch by 14-K.Raymond.",punt,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(7:41) 4-D.Swift right tackle to CHI 26 for 3 yards (95-D.Wyatt; 7-J.Bullard).,run,3.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(6:55) (Shotgun) 18-C.Williams pass short right to 4-D.Swift to CHI 33 for 7 yards (33-E.Williams).,pass,7.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,"(6:16) 4-D.Swift right guard to CHI 45 for 12 yards (29-X.McKinney; 33-E.Williams). PENALTY on CHI-58-D.Wright, Offensive Holding, 10 yards, enforced at CHI 33 - No Play.",no_play,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(5:52) (Shotgun) 18-C.Williams pass incomplete short right to 84-C.Loveland.,pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,"(5:49) (Shotgun) 18-C.Williams sacked at CHI 23 for 0 yards (1-M.Parsons). FUMBLES (1-M.Parsons) [1-M.Parsons], RECOVERED by GB-7-J.Bullard at CHI 27.",pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"(5:38) 8-J.Jacobs right tackle to CHI 24 for 3 yards (53-T.Edwards). PENALTY on CHI-99-J.Simmons, Defensive Offside, 5 yards, enforced at CHI 27 - No Play.",no_play,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(5:09) (Shotgun) 10-J.Love pass incomplete deep middle to 86-M.Redman.,pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"(5:06) (Shotgun) 10-J.Love pass deep right to 0-M.Golden for 22 yards, TOUCHDOWN.",pass,22.0,1.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"28-T.Smack extra point is GOOD, Center-42-M.Orzech, Holder-19-D.Whelan.",extra_point,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,"28-T.Smack kicks 59 yards from GB 35 to CHI 6. 13-Z.Thomas ran ob at CHI 44 for 38 yards (28-T.Smack; 33-E.Williams). PENALTY on CHI-49-K.Elliott, Offensive Holding, 10 yards, enforced at CHI 25.",kickoff,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(4:53) (Shotgun) 18-C.Williams sacked at CHI 10 for -5 yards (1-M.Parsons).,pass,-5.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,,,Timeout #1 by CHI at 04:07.,no_play,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(4:07) (Shotgun) 18-C.Williams right end ran ob at CHI 16 for 6 yards (59-T.Hopper).,run,6.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(3:33) (Shotgun) 18-C.Williams sacked at CHI 8 for -8 yards (33-E.Williams).,pass,-8.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,"(3:02) 19-T.Taylor punts 41 yards to CHI 49, Center-46-S.Daly, downed by CHI-23-R.Johnson.",punt,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(2:53) (Shotgun) 8-J.Jacobs left guard to CHI 46 for 3 yards (50-G.Jarrett).,run,3.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(2:11) (Shotgun) 8-J.Jacobs up the middle to CHI 41 for 5 yards (21-C.Lewis; 50-G.Jarrett).,run,5.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(2:00) (Shotgun) 10-J.Love left end pushed ob at CHI 37 for 4 yards (16-I.Yiadom).,run,4.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(1:53) (Shotgun) 10-J.Love pass short left to 18-J.Smith to CHI 30 for 7 yards (48-D.Jackson; 16-I.Yiadom).,pass,7.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"(1:33) (No Huddle, Shotgun) 8-J.Jacobs right guard to CHI 27 for 3 yards (48-D.Jackson).",run,3.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"(1:06) (No Huddle, Shotgun) 10-J.Love pass short right to 83-S.Williams to CHI 18 for 9 yards (24-M.Muhammad).",pass,9.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"(:42) (No Huddle, Shotgun) 8-J.Jacobs right guard to CHI 18 for no gain (98-M.Sweat; 48-D.Jackson).",run,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"(:20) (No Huddle, Shotgun) 10-J.Love pass short right to 0-M.Golden to CHI 4 for 14 yards (21-C.Lewis).",pass,14.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(:03) (No Huddle) 10-J.Love spiked the ball to stop the clock.,qb_spike,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"(:02) 28-T.Smack 22 yard field goal is GOOD, Center-42-M.Orzech, Holder-19-D.Whelan.",field_goal,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,,,END QUARTER 2,,,
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,"28-T.Smack kicks 43 yards from GB 35 to CHI 22, short of landing zone. PENALTY on GB-28-T.Smack, Kickoff Short of Landing Zone, placed at CHI 40.",kickoff,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(15:00) 4-D.Swift up the middle to CHI 42 for 2 yards (95-D.Wyatt; 90-L.Van Ness).,run,2.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(14:21) 4-D.Swift left tackle to CHI 43 for 1 yard (95-D.Wyatt).,run,1.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(13:39) (Shotgun) 18-C.Williams pass incomplete short left [7-J.Bullard].,pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,"(13:30) 19-T.Taylor punts 52 yards to GB 5, Center-46-S.Daly, downed by CHI-9-J.Walker.",punt,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(13:23) (Shotgun) 10-J.Love pass short middle to 83-S.Williams to GB 25 for 20 yards (31-D.Thieneman; 24-M.Muhammad) [98-M.Sweat].,pass,20.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(12:46) 8-J.Jacobs right guard to GB 28 for 3 yards (99-J.Simmons).,run,3.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(12:10) (Shotgun) 8-J.Jacobs left end to GB 24 for -4 yards (94-A.Booker).,run,-4.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"(11:42) (No Huddle, Shotgun) 10-J.Love pass deep right intended for 9-C.Watson INTERCEPTED by 21-C.Lewis (1-J.Johnson) at GB 49. 21-C.Lewis ran ob at GB 49 for no gain.",pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(11:37) (Shotgun) 18-C.Williams pass short left to 15-R.Odunze to GB 34 for 15 yards (33-E.Williams).,pass,15.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,"(10:57) PENALTY on CHI-79-T.Benedet, False Start, 5 yards, enforced at GB 34 - No Play.",no_play,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(10:37) 18-C.Williams pass short left to 25-K.Monangai to GB 31 for 8 yards (33-E.Williams).,pass,8.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(9:57) 18-C.Williams pass short right to 84-C.Loveland pushed ob at GB 30 for 1 yard (29-X.McKinney) [99-B.Sorrell].,pass,1.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,"(9:12) (Shotgun) PENALTY on GB-51-D.Dennis-Sutton, Neutral Zone Infraction, 5 yards, enforced at GB 30 - No Play.",no_play,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(8:56) (Shotgun) 18-C.Williams pass short middle to 9-J.Walker to GB 13 for 12 yards (29-X.McKinney).,pass,12.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(8:19) (Shotgun) 18-C.Williams pass incomplete short left [24-C.Valentine].,pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(8:14) 25-K.Monangai left guard to GB 12 for 1 yard (91-W.Brinson; 59-T.Hopper).,run,1.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(7:31) (Shotgun) 18-C.Williams pass short right to 14-K.Raymond ran ob at GB 8 for 4 yards.,pass,4.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,"(6:58) 8-C.Santos 26 yard field goal is GOOD, NULLIFIED by Penalty, Center-46-S.Daly, Holder-19-T.Taylor. PENALTY on GB-33-E.Williams, Defensive Offside, 4 yards, enforced at GB 8 - No Play.",no_play,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(6:55) 25-K.Monangai left guard to GB 3 for 1 yard (57-B.Cox; 1-M.Parsons).,run,1.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(6:12) (Shotgun) 18-C.Williams right end to GB 6 for -3 yards (44-Z.Franklin).,run,-3.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(5:30) 4-D.Swift right guard to GB 3 for 3 yards (55-C.McClellan).,run,3.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(4:44) 65-L.Newman and 99-J.Simmons reported in as eligible. 25-K.Monangai left tackle to GB 1 for 2 yards (55-C.McClellan; 44-Z.Franklin).,run,2.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,"(4:02) 65-L.Newman and 99-J.Simmons reported in as eligible. 4-D.Swift left end for 1 yard, TOUCHDOWN.",run,1.0,1.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,"8-C.Santos extra point is GOOD, Center-46-S.Daly, Holder-19-T.Taylor.",extra_point,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"8-C.Santos kicks 65 yards from CHI 35 to landing zone to end zone, Touchback to the GB 20.",kickoff,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(3:58) 10-J.Love pass incomplete short left to 8-J.Jacobs.,pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(3:52) (Shotgun) 10-J.Love pass short middle to 0-M.Golden to GB 37 for 17 yards (21-C.Lewis).,pass,17.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(3:12) 8-J.Jacobs left guard to GB 39 for 2 yards (95-S.Turner; 24-M.Muhammad).,run,2.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"(2:32) (Shotgun) 10-J.Love pass deep middle to 0-M.Golden to CHI 44 for 17 yards (31-D.Thieneman). PENALTY on GB-72-L.Tomlinson, Illegal Use of Hands, 10 yards, enforced at GB 39 - No Play.",no_play,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(2:06) (Shotgun) 10-J.Love pass incomplete deep middle to 9-C.Watson [98-M.Sweat].,pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"(2:01) (Shotgun) 9-C.Watson pass short right to 8-J.Jacobs to GB 38 for 9 yards (53-T.Edwards). Penalty on GB-72-L.Tomlinson, Ineligible Downfield Pass, declined.",pass,9.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"(1:27) 19-D.Whelan punts 45 yards to CHI 17, Center-42-M.Orzech. 14-K.Raymond to CHI 25 for 8 yards (16-B.Melton).",punt,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(1:17) 18-C.Williams pass short right to 87-S.Roush pushed ob at CHI 33 for 8 yards (58-I.McDuffie).,pass,8.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(:49) (Shotgun) 18-C.Williams pass incomplete short right.,pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(:44) 25-K.Monangai left guard to CHI 42 for 9 yards (33-E.Williams).,run,9.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,END QUARTER 3,,,
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(15:00) 4-D.Swift right guard to CHI 45 for 3 yards (58-I.McDuffie; 90-L.Van Ness).,run,3.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(14:23) 18-C.Williams pass short right to 10-L.Burden ran ob at GB 41 for 14 yards (25-K.Nixon).,pass,14.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(13:45) (Shotgun) 18-C.Williams pass incomplete short right. CHI-25-K.Monangai was injured during the play.,pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(13:41) 4-D.Swift right guard to GB 38 for 3 yards (33-E.Williams; 95-D.Wyatt).,run,3.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(13:05) (Shotgun) 18-C.Williams pass short right to 10-L.Burden pushed ob at GB 35 for 3 yards (29-X.McKinney).,pass,3.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(12:30) (Shotgun) 18-C.Williams pass short middle to 10-L.Burden to GB 30 for 5 yards (29-X.McKinney; 58-I.McDuffie).,pass,5.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(11:51) 18-C.Williams pass incomplete deep left to 87-S.Roush.,pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(11:44) 4-D.Swift right guard to GB 24 for 6 yards (33-E.Williams; 44-Z.Franklin).,run,6.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(11:01) 4-D.Swift left guard to GB 21 for 3 yards (90-L.Van Ness; 93-A.Campbell).,run,3.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(10:24) (Shotgun) 4-D.Swift left tackle to GB 19 for 2 yards (33-E.Williams; 58-I.McDuffie).,run,2.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(9:43) 18-C.Williams pass incomplete short right.,pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,"(9:38) 4-D.Swift right end for 19 yards, TOUCHDOWN.",run,19.0,1.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,"8-C.Santos extra point is GOOD, Center-46-S.Daly, Holder-19-T.Taylor.",extra_point,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,8-C.Santos kicks 60 yards from CHI 35 to GB 5. 23-S.Moore to GB 31 for 26 yards (16-I.Yiadom).,kickoff,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(9:26) (Shotgun) 8-J.Jacobs right tackle to GB 32 for 1 yard (98-M.Sweat; 99-J.Simmons).,run,1.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"(8:48) (Shotgun) 10-J.Love sacked at GB 31 for -1 yards (94-A.Booker). PENALTY on CHI-94-A.Booker, Defensive Offside, 5 yards, enforced at GB 32 - No Play.",no_play,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(8:23) (Shotgun) 10-J.Love pass incomplete short right to 18-J.Smith (53-T.Edwards) [99-J.Simmons].,pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(8:16) (Shotgun) 10-J.Love pass short right to 83-S.Williams to 50 for 13 yards (53-T.Edwards; 21-C.Lewis).,pass,13.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"(7:49) (No Huddle, Shotgun) 10-J.Love pass incomplete short right.",pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"(7:43) (Shotgun) 10-J.Love pass incomplete short left to 87-J.Sturdivant [98-M.Sweat]. PENALTY on CHI-1-J.Johnson, Defensive Holding, 5 yards, enforced at 50 - No Play.",no_play,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(7:36) 8-J.Jacobs left guard to CHI 41 for 4 yards (99-J.Simmons; 48-D.Jackson). GB-70-K.Zeitler was injured during the play.,run,4.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(7:08) 8-J.Jacobs left guard to CHI 39 for 2 yards (99-J.Simmons; 94-A.Booker).,run,2.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(6:28) (Shotgun) 10-J.Love pass short middle to 83-S.Williams to CHI 14 for 25 yards (21-C.Lewis).,pass,25.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"(5:57) (No Huddle, Shotgun) 10-J.Love pass short right to 8-J.Jacobs to CHI 16 for -2 yards (50-G.Jarrett).",pass,-2.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(5:19) (Shotgun) 10-J.Love sacked at CHI 23 for -7 yards (94-A.Booker).,pass,-7.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(4:39) (Shotgun) 10-J.Love sacked at CHI 31 for -8 yards (99-J.Simmons).,pass,-8.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"(3:56) 28-T.Smack 49 yard field goal is GOOD, Center-42-M.Orzech, Holder-19-D.Whelan.",field_goal,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,28-T.Smack kicks 66 yards from GB 35 to CHI -1. 13-Z.Thomas to CHI 25 for 26 yards (54-K.Welch).,kickoff,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(3:45) 25-K.Monangai up the middle to CHI 30 for 5 yards (44-Z.Franklin; 1-M.Parsons). ** Injury Update: CHI-25-K.Monangai has returned to the game.,run,5.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,"(3:08) 18-C.Williams pass short right to 25-K.Monangai to CHI 31 for 1 yard (44-Z.Franklin). CHI-25-K.Monangai was injured during the play. PENALTY on GB-90-L.Van Ness, Unnecessary Roughness, 15 yards, enforced at CHI 31.",pass,1.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(2:55) 4-D.Swift right guard to CHI 47 for 1 yard (59-T.Hopper).,run,1.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,,,Timeout #1 by GB at 02:52.,no_play,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(2:52) 4-D.Swift left guard to 50 for 3 yards (63-M.Smith; 95-D.Wyatt).,run,3.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,,,Timeout #2 by GB at 02:44.,no_play,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(2:44) (Shotgun) 18-C.Williams pass incomplete deep left to 10-L.Burden [1-M.Parsons].,pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,"(2:37) 19-T.Taylor punts 50 yards to end zone, Center-46-S.Daly, Touchback. PENALTY on GB-51-D.Dennis-Sutton, Tripping, 10 yards, enforced at GB 20.",punt,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(2:30) (Shotgun) 10-J.Love pass short left to 9-C.Watson ran ob at GB 22 for 12 yards.,pass,12.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"(2:22) (No Huddle, Shotgun) 10-J.Love pass incomplete deep left to 9-C.Watson (37-E.Jones). PENALTY on CHI-37-E.Jones, Defensive Pass Interference, 23 yards, enforced at GB 22 - No Play.",no_play,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(2:18) (Shotgun) 10-J.Love pass incomplete deep left to 9-C.Watson.,pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(2:10) (Shotgun) 10-J.Love pass short left to 23-S.Moore to CHI 45 for 10 yards (53-T.Edwards).,pass,10.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(2:00) (Shotgun) 10-J.Love pass incomplete short middle to 0-M.Golden (24-M.Muhammad).,pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(1:55) (Shotgun) 10-J.Love pass deep middle to 83-S.Williams to CHI 21 for 24 yards (1-J.Johnson) [50-G.Jarrett].,pass,24.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"(1:25) (No Huddle, Shotgun) 10-J.Love pass short right to 9-C.Watson pushed ob at CHI 14 for 7 yards (1-J.Johnson).",pass,7.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"(1:21) (Shotgun) 10-J.Love pass short left to 83-S.Williams for 14 yards, TOUCHDOWN.",pass,14.0,1.0
+2026_16_GB_CHI,16,2026-12-25,Friday,,,Timeout #3 by GB at 01:16.,no_play,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,TWO-POINT CONVERSION ATTEMPT. 10-J.Love pass to 0-M.Golden is incomplete. ATTEMPT FAILS.,pass,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,"28-T.Smack kicks onside 11 yards from GB 35 to GB 46, impetus ends at GB 48. 53-T.Edwards (didn't try to advance) to GB 46 for no gain.",kickoff,0.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(1:12) 18-C.Williams kneels to GB 47 for -1 yards.,qb_kneel,-1.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,(:32) 18-C.Williams kneels to GB 48 for -1 yards.,qb_kneel,-1.0,0.0
+2026_16_GB_CHI,16,2026-12-25,Friday,CHI,GB,END GAME,,,
 2026_16_HOU_PHI,16,2026-12-24,Thursday,,,GAME,,,
 2026_16_HOU_PHI,16,2026-12-24,Thursday,PHI,HOU,15-K.Fairbairn kicks 63 yards from HOU 35 to PHI 2. 85-B.Covey to PHI 21 for 19 yards (8-C.Stover).,kickoff,0.0,0.0
 2026_16_HOU_PHI,16,2026-12-24,Thursday,PHI,HOU,(14:53) (Shotgun) 8-T.Bigsby right guard to PHI 23 for 2 yards (51-W.Anderson; 35-J.Hansen).,run,2.0,0.0
@@ -39176,3 +39526,170 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_16_HOU_PHI,16,2026-12-24,Thursday,PHI,HOU,(:09) (Shotgun) 16-T.McKee pass short right to 6-D.Smith ran ob at HOU 16 for 4 yards (24-D.Stingley).,pass,4.0,0.0
 2026_16_HOU_PHI,16,2026-12-24,Thursday,PHI,HOU,(:05) (Shotgun) 16-T.McKee pass incomplete deep right to 6-D.Smith (24-D.Stingley).,pass,0.0,0.0
 2026_16_HOU_PHI,16,2026-12-24,Thursday,PHI,HOU,END GAME,,,
+2026_16_LA_SEA,16,2026-12-25,Friday,,,GAME,,,
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,5-J.Myers kicks 64 yards from SEA 35 to LA 1. 20-R.Rivers to LA 29 for 28 yards (52-P.O'Connell).,kickoff,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(14:54) 24-B.Corum left end to LA 34 for 5 yards (13-E.Jones).,run,5.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(14:21) 9-M.Stafford pass short left to 24-B.Corum to LA 38 for 4 yards (21-D.Witherspoon).,pass,4.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(13:37) 67-J.Dedich reported in as eligible. 9-M.Stafford pass incomplete short left to 89-T.Higbee (0-D.Lawrence) [0-D.Lawrence].,pass,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,"(13:32) (Punt formation) PENALTY on SEA, Defensive Too Many Men on Field, 5 yards, enforced at LA 38 - No Play.",no_play,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(13:32) 24-B.Corum right guard to LA 47 for 4 yards (94-M.Morris).,run,4.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(12:55) 9-M.Stafford pass short right to 4-K.Mumpfield to SEA 48 for 5 yards (21-D.Witherspoon).,pass,5.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(12:07) 67-J.Dedich reported in as eligible. 24-B.Corum right guard to SEA 43 for 5 yards (21-D.Witherspoon; 39-T.Okada).,run,5.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(11:28) 9-M.Stafford pass deep middle to 89-T.Higbee to SEA 27 for 16 yards (20-J.Love).,pass,16.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(10:46) 24-B.Corum right tackle to SEA 26 for 1 yard (7-U.Nwosu; 99-L.Williams).,run,1.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,"(10:05) (Shotgun) 23-K.Williams up the middle to SEA 22 for 4 yards (58-D.Hall; 99-L.Williams). PENALTY on SEA-7-U.Nwosu, Unnecessary Roughness, 11 yards, enforced at SEA 22.",run,4.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(9:37) (Shotgun) 24-B.Corum right guard to SEA 6 for 5 yards (20-J.Love; 13-E.Jones).,run,5.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(8:51) (Shotgun) 9-M.Stafford pass short right to 4-K.Mumpfield to SEA 1 for 5 yards (21-D.Witherspoon; 20-J.Love).,pass,5.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,"(8:07) 24-B.Corum up the middle for 1 yard, TOUCHDOWN.",run,1.0,1.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,"19-B.McManus extra point is GOOD, Center-49-J.Cardona, Holder-38-B.Baringer.",extra_point,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,"16-J.Karty kicks 65 yards from LA 35 to landing zone to end zone, Touchback to the SEA 20.",kickoff,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(8:02) (Shotgun) 23-E.Wilson up the middle to SEA 22 for 2 yards (91-K.Turner; 55-B.Fiske).,run,2.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(7:25) (Shotgun) 14-S.Darnold pass short right to 88-A.Barner to SEA 29 for 7 yards (3-K.Curl; 0-B.Young). LA-1-E.Forbes was injured during the play.,pass,7.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,"(6:58) 55-O.Oluwatimi and 74-J.Jones reported in as eligible. Direct snap to 88-A.Barner. 88-A.Barner up the middle to SEA 31 for 2 yards (53-N.Landman). PENALTY on LA-57-T.Hamilton, Defensive Offside, 6 yards, enforced at SEA 29 - No Play.",no_play,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(6:37) 14-S.Darnold pass deep right to 11-J.Smith-Njigba pushed ob at LA 47 for 18 yards (22-T.McDuffie).,pass,18.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(6:03) 23-E.Wilson up the middle to LA 45 for 2 yards (91-K.Turner; 57-T.Hamilton).,run,2.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(5:22) (Shotgun) 14-S.Darnold pass short left to 22-R.Shaheed to LA 42 for 3 yards (30-J.Wallace).,pass,3.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,"(4:37) (Shotgun) PENALTY on SEA-67-C.Cross, False Start, 5 yards, enforced at LA 42 - No Play.",no_play,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(4:12) (Shotgun) 14-S.Darnold pass short middle to 88-A.Barner to LA 41 for 6 yards (5-K.Kinchens; 2-J.McCollough).,pass,6.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,"(3:05) (Shotgun) PENALTY on LA-95-M.Garrett, Neutral Zone Infraction, 5 yards, enforced at LA 41 - No Play.",no_play,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(2:48) 25-J.Mixon up the middle to LA 38 for -2 yards (91-K.Turner).,run,-2.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(2:08) 14-S.Darnold pass short left to 88-A.Barner to LA 39 for -1 yards (22-T.McDuffie).,pass,-1.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,,,Timeout #1 by SEA at 01:20.,no_play,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(1:20) (Shotgun) 14-S.Darnold pass incomplete deep middle to 10-C.Kupp (21-C.Lampkin).,pass,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,"(1:13) 5-J.Myers 57 yard field goal is GOOD, Center-46-J.Bobenmoyer, Holder-4-M.Dickson.",field_goal,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,5-J.Myers kicks 61 yards from SEA 35 to LA 4. 20-R.Rivers to LA 31 for 27 yards (38-B.Russell).,kickoff,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,"(1:04) 23-K.Williams right guard to LA 36 for 5 yards (3-N.Emmanwori). PENALTY on LA-84-C.Parkinson, Offensive Holding, 10 yards, enforced at LA 31 - No Play.",no_play,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(:36) (Shotgun) 9-M.Stafford pass incomplete short right to 23-K.Williams.,pass,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(:32) (Shotgun) 23-K.Williams up the middle to LA 24 for 3 yards (32-D.Thomas; 13-E.Jones).,run,3.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,END QUARTER 1,,,
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(15:00) (Shotgun) 24-B.Corum right guard to LA 33 for 9 yards (7-U.Nwosu; 39-T.Okada).,run,9.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,"(14:17) 38-B.Baringer punts 56 yards to SEA 11, Center-49-J.Cardona. 22-R.Shaheed MUFFS catch, recovered by SEA-33-V.Jones at SEA 13.",punt,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(14:08) (Shotgun) 23-E.Wilson left end to SEA 20 for 7 yards (3-K.Curl; 10-J.Stewart).,run,7.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(13:28) (Shotgun) 23-E.Wilson up the middle to SEA 28 for 8 yards (5-K.Kinchens; 90-T.Davis).,run,8.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(12:48) 14-S.Darnold pass short right to 23-E.Wilson to SEA 35 for 7 yards (37-Q.Lake).,pass,7.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(12:09) (Shotgun) 23-E.Wilson right guard to SEA 41 for 6 yards (3-K.Curl).,run,6.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(11:36) 25-J.Mixon up the middle to SEA 44 for 3 yards (53-N.Landman).,run,3.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(10:54) 25-J.Mixon right tackle to 50 for 6 yards (0-B.Young; 56-S.Dolac). ** Injury Update: LA-1-E.Forbes has returned to the game. (Virtual Measurement).,run,6.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,"(10:21) 55-O.Oluwatimi and 74-J.Jones reported in as eligible. PENALTY on SEA-53-Q.Nelson, False Start, 4 yards, enforced at 50 - No Play.",no_play,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(10:01) (Shotgun) 14-S.Darnold pass incomplete short middle to 10-C.Kupp (22-T.McDuffie).,pass,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,"(9:57) 4-M.Dickson punts 50 yards to LA 4, Center-46-J.Bobenmoyer, out of bounds.",punt,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(9:48) 24-B.Corum right guard to LA 4 for no gain (32-D.Thomas).,run,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,"(9:25) (Shotgun) 9-M.Stafford pass incomplete short middle to 84-C.Parkinson (32-D.Thomas). PENALTY on SEA-90-J.Reed, Roughing the Passer, 15 yards, enforced at LA 4 - No Play.",no_play,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(9:19) 24-B.Corum right tackle to LA 23 for 4 yards (13-E.Jones; 32-D.Thomas).,run,4.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(8:41) 9-M.Stafford pass deep left to 4-K.Mumpfield to LA 45 for 22 yards (39-T.Okada; 20-J.Love).,pass,22.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,"(8:14) (No Huddle, Shotgun) 9-M.Stafford pass short right intended for 4-K.Mumpfield INTERCEPTED by 39-T.Okada [58-D.Hall] at SEA 41. 39-T.Okada to SEA 41 for no gain (4-K.Mumpfield).",pass,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(8:08) 23-E.Wilson up the middle to SEA 45 for 4 yards (53-N.Landman; 55-B.Fiske).,run,4.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(7:29) (Shotgun) 23-E.Wilson up the middle to SEA 43 for -2 yards (99-A.Donald).,run,-2.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(6:55) (Shotgun) 14-S.Darnold pass short left to 11-J.Smith-Njigba pushed ob at LA 49 for 8 yards (22-T.McDuffie).,pass,8.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(6:19) 14-S.Darnold pass short right to 25-J.Mixon ran ob at LA 45 for 4 yards (91-K.Turner).,pass,4.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(5:45) (Shotgun) 23-E.Wilson right tackle to LA 41 for 4 yards (56-S.Dolac; 0-B.Young).,run,4.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(5:03) (Shotgun) 22-R.Shaheed left end to LA 34 for 7 yards (37-Q.Lake).,run,7.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(4:19) (Shotgun) 23-E.Wilson left guard to LA 21 for 13 yards (22-T.McDuffie).,run,13.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(3:34) (Shotgun) 11-J.Smith-Njigba right end pushed ob at LA 20 for 1 yard (1-E.Forbes).,run,1.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(3:01) (Shotgun) 23-E.Wilson right end to LA 9 for 11 yards (56-S.Dolac).,run,11.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(2:20) 23-E.Wilson up the middle to LA 1 for 8 yards (55-B.Fiske; 37-Q.Lake).,run,8.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,"(2:00) 55-O.Oluwatimi and 74-J.Jones reported in as eligible. Direct snap to 88-A.Barner. 88-A.Barner up the middle for 1 yard, TOUCHDOWN.",run,1.0,1.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,"5-J.Myers extra point is GOOD, Center-46-J.Bobenmoyer, Holder-4-M.Dickson. PENALTY on LA-21-C.Lampkin, Roughing the Kicker, 15 yards, enforced between downs.",extra_point,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,"5-J.Myers kicks 50 yards from 50 to end zone, Touchback to the LA 20.",kickoff,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(1:57) (Shotgun) 9-M.Stafford pass incomplete short right to 23-K.Williams.,pass,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(1:53) (Shotgun) 9-M.Stafford pass short right to 84-C.Parkinson to LA 28 for 8 yards (3-N.Emmanwori).,pass,8.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,"(1:19) (No Huddle, Shotgun) 9-M.Stafford pass short left to 6-C.Daniels to LA 29 for 1 yard (13-E.Jones). The Replay Official reviewed the short of the line to gain ruling, and the play was REVERSED. (No Huddle, Shotgun) 9-M.Stafford pass short left to 6-C.Daniels to LA 31 for 3 yards (13-E.Jones). 10-second runoff.",pass,3.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(1:00) (Shotgun) 9-M.Stafford pass short left to 89-T.Higbee to LA 39 for 8 yards (32-D.Thomas).,pass,8.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,"(:44) (No Huddle, Shotgun) 9-M.Stafford pass incomplete short left.",pass,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(:41) (Shotgun) 9-M.Stafford pass short right to 4-K.Mumpfield to SEA 37 for 24 yards (3-N.Emmanwori).,pass,24.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,,,Timeout #1 by LA at 00:33.,no_play,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,"(:33) (Shotgun) 9-M.Stafford pass incomplete deep right to 4-K.Mumpfield. PENALTY on SEA-28-N.Pritchett, Defensive Pass Interference, 14 yards, enforced at SEA 37 - No Play.",no_play,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(:29) (Shotgun) 9-M.Stafford pass incomplete short right to 89-T.Higbee.,pass,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,"(:24) (Shotgun) PENALTY on LA, Delay of Game, 5 yards, enforced at SEA 23 - No Play.",no_play,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(:24) (Shotgun) 9-M.Stafford pass short left to 24-B.Corum pushed ob at SEA 24 for 4 yards (39-T.Okada).,pass,4.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(:18) (Shotgun) 9-M.Stafford pass short right to 23-K.Williams to SEA 13 for 11 yards (32-D.Thomas).,pass,11.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,,,Timeout #2 by LA at 00:12.,no_play,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,,,Timeout #2 by SEA at 00:12.,no_play,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(:12) (Shotgun) 9-M.Stafford pass incomplete short right.,pass,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(:07) (Shotgun) 9-M.Stafford pass incomplete short right to 4-K.Mumpfield.,pass,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,,,Timeout #3 by SEA at 00:03.,no_play,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,"(:03) 19-B.McManus 31 yard field goal is GOOD, Center-49-J.Cardona, Holder-38-B.Baringer.",field_goal,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,,,END QUARTER 2,,,
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,"16-J.Karty kicks 55 yards from LA 35 to SEA 10. 22-R.Shaheed MUFFS catch, and recovers at SEA 12. 22-R.Shaheed to SEA 28 for 16 yards (44-G.Stuard).",kickoff,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(14:55) 23-E.Wilson left guard to SEA 40 for 12 yards (3-K.Curl).,run,12.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(14:16) (Shotgun) 14-S.Darnold pass short middle to 11-J.Smith-Njigba to LA 49 for 11 yards (37-Q.Lake).,pass,11.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(13:39) 23-E.Wilson right end to LA 43 for 6 yards (53-N.Landman; 99-A.Donald).,run,6.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(13:01) 23-E.Wilson up the middle to LA 38 for 5 yards (10-J.Stewart).,run,5.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(12:21) 25-J.Mixon right guard to LA 37 for 1 yard (91-K.Turner; 99-A.Donald).,run,1.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,"(11:40) PENALTY on SEA-53-Q.Nelson, False Start, 5 yards, enforced at LA 37 - No Play.",no_play,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(11:24) (Shotgun) 23-E.Wilson right tackle to LA 40 for 2 yards (2-J.McCollough).,run,2.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(10:48) (Shotgun) 14-S.Darnold pass short left to 11-J.Smith-Njigba to LA 29 for 11 yards (3-K.Curl) [0-B.Young].,pass,11.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(10:03) 14-S.Darnold pass incomplete short right to 11-J.Smith-Njigba (0-B.Young).,pass,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(9:58) 24-B.Corum left tackle to LA 35 for 5 yards (91-B.Murphy; 13-E.Jones).,run,5.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(9:15) 9-M.Stafford pass incomplete short left to 86-M.Klare.,pass,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(9:11) (Shotgun) 9-M.Stafford pass incomplete short right to 4-K.Mumpfield.,pass,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,"(9:05) 38-B.Baringer punts 49 yards to SEA 16, Center-49-J.Cardona, fair catch by 22-R.Shaheed.",punt,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(8:57) 14-S.Darnold sacked at SEA 15 for -1 yards (47-W.Bailey). ** Injury Update: SEA-72-A.Lucas has returned to the game.,pass,-1.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(8:16) (Shotgun) 23-E.Wilson right tackle to SEA 19 for 4 yards (3-K.Curl).,run,4.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,"(7:31) (Shotgun) 14-S.Darnold pass short left to 22-R.Shaheed to SEA 27 for 8 yards (1-E.Forbes). Penalty on LA-95-M.Garrett, Defensive Offside, declined.",pass,8.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(7:12) (Shotgun) 23-E.Wilson left end to SEA 28 for 1 yard (53-N.Landman; 99-A.Donald).,run,1.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(6:34) (Shotgun) 14-S.Darnold pass short right to 33-V.Jones to SEA 35 for 7 yards (30-J.Wallace).,pass,7.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(5:48) (Shotgun) 14-S.Darnold pass short right to 11-J.Smith-Njigba pushed ob at LA 46 for 19 yards (22-T.McDuffie).,pass,19.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(5:07) 23-E.Wilson right tackle to LA 38 for 8 yards (53-N.Landman; 37-Q.Lake).,run,8.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(4:30) 23-E.Wilson right end to LA 34 for 4 yards (53-N.Landman). LA-53-N.Landman was injured during the play.,run,4.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(4:03) 25-J.Mixon up the middle to LA 35 for -1 yards (91-K.Turner).,run,-1.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(3:22) 14-S.Darnold pass short left to 23-E.Wilson to LA 36 for -1 yards (56-S.Dolac).,pass,-1.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,"(2:35) (Shotgun) PENALTY on SEA, Delay of Game, 5 yards, enforced at LA 36 - No Play.",no_play,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,"(2:12) (Shotgun) 14-S.Darnold pass short right to 11-J.Smith-Njigba to LA 43 for -2 yards (2-J.McCollough, 95-M.Garrett).",pass,-2.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,"(1:27) 4-M.Dickson punts 34 yards to LA 9, Center-46-J.Bobenmoyer, fair catch by 14-X.Smith.",punt,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(1:20) (Shotgun) 24-B.Corum up the middle to LA 14 for 5 yards (13-E.Jones).,run,5.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(:43) (Shotgun) 24-B.Corum up the middle to LA 20 for 6 yards (13-E.Jones; 20-J.Love).,run,6.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(:04) (Shotgun) 9-M.Stafford pass incomplete short left to 4-K.Mumpfield (3-N.Emmanwori).,pass,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,END QUARTER 3,,,
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(15:00) (Shotgun) 9-M.Stafford pass short left to 23-K.Williams to LA 28 for 8 yards (3-N.Emmanwori; 28-N.Pritchett).,pass,8.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(14:12) (Shotgun) 9-M.Stafford pass short right to 24-B.Corum to LA 29 for 1 yard (13-E.Jones; 32-D.Thomas) [3-N.Emmanwori]. The ball spot was assisted by replay.,pass,1.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(13:16) 9-M.Stafford up the middle to LA 29 for no gain (90-J.Reed; 91-B.Murphy).,run,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,"(13:13) (Shotgun) 14-S.Darnold pass deep left to 11-J.Smith-Njigba for 29 yards, TOUCHDOWN. ** Injury Update: LA-53-N.Landman has returned to the game.",pass,29.0,1.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,"5-J.Myers extra point is GOOD, Center-46-J.Bobenmoyer, Holder-4-M.Dickson.",extra_point,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,5-J.Myers kicks 58 yards from SEA 35 to LA 7. 14-X.Smith to LA 27 for 20 yards (57-C.O'Toole).,kickoff,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(13:03) (Shotgun) 24-B.Corum left tackle to LA 33 for 6 yards (39-T.Okada).,run,6.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(12:24) (Shotgun) 9-M.Stafford pass short middle to 84-C.Parkinson to LA 38 for 5 yards (21-D.Witherspoon).,pass,5.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(11:48) 9-M.Stafford pass incomplete short middle to 24-B.Corum.,pass,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(11:43) (Shotgun) 9-M.Stafford pass short right to 23-K.Williams to LA 44 for 6 yards (32-D.Thomas; 20-J.Love).,pass,6.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(11:01) (Shotgun) 9-M.Stafford pass incomplete short right to 23-K.Williams (32-D.Thomas) [99-L.Williams].,pass,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,"(10:56) (Punt formation) PENALTY on LA-56-S.Dolac, False Start, 5 yards, enforced at LA 44 - No Play.",no_play,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,"(10:56) 38-B.Baringer punts 42 yards to SEA 19, Center-49-J.Cardona, fair catch by 22-R.Shaheed.",punt,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(10:48) 23-E.Wilson up the middle to SEA 25 for 6 yards (56-S.Dolac).,run,6.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(10:09) 23-E.Wilson right tackle to SEA 27 for 2 yards (0-B.Young).,run,2.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(9:33) 23-E.Wilson up the middle to SEA 28 for 1 yard (10-J.Stewart; 99-A.Donald).,run,1.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,"(8:51) 4-M.Dickson punts 55 yards to LA 17, Center-46-J.Bobenmoyer. 14-X.Smith to LA 24 for 7 yards (24-R.Thomas).",punt,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(8:40) 9-M.Stafford pass short right to 4-K.Mumpfield ran ob at LA 37 for 13 yards.,pass,13.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(8:04) 23-K.Williams left guard to LA 42 for 5 yards (13-E.Jones).,run,5.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(7:29) 9-M.Stafford pass short right to 84-C.Parkinson to SEA 49 for 9 yards (90-J.Reed) [58-D.Hall].,pass,9.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,"(7:00) (No Huddle, Shotgun) 9-M.Stafford pass deep right intended for 4-K.Mumpfield INTERCEPTED by 21-D.Witherspoon at SEA 13. 21-D.Witherspoon to SEA 29 for 16 yards (89-T.Higbee).",pass,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(6:48) 14-S.Darnold scrambles left end pushed ob at SEA 33 for 4 yards (3-K.Curl).,run,4.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(6:09) (Shotgun) 14-S.Darnold pass short right to 10-C.Kupp to SEA 45 for 12 yards (30-J.Wallace).,pass,12.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(5:27) 25-J.Mixon up the middle to SEA 49 for 4 yards (56-S.Dolac; 0-B.Young).,run,4.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(4:45) (Shotgun) 14-S.Darnold pass incomplete short middle to 11-J.Smith-Njigba (37-Q.Lake).,pass,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(4:43) (Shotgun) 14-S.Darnold pass short middle to 11-J.Smith-Njigba to LA 44 for 7 yards (30-J.Wallace).,pass,7.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(4:00) 23-E.Wilson left guard to LA 43 for 1 yard (91-K.Turner; 99-A.Donald).,run,1.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(3:19) (Shotgun) 14-S.Darnold pass deep right to 11-J.Smith-Njigba ran ob at LA 23 for 20 yards.,pass,20.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(3:14) 23-E.Wilson up the middle to LA 25 for -2 yards (95-M.Garrett).,run,-2.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,,,Timeout #1 by LA at 03:09.,no_play,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(3:09) 25-J.Mixon up the middle to LA 23 for 2 yards (90-T.Davis).,run,2.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,,,Timeout #2 by LA at 03:04.,no_play,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(3:04) (Shotgun) 22-R.Shaheed left end to LA 21 for 2 yards (37-Q.Lake).,run,2.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,,,Timeout #3 by LA at 02:57.,no_play,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,"(2:57) 5-J.Myers 39 yard field goal is GOOD, Center-46-J.Bobenmoyer, Holder-4-M.Dickson.",field_goal,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,5-J.Myers kicks 62 yards from SEA 35 to LA 3. 14-X.Smith to LA 26 for 23 yards (24-R.Thomas).,kickoff,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(2:48) (Shotgun) 9-M.Stafford pass short middle to 23-K.Williams to LA 31 for 5 yards (3-N.Emmanwori) [91-B.Murphy].,pass,5.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,"(2:28) (No Huddle, Shotgun) 9-M.Stafford pass short right to 4-K.Mumpfield to LA 35 for 4 yards (20-J.Love).",pass,4.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,"(2:05) (No Huddle, Shotgun) 9-M.Stafford pass incomplete short right to 4-K.Mumpfield (56-D.Fowler).",pass,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,,,Timeout #1 by SEA at 02:02.,no_play,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(2:02) (Shotgun) 23-K.Williams up the middle to LA 37 for 2 yards (0-D.Lawrence; 13-E.Jones).,run,2.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(1:58) (Shotgun) 9-M.Stafford pass short right to 23-K.Williams ran ob at LA 40 for 3 yards.,pass,3.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,"(1:52) (No Huddle, Shotgun) 9-M.Stafford pass incomplete short left to 84-C.Parkinson.",pass,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(1:48) (Shotgun) 9-M.Stafford pass short left to 84-C.Parkinson to LA 48 for 8 yards (13-E.Jones; 28-N.Pritchett).,pass,8.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,"(1:25) (No Huddle, Shotgun) 9-M.Stafford pass short left to 14-X.Smith to SEA 47 for 5 yards (28-N.Pritchett).",pass,5.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,"(1:03) (No Huddle, Shotgun) 9-M.Stafford pass short middle to 8-T.Atwell to SEA 32 for 15 yards (13-E.Jones).",pass,15.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,"(:42) (No Huddle, Shotgun) 9-M.Stafford pass short left to 23-K.Williams to SEA 33 for -1 yards (3-N.Emmanwori).",pass,-1.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,(:23) (No Huddle) 9-M.Stafford spiked the ball to stop the clock.,qb_spike,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,LA,SEA,"(:22) 19-B.McManus 51 yard field goal is GOOD, Center-49-J.Cardona, Holder-38-B.Baringer.",field_goal,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,19-B.McManus kicks onside 10 yards from LA 35 to LA 45. 10-C.Kupp (didn't try to advance) to LA 45 for no gain.,kickoff,0.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(:17) 14-S.Darnold kneels to LA 46 for -1 yards.,qb_kneel,-1.0,0.0
+2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,END GAME,,,
