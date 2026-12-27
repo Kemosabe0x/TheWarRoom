@@ -39173,6 +39173,174 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_16_BUF_DEN,16,2026-12-25,Friday,DEN,BUF,"(:35) (Shotgun) 10-B.Nix pass short left to 13-P.Bryant to BUF 25 for 8 yards (8-T.Bernard). FUMBLES (8-T.Bernard), RECOVERED by BUF-22-A.Hooker at BUF 23.",pass,8.0,0.0
 2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,(:28) 17-J.Allen kneels to BUF 22 for -1 yards.,qb_kneel,-1.0,0.0
 2026_16_BUF_DEN,16,2026-12-25,Friday,BUF,DEN,END GAME,,,
+2026_16_CIN_IND,16,2026-12-26,Saturday,,,GAME,,,
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,"3-S.Shrader kicks 65 yards from IND 35 to landing zone to end zone, Touchback to the CIN 20.",kickoff,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(15:00) 34-S.Perine right guard to CIN 21 for 1 yard (47-W.Weeks; 93-T.Smith).,run,1.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(14:17) (Shotgun) 34-S.Perine left tackle pushed ob at IND 21 for 58 yards (25-A.Haulcy).,run,58.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(13:36) 25-T.Brooks left tackle to IND 15 for 6 yards (91-J.Tuimoloau; 30-H.Wohler).,run,6.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(12:58) 9-J.Burrow pass short left to 84-J.Endries pushed ob at IND 12 for 3 yards (29-C.Taylor-Britt).,pass,3.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(12:24) Direct snap to 85-C.Grandy. 85-C.Grandy left guard to IND 11 for 1 yard (50-B.Boettcher; 95-A.Adebawore).,run,1.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,"(11:44) (Shotgun) 9-J.Burrow pass short left to 88-M.Gesicki for 11 yards, TOUCHDOWN.",pass,11.0,1.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,"2-E.McPherson extra point is GOOD, Center-46-W.Wagner, Holder-8-R.Rehkow.",extra_point,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,2-E.McPherson kicks 61 yards from CIN 35 to IND 4. 6-A.Gould pushed ob at IND 29 for 25 yards (22-R.Yeast).,kickoff,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(11:35) 28-J.Taylor left guard to IND 34 for 5 yards (97-D.Lawrence).,run,5.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(11:01) (Shotgun) 5-A.Richardson up the middle to IND 35 for 1 yard (49-B.Carter; 44-D.Knight).,run,1.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,"(10:19) (Shotgun) 5-A.Richardson pass short right to 13-L.Treadwell to IND 44 for 9 yards (49-B.Carter). PENALTY on IND-75-J.Travis, Illegal Formation, 5 yards, enforced at IND 35 - No Play.",no_play,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(9:53) (Shotgun) 5-A.Richardson pass short right to 84-T.Warren to IND 38 for 8 yards (0-D.Turner).,pass,8.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(9:32) (No Huddle) 5-A.Richardson up the middle to IND 40 for 2 yards (97-D.Lawrence).,run,2.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(8:49) 5-A.Richardson pass short left to 84-T.Warren pushed ob at IND 49 for 9 yards (0-D.Turner).,pass,9.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(8:14) 5-A.Richardson pass incomplete deep right to 9-Q.Watkins [98-T.Slaton].,pass,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(8:09) 20-S.McGowan up the middle to CIN 48 for 3 yards (92-B.Hill; 49-B.Carter).,run,3.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(7:31) (Shotgun) 28-J.Taylor left guard to CIN 42 for 6 yards (99-M.Murphy; 44-D.Knight).,run,6.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(6:53) (Shotgun) 5-A.Richardson left end pushed ob at CIN 22 for 20 yards (6-B.Cook).,run,20.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(6:18) 28-J.Taylor left tackle to CIN 20 for 2 yards (93-J.Allen; 94-S.Stewart).,run,2.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(5:40) 5-A.Richardson sacked at CIN 25 for -5 yards (28-J.Newton).,pass,-5.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(4:55) (Shotgun) 5-A.Richardson pass short right to 6-A.Gould to CIN 8 for 17 yards (28-J.Newton).,pass,17.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,"(4:14) 28-J.Taylor left guard to CIN 1 for 7 yards (6-B.Cook; 23-D.Hill). FUMBLES (6-B.Cook), and recovers at CIN 0. TOUCHDOWN. The Replay Official reviewed the runner broke the plane ruling, and the play was Upheld. The ruling on the field stands.",run,8.0,1.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,"3-S.Shrader extra point is No Good, Wide Right, Center-46-L.Rhodes, Holder-8-R.Sanchez.",extra_point,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,3-S.Shrader kicks 66 yards from IND 35 to CIN -1. 81-D.Meyers to CIN 26 for 27 yards (47-W.Weeks).,kickoff,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(4:05) (Shotgun) 34-S.Perine left tackle to CIN 33 for 7 yards (25-A.Haulcy; 0-C.Bynum).,run,7.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(3:24) (Shotgun) 34-S.Perine up the middle to CIN 41 for 8 yards (50-B.Boettcher).,run,8.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(2:47) 25-T.Brooks up the middle to CIN 46 for 5 yards (47-W.Weeks; 50-B.Boettcher).,run,5.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(2:13) (Shotgun) 9-J.Burrow pass short right to 89-D.Sample to IND 46 for 8 yards (33-K.Harris; 47-W.Weeks).,pass,8.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(1:34) (Shotgun) 34-S.Perine up the middle to IND 45 for 1 yard (47-W.Weeks; 74-K.Givens).,run,1.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(:54) (Shotgun) 9-J.Burrow pass short middle to 34-S.Perine to IND 20 for 25 yards (50-B.Boettcher).,pass,25.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,"(:19) (No Huddle, Shotgun) 34-S.Perine left tackle to IND 12 for 8 yards (7-C.Ward; 25-A.Haulcy).",run,8.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,END QUARTER 1,,,
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(15:00) (Shotgun) 9-J.Burrow pass short right to 1-J.Chase to IND 7 for 5 yards (0-C.Bynum).,pass,5.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(14:23) (Shotgun) 34-S.Perine right tackle to IND 6 for 1 yard (91-J.Tuimoloau; 7-C.Ward).,run,1.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(13:38) (Shotgun) 34-S.Perine right guard to IND 5 for 1 yard (25-A.Haulcy).,run,1.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,"(12:56) (Shotgun) 9-J.Burrow sacked at IND 15 for -10 yards (95-A.Adebawore). FUMBLES (95-A.Adebawore) [95-A.Adebawore], recovered by CIN-63-D.Fairchild at IND 20. PENALTY on IND-29-C.Taylor-Britt, Defensive Holding, 3 yards, enforced at IND 5 - No Play.",no_play,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(12:28) 9-J.Burrow pass incomplete short right.,pass,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(12:24) 34-S.Perine up the middle to IND 3 for -1 yards (74-K.Givens).,run,-1.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(11:39) (Shotgun) 9-J.Burrow sacked at IND 17 for -14 yards (95-A.Adebawore).,pass,-14.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,"(10:54) 2-E.McPherson 35 yard field goal is GOOD, Center-46-W.Wagner, Holder-8-R.Rehkow.",field_goal,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,2-E.McPherson kicks 64 yards from CIN 35 to IND 1. 6-A.Gould to IND 19 for 18 yards (45-J.Kiser; 38-D.Ivey).,kickoff,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(10:43) (Shotgun) 28-J.Taylor left tackle pushed ob at IND 32 for 13 yards (6-B.Cook).,run,13.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(10:06) (Shotgun) 28-J.Taylor left tackle to IND 33 for 1 yard (44-D.Knight).,run,1.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(9:27) 5-A.Richardson pass short middle to 13-L.Treadwell to IND 48 for 15 yards (27-J.Battle). IND-60-T.Bortolini was injured during the play.,pass,15.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(9:00) Direct snap to 15-R.Leonard. 5-A.Richardson scrambles right end to CIN 46 for 6 yards (28-J.Newton).,run,6.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,"(8:19) (Shotgun) 20-S.McGowan right tackle to CIN 42 for 4 yards (53-B.Mafe; 23-D.Hill). PENALTY on CIN-53-B.Mafe, Face Mask, 15 yards, enforced at CIN 42.",run,4.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(7:53) (Shotgun) 5-A.Richardson pass short left to 84-T.Warren to CIN 17 for 10 yards (49-B.Carter).,pass,10.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(7:08) 16-A.Dulin left end pushed ob at CIN 10 for 7 yards (6-B.Cook).,run,7.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(6:31) (Shotgun) 5-A.Richardson left end to CIN 1 for 9 yards (6-B.Cook).,run,9.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,"(5:46) (Shotgun) 5-A.Richardson right end for 1 yard, TOUCHDOWN.",run,1.0,1.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,"3-S.Shrader extra point is GOOD, Center-46-L.Rhodes, Holder-8-R.Sanchez.",extra_point,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,3-S.Shrader kicks 64 yards from IND 35 to CIN 1. 81-D.Meyers to 50 for 49 yards (35-J.Edwards).,kickoff,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(5:36) (Shotgun) 9-J.Burrow pass short right to 89-D.Sample to IND 38 for 12 yards (51-A.Davis-Gaither).,pass,12.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(4:58) (Shotgun) 34-S.Perine up the middle to IND 27 for 11 yards (91-J.Tuimoloau).,run,11.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(4:19) (Shotgun) 9-J.Burrow pass short left to 1-J.Chase to IND 24 for 3 yards (25-A.Haulcy).,pass,3.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(3:37) 34-S.Perine left tackle to IND 12 for 12 yards (0-C.Bynum; 33-K.Harris).,run,12.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,"(2:55) (Shotgun) 9-J.Burrow pass short right to 1-J.Chase to IND 1 for 11 yards (29-C.Taylor-Britt; 51-A.Davis-Gaither). IND-29-C.Taylor-Britt was injured during the play. Cincinnati challenged the short of the goal line ruling, and the play was Upheld. The ruling on the field stands. (Timeout #1.)",pass,11.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,"(2:38) 74-J.Rivers and 65-C.Lew reported in as eligible. 34-S.Perine left tackle for 1 yard, TOUCHDOWN.",run,1.0,1.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,"2-E.McPherson extra point is GOOD, Center-46-W.Wagner, Holder-8-R.Rehkow.",extra_point,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,2-E.McPherson kicks 59 yards from CIN 35 to IND 6. 16-A.Dulin to IND 31 for 25 yards (94-S.Stewart; 43-J.Giles-Harris).,kickoff,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(2:28) (Shotgun) 28-J.Taylor right end to IND 34 for 3 yards (49-B.Carter; 98-T.Slaton).,run,3.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,"(2:00) (Shotgun) PENALTY on IND-79-B.Raimann, False Start, 5 yards, enforced at IND 34 - No Play.",no_play,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(2:00) (Shotgun) 5-A.Richardson pass short middle intended for 16-A.Dulin INTERCEPTED by 27-J.Battle (53-B.Mafe) at IND 35. 27-J.Battle to IND 31 for 4 yards (6-A.Gould).,pass,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(1:52) 81-D.Meyers right end to IND 28 for 3 yards (97-L.Latu). ** Injury Update: IND-29-C.Taylor-Britt has returned to the game.,run,3.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,"(1:14) (Shotgun) 9-J.Burrow pass incomplete short right to 5-T.Higgins (7-C.Ward). PENALTY on CIN-63-D.Fairchild, Offensive Holding, 10 yards, enforced at IND 28 - No Play.",no_play,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(1:08) (Shotgun) 9-J.Burrow pass incomplete deep left to 88-M.Gesicki.,pass,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(1:01) (Shotgun) 9-J.Burrow pass incomplete short right to 34-S.Perine.,pass,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,"(:57) 2-E.McPherson 56 yard field goal is GOOD, Center-46-W.Wagner, Holder-8-R.Rehkow.",field_goal,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,2-E.McPherson kicks 58 yards from CIN 35 to IND 7. 16-A.Dulin to IND 40 for 33 yards (43-J.Giles-Harris).,kickoff,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,"(:45) (Shotgun) 5-A.Richardson sacked at IND 33 for -7 yards (99-M.Murphy). FUMBLES (99-M.Murphy), RECOVERED by CIN-99-M.Murphy at IND 33. 99-M.Murphy to IND 1 for 32 yards (16-A.Dulin). FUMBLES (16-A.Dulin), ball out of bounds at IND 1. The Replay Official reviewed the fumble ruling, and the play was REVERSED. (Shotgun) 5-A.Richardson pass incomplete short left to 16-A.Dulin (99-M.Murphy) [93-J.Allen].",pass,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(:41) (Shotgun) 5-A.Richardson pass short middle to 20-S.McGowan to 50 for 10 yards (53-B.Mafe).,pass,10.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,,,Timeout #1 by IND at 00:35.,no_play,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(:35) (Shotgun) 5-A.Richardson pass short left to 84-T.Warren pushed ob at CIN 42 for 8 yards (6-B.Cook).,pass,8.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(:30) (Shotgun) 5-A.Richardson pass short right to 80-D.Burks to CIN 32 for 10 yards (99-M.Murphy).,pass,10.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,,,Timeout #2 by IND at 00:25.,no_play,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(:25) (Shotgun) 5-A.Richardson pass short left to 6-A.Gould to CIN 23 for 9 yards (49-B.Carter).,pass,9.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,,,Timeout #3 by IND at 00:20.,no_play,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(:20) (Shotgun) 5-A.Richardson pass short left to 16-A.Dulin to CIN 16 for 7 yards (23-D.Hill).,pass,7.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(:09) (No Huddle) 5-A.Richardson spiked the ball to stop the clock.,qb_spike,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(:08) (Shotgun) 5-A.Richardson pass short left to 28-J.Taylor pushed ob at CIN 13 for 3 yards (44-D.Knight).,pass,3.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,"(:03) 3-S.Shrader 31 yard field goal is GOOD, Center-46-L.Rhodes, Holder-8-R.Sanchez.",field_goal,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,,,END QUARTER 2,,,
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,2-E.McPherson kicks 64 yards from CIN 35 to IND 1. 16-A.Dulin to IND 21 for 20 yards (37-P.Jules).,kickoff,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(14:54) 28-J.Taylor left tackle to IND 20 for -1 yards (97-D.Lawrence). ** Injury Update: IND-60-T.Bortolini has returned to the game.,run,-1.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(14:12) 5-A.Richardson pass incomplete short middle to 9-Q.Watkins.,pass,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(14:07) (Shotgun) 5-A.Richardson pass deep right intended for 84-T.Warren INTERCEPTED by 0-D.Turner [97-D.Lawrence] at IND 38. 0-D.Turner to IND 23 for 15 yards (6-A.Gould).,pass,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(13:59) 9-J.Burrow pass short right to 82-M.Tinsley to IND 19 for 4 yards (47-W.Weeks).,pass,4.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(13:17) (Shotgun) 34-S.Perine right guard to IND 9 for 10 yards (25-A.Haulcy; 47-W.Weeks).,run,10.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(12:33) (Shotgun) 9-J.Burrow pass short left to 81-D.Meyers to IND 7 for 2 yards (29-C.Taylor-Britt).,pass,2.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(11:44) (Shotgun) 34-S.Perine left guard to IND 6 for 1 yard (25-A.Haulcy; 29-C.Taylor-Britt).,run,1.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,"(11:01) (Shotgun) 9-J.Burrow pass short right to 1-J.Chase for 6 yards, TOUCHDOWN.",pass,6.0,1.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,"2-E.McPherson extra point is GOOD, Center-46-W.Wagner, Holder-8-R.Rehkow.",extra_point,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,2-E.McPherson kicks 65 yards from CIN 35 to IND 0. 20-S.McGowan to IND 27 for 27 yards (37-P.Jules; 43-J.Giles-Harris).,kickoff,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(10:53) 5-A.Richardson pass incomplete short left to 85-A.Ogletree (23-D.Hill).,pass,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(10:47) (Shotgun) 5-A.Richardson pass incomplete short right to 84-T.Warren (27-J.Battle).,pass,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,"(10:40) (Shotgun) PENALTY on IND-60-T.Bortolini, False Start, 5 yards, enforced at IND 27 - No Play.",no_play,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(10:40) (Shotgun) 5-A.Richardson scrambles left end to IND 32 for 10 yards (6-B.Cook).,run,10.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,"(10:04) 8-R.Sanchez punts 55 yards to CIN 13, Center-46-L.Rhodes. 81-D.Meyers to CIN 30 for 17 yards (85-A.Ogletree).",punt,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(9:52) 34-S.Perine left tackle to CIN 34 for 4 yards (47-W.Weeks).,run,4.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(9:11) (Shotgun) 25-T.Brooks up the middle to CIN 41 for 7 yards (50-B.Boettcher).,run,7.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(8:33) 9-J.Burrow pass short middle to 25-T.Brooks to CIN 47 for 6 yards (50-B.Boettcher).,pass,6.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(7:53) 34-S.Perine right tackle to CIN 48 for 1 yard (95-A.Adebawore).,run,1.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(7:09) (Shotgun) 9-J.Burrow pass short left to 34-S.Perine to CIN 49 for 1 yard (29-C.Taylor-Britt; 50-B.Boettcher).,pass,1.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,"(6:22) (Shotgun) PENALTY on CIN, Delay of Game, 5 yards, enforced at CIN 49 - No Play.",no_play,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,"(6:11) 8-R.Rehkow punts 41 yards to IND 15, Center-46-W.Wagner, fair catch by 6-A.Gould.",punt,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(6:05) 28-J.Taylor right end to IND 18 for 3 yards (49-B.Carter).,run,3.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(5:24) (Shotgun) 20-S.McGowan right end to IND 17 for -1 yards (51-I.Foskey).,run,-1.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,"(4:44) (Shotgun) 5-A.Richardson pass incomplete short right. PENALTY on CIN-0-D.Turner, Defensive Holding, 5 yards, enforced at IND 17 - No Play.",no_play,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(4:36) (Shotgun) 5-A.Richardson pass deep left to 6-A.Gould pushed ob at IND 47 for 25 yards (6-B.Cook).,pass,25.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,"(4:15) (No Huddle, Shotgun) 5-A.Richardson pass incomplete deep left to 13-L.Treadwell.",pass,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,"(4:10) (Shotgun) 5-A.Richardson pass deep left intended for 6-A.Gould INTERCEPTED by 27-J.Battle at CIN 23. 27-J.Battle to CIN 23 for no gain (6-A.Gould). The Replay Official reviewed the interception ruling, and the play was Upheld. The ruling on the field stands.",pass,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(4:04) 9-J.Burrow pass short right to 1-J.Chase to CIN 28 for 5 yards (25-A.Haulcy).,pass,5.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(3:30) (Shotgun) 25-T.Brooks right tackle to CIN 29 for 1 yard (50-B.Boettcher).,run,1.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(2:45) (Shotgun) 9-J.Burrow pass incomplete short left to 88-M.Gesicki [97-L.Latu].,pass,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,"(2:41) 8-R.Rehkow punts 62 yards to IND 9, Center-46-W.Wagner. 6-A.Gould pushed ob at IND 21 for 12 yards (37-P.Jules).",punt,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,"(2:31) (Shotgun) PENALTY on IND-67-L.Tenuta, False Start, 5 yards, enforced at IND 21 - No Play.",no_play,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,"(2:31) (Shotgun) 5-A.Richardson left guard to IND 30 for 14 yards (51-I.Foskey). FUMBLES (51-I.Foskey), RECOVERED by CIN-23-D.Hill at IND 33. 23-D.Hill ran ob at IND 10 for 23 yards (84-T.Warren). CIN-23-D.Hill was injured during the play. IND-5-A.Richardson was injured during the play.",run,14.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(2:20) (Shotgun) 34-S.Perine right guard to IND 3 for 7 yards (7-C.Ward; 47-W.Weeks).,run,7.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,"(1:40) (Shotgun) 9-J.Burrow pass short left to 5-T.Higgins for 3 yards, TOUCHDOWN.",pass,3.0,1.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,"2-E.McPherson extra point is GOOD, Center-46-W.Wagner, Holder-8-R.Rehkow.",extra_point,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,2-E.McPherson kicks 64 yards from CIN 35 to IND 1. 16-A.Dulin to IND 26 for 25 yards (51-I.Foskey; 45-J.Kiser).,kickoff,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(1:31) (Shotgun) 28-J.Taylor right guard to IND 38 for 12 yards (38-D.Ivey).,run,12.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(:50) (Shotgun) 28-J.Taylor left tackle to IND 43 for 5 yards (99-M.Murphy; 49-B.Carter).,run,5.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,"(:14) (Shotgun) 15-R.Leonard pass incomplete deep right to 80-D.Burks (0-D.Turner). PENALTY on CIN-0-D.Turner, Defensive Pass Interference, 19 yards, enforced at IND 43 - No Play.",no_play,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(:09) 15-R.Leonard pass incomplete short middle [90-K.Jenkins].,pass,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(:04) (Shotgun) 15-R.Leonard pass short right to 84-T.Warren to CIN 26 for 12 yards (27-J.Battle).,pass,12.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,END QUARTER 3,,,
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(15:00) 5-A.Richardson pass short right to 13-L.Treadwell to CIN 8 for 18 yards (6-B.Cook). ** Injury Update: IND-5-A.Richardson has returned to the game.,pass,18.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(14:16) (Shotgun) 5-A.Richardson left guard to CIN 3 for 5 yards (92-B.Hill).,run,5.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(13:35) 28-J.Taylor left tackle to CIN 5 for -2 yards (97-D.Lawrence).,run,-2.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(12:55) (Shotgun) 5-A.Richardson pass incomplete short left to 16-A.Dulin.,pass,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(12:52) (Shotgun) 5-A.Richardson pass incomplete short right to 28-J.Taylor (27-J.Battle).,pass,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(12:48) (Shotgun) 34-S.Perine up the middle to CIN 7 for 2 yards (74-K.Givens; 93-T.Smith).,run,2.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(12:06) (Shotgun) 34-S.Perine left guard to CIN 8 for 1 yard (93-T.Smith; 50-B.Boettcher).,run,1.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(11:22) (Shotgun) 9-J.Burrow pass incomplete deep middle to 5-T.Higgins [95-A.Adebawore].,pass,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,"(11:17) 8-R.Rehkow punts 49 yards to IND 43, Center-46-W.Wagner. 6-A.Gould to CIN 41 for 16 yards (43-J.Giles-Harris).",punt,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(11:07) (Shotgun) 5-A.Richardson pass incomplete short right [99-M.Murphy].,pass,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(11:00) (Shotgun) 5-A.Richardson pass deep middle to 16-A.Dulin to CIN 25 for 16 yards (6-B.Cook).,pass,16.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,"(10:29) (No Huddle, Shotgun) 5-A.Richardson pass incomplete deep left to 6-A.Gould (28-J.Newton).",pass,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(10:26) (Shotgun) 5-A.Richardson pass short middle intended for 84-T.Warren INTERCEPTED by 6-B.Cook at CIN 18. 6-B.Cook to CIN 36 for 18 yards (75-J.Travis).,pass,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,"(10:19) (Shotgun) 9-J.Burrow pass incomplete deep left to 5-T.Higgins (7-C.Ward). PENALTY on IND-7-C.Ward, Defensive Pass Interference, 41 yards, enforced at CIN 36 - No Play.",no_play,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(10:13) (Shotgun) 9-J.Burrow pass short left to 84-J.Endries to IND 14 for 9 yards (50-B.Boettcher; 91-J.Tuimoloau). IND-91-J.Tuimoloau was injured during the play.,pass,9.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(9:27) (Shotgun) 34-S.Perine right guard to IND 11 for 3 yards (47-W.Weeks).,run,3.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(8:48) (Shotgun) 9-J.Burrow pass incomplete short right.,pass,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(8:42) (Shotgun) 9-J.Burrow scrambles right end to IND 3 for 8 yards (25-A.Haulcy).,run,8.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,"(7:55) (Shotgun) 9-J.Burrow pass short middle to 34-S.Perine for 3 yards, TOUCHDOWN.",pass,3.0,1.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,"2-E.McPherson extra point is GOOD, Center-46-W.Wagner, Holder-8-R.Rehkow. ** Injury Update: IND-91-J.Tuimoloau has returned to the game. PENALTY on IND-93-T.Smith, Unnecessary Roughness, 15 yards, enforced between downs.",extra_point,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,"2-E.McPherson kicks 50 yards from 50 to end zone, Touchback to the IND 20.",kickoff,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(7:51) (Shotgun) 28-J.Taylor right guard to IND 27 for 7 yards (37-P.Jules).,run,7.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(7:15) 20-S.McGowan right tackle to IND 37 for 10 yards (22-R.Yeast).,run,10.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(6:36) (Shotgun) 20-S.McGowan left tackle to IND 42 for 5 yards (42-O.Burks).,run,5.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(5:58) (Shotgun) 5-A.Richardson pass short left to 84-T.Warren to CIN 34 for 24 yards (37-P.Jules; 45-J.Kiser).,pass,24.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(5:13) 5-A.Richardson pass short left to 6-A.Gould to CIN 41 for -7 yards (28-J.Newton).,pass,-7.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,"(4:30) (Shotgun) 5-A.Richardson scrambles left end ran ob at CIN 26 for 15 yards (22-R.Yeast). PENALTY on CIN-42-O.Burks, Illegal Contact, 5 yards, enforced at CIN 26.",run,15.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,(4:24) (Shotgun) 5-A.Richardson pass short right to 6-A.Gould to CIN 12 for 9 yards (28-J.Newton).,pass,9.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,"(3:42) (Shotgun) 5-A.Richardson pass short right to 84-T.Warren for 12 yards, TOUCHDOWN.",pass,12.0,1.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,IND,CIN,"3-S.Shrader extra point is GOOD, Center-46-L.Rhodes, Holder-8-R.Sanchez.",extra_point,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,"3-S.Shrader kicks 65 yards from IND 35 to landing zone to end zone, Touchback to the CIN 20.",kickoff,0.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(3:37) (Shotgun) 36-K.Milton left guard to CIN 26 for 6 yards (93-T.Smith; 47-W.Weeks).,run,6.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(2:50) 36-K.Milton up the middle to CIN 29 for 3 yards (44-T.Chambers; 93-T.Smith).,run,3.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(2:07) 16-J.Flacco pass short right to 36-K.Milton pushed ob at CIN 36 for 7 yards (30-H.Wohler).,pass,7.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(2:01) 36-K.Milton right tackle to CIN 38 for 2 yards (38-J.Owens).,run,2.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(1:57) 36-K.Milton right guard to CIN 44 for 6 yards (38-J.Owens; 30-H.Wohler).,run,6.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(1:15) 16-J.Flacco scrambles left end to CIN 49 for 5 yards (38-J.Owens).,run,5.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,(:36) 16-J.Flacco kneels to CIN 48 for -1 yards.,qb_kneel,-1.0,0.0
+2026_16_CIN_IND,16,2026-12-26,Saturday,CIN,IND,END GAME,,,
 2026_16_GB_CHI,16,2026-12-25,Friday,,,GAME,,,
 2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,"8-C.Santos kicks 62 yards from CHI 35 to GB 3. 23-S.Moore MUFFS catch, and recovers at GB 10. 23-S.Moore to GB 22 for 12 yards (9-J.Walker).",kickoff,0.0,0.0
 2026_16_GB_CHI,16,2026-12-25,Friday,GB,CHI,(14:54) (Shotgun) 10-J.Love pass short middle to 18-J.Smith to GB 29 for 7 yards (48-D.Jackson; 31-D.Thieneman).,pass,7.0,0.0
@@ -39693,3 +39861,166 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,19-B.McManus kicks onside 10 yards from LA 35 to LA 45. 10-C.Kupp (didn't try to advance) to LA 45 for no gain.,kickoff,0.0,0.0
 2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,(:17) 14-S.Darnold kneels to LA 46 for -1 yards.,qb_kneel,-1.0,0.0
 2026_16_LA_SEA,16,2026-12-25,Friday,SEA,LA,END GAME,,,
+2026_16_WAS_MIN,16,2026-12-26,Saturday,,,GAME,,,
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,47-R.Patterson kicks 62 yards from WAS 35 to MIN 3. 4-M.Price to MIN 24 for 21 yards (58-J.Magee; 80-C.Yankoff).,kickoff,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(14:56) 33-A.Jones left end to MIN 31 for 7 yards (39-J.Reaves).,run,7.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(14:19) (Shotgun) 8-K.Cousins pass short middle to 18-J.Jefferson to MIN 44 for 13 yards (45-K.Chaisson; 39-J.Reaves).,pass,13.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(13:40) 33-A.Jones left end to MIN 49 for 5 yards (52-S.Styles).,run,5.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(13:01) (Shotgun) 27-J.Mason right guard to WAS 46 for 5 yards (52-S.Styles; 97-T.Settle). The first down was assisted by replay.,run,5.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(12:00) 8-K.Cousins pass short right to 27-J.Mason pushed ob at WAS 38 for 8 yards (25-N.Cross).,pass,8.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(11:26) 27-J.Mason up the middle to WAS 36 for 2 yards (52-S.Styles; 29-R.Douglas).,run,2.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(10:45) (Shotgun) 8-K.Cousins pass short left to 33-A.Jones to WAS 25 for 11 yards (39-J.Reaves).,pass,11.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(10:01) (Shotgun) 33-A.Jones up the middle to WAS 9 for 16 yards (39-J.Reaves).,run,16.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(9:15) (Shotgun) 33-A.Jones up the middle to WAS 5 for 4 yards (52-S.Styles; 39-J.Reaves).,run,4.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(8:32) (Shotgun) 27-J.Mason right end to WAS 1 for 4 yards (98-O.Oweh; 4-F.Luvu).,run,4.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,"(7:50) 72-R.Van Demark reported in as eligible. 27-J.Mason right guard to WAS 1 for no gain (95-J.Newton). PENALTY on WAS-92-D.Armstrong, Defensive Offside, 0 yards, enforced at WAS 1 - No Play.",no_play,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,"(7:34) 8-K.Cousins up the middle for 1 yard, TOUCHDOWN.",run,1.0,1.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,"16-W.Reichard extra point is GOOD, Center-42-A.DePaola, Holder-19-B.Thorson.",extra_point,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,16-W.Reichard kicks 57 yards from MIN 35 to WAS 8. 1-R.White pushed ob at WAS 47 for 39 yards (41-J.Golday).,kickoff,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(7:27) 22-J.Croskey-Merritt right end pushed ob at MIN 49 for 4 yards (55-E.Wilson).,run,4.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(6:58) (Shotgun) 5-J.Daniels pass short middle to 3-S.Diggs to MIN 42 for 7 yards (2-I.Rodgers).,pass,7.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,"(6:36) (No Huddle) 22-J.Croskey-Merritt left tackle to MIN 43 for -1 yards (44-J.Metellus, 15-D.Turner).",run,-1.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(5:57) 5-J.Daniels sacked at WAS 47 for -10 yards (90-T.Ingram-Dawkins).,pass,-10.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(5:14) (Shotgun) 5-J.Daniels pass short right to 14-A.Williams to MIN 44 for 9 yards (7-B.Murphy).,pass,9.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,"(4:31) 10-T.Way punts 39 yards to MIN 5, Center-69-T.Ott, downed by WAS-69-T.Ott.",punt,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(4:22) 27-J.Mason up the middle to MIN 9 for 4 yards (91-D.Wise; 4-F.Luvu).,run,4.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,"(3:48) 8-K.Cousins pass incomplete short right to 18-J.Jefferson (29-R.Douglas). PENALTY on WAS-29-R.Douglas, Defensive Pass Interference, 12 yards, enforced at MIN 9 - No Play.",no_play,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(3:44) 27-J.Mason right guard to MIN 21 for no gain (93-D.Ekuale).,run,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(3:00) (Shotgun) 8-K.Cousins pass incomplete short left to 18-J.Jefferson.,pass,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(2:57) (Shotgun) 8-K.Cousins pass short right to 14-C.White to MIN 29 for 8 yards (2-A.Robertson).,pass,8.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,"(2:12) 19-B.Thorson punts 51 yards to WAS 20, Center-42-A.DePaola, fair catch by 88-N.DeGennaro. PENALTY on WAS-0-M.Sainristil, Offensive Holding, 10 yards, enforced at WAS 20.",punt,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(2:05) 30-A.Ekeler right tackle to WAS 11 for 1 yard (0-I.Pace).,run,1.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,"(1:43) (No Huddle, Shotgun) 5-J.Daniels pass short middle to 14-A.Williams to WAS 24 for 13 yards (22-H.Smith).",pass,13.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(1:03) (Shotgun) 5-J.Daniels scrambles left tackle to WAS 30 for 6 yards (55-E.Wilson).,run,6.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(:24) 71-A.Wylie reported in as eligible. 22-J.Croskey-Merritt up the middle to WAS 35 for 5 yards (51-B.Cashman).,run,5.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,END QUARTER 1,,,
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(15:00) (Shotgun) 5-J.Daniels pass short right to 85-C.Okonkwo to WAS 48 for 13 yards (2-I.Rodgers; 22-H.Smith).,pass,13.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(14:24) 22-J.Croskey-Merritt right guard pushed ob at MIN 29 for 23 yards (22-H.Smith).,run,23.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(13:49) (Shotgun) 30-A.Ekeler left guard to MIN 25 for 4 yards (61-J.Redmond).,run,4.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(13:16) (Shotgun) 5-J.Daniels pass incomplete short right to 30-A.Ekeler.,pass,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(13:13) (Shotgun) 5-J.Daniels pass incomplete short left to 1-R.White.,pass,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,"(13:08) 47-R.Patterson 43 yard field goal is BLOCKED (95-C.Banks), Center-69-T.Ott, Holder-10-T.Way.",field_goal,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,"(13:01) (Shotgun) PENALTY on MIN-83-D.Culp, False Start, 5 yards, enforced at MIN 33 - No Play.",no_play,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(13:01) (Shotgun) 33-A.Jones left tackle to MIN 35 for 7 yards (25-N.Cross; 91-D.Wise).,run,7.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(12:24) (Shotgun) 8-K.Cousins pass short middle to 18-J.Jefferson to MIN 46 for 11 yards (48-J.Josephs) [95-J.Newton].,pass,11.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(11:37) (Shotgun) 33-A.Jones right guard to 50 for 4 yards (52-S.Styles).,run,4.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,"(11:11) (No Huddle, Shotgun) 33-A.Jones right guard to WAS 48 for 2 yards (96-S.Tuttle).",run,2.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(10:34) (Shotgun) 8-K.Cousins pass short right to 3-J.Addison pushed ob at WAS 42 for 6 yards (25-N.Cross) [92-D.Armstrong].,pass,6.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,"(9:51) (Shotgun) 8-K.Cousins pass short left to 13-T.Felton to WAS 39 for 3 yards (2-A.Robertson). FUMBLES (2-A.Robertson), ball out of bounds at WAS 40. The pass completion was assisted by replay.",pass,2.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(9:34) 8-K.Cousins pass short right to 27-J.Mason to WAS 35 for 5 yards (4-F.Luvu).,pass,5.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(8:55) (Shotgun) 3-J.Addison left end to WAS 37 for -2 yards (2-A.Robertson).,run,-2.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,"(8:14) 16-W.Reichard 55 yard field goal is GOOD, Center-42-A.DePaola, Holder-19-B.Thorson. ** Injury Update: MIN-72-R.Van Demark has returned to the game.",field_goal,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,16-W.Reichard kicks 62 yards from MIN 35 to WAS 3. 1-R.White to WAS 26 for 23 yards (32-C.Chambliss; 41-J.Golday).,kickoff,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(8:04) (Shotgun) 5-J.Daniels pass short middle to 82-B.Sinnott to WAS 45 for 19 yards (44-J.Metellus; 51-B.Cashman).,pass,19.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(7:28) (Shotgun) 22-J.Croskey-Merritt up the middle to WAS 49 for 4 yards (51-B.Cashman).,run,4.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,"(6:51) (Shotgun) 5-J.Daniels scrambles left guard to MIN 49 for 2 yards (51-B.Cashman). PENALTY on WAS-63-L.Patrick, Offensive Holding, 10 yards, enforced at WAS 49 - No Play.",no_play,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(6:24) (Shotgun) 5-J.Daniels sacked at WAS 30 for -9 yards (61-J.Redmond).,pass,-9.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(5:43) (Shotgun) 5-J.Daniels pass short middle to 30-A.Ekeler to WAS 46 for 16 yards (2-I.Rodgers).,pass,16.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,"(5:01) 10-T.Way punts 42 yards to MIN 12, Center-69-T.Ott. 4-M.Price to MIN 12 for no gain (39-J.Reaves).",punt,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(4:51) 27-J.Mason right end to MIN 28 for 16 yards (52-S.Styles).,run,16.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(4:13) (Shotgun) 27-J.Mason up the middle to MIN 30 for 2 yards (96-S.Tuttle).,run,2.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(3:35) 8-K.Cousins pass incomplete short left to 87-T.Hockenson [4-F.Luvu].,pass,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(3:31) (Shotgun) 8-K.Cousins pass incomplete short left to 18-J.Jefferson [45-K.Chaisson].,pass,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,"(3:26) 19-B.Thorson punts 48 yards to WAS 22, Center-42-A.DePaola, fair catch by 88-N.DeGennaro.",punt,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(3:20) 30-A.Ekeler right end to WAS 30 for 8 yards (44-J.Metellus).,run,8.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(2:56) (No Huddle) 5-J.Daniels pass deep left to 14-A.Williams ran ob at MIN 23 for 47 yards (2-I.Rodgers).,pass,47.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,"(2:18) 30-A.Ekeler left end to MIN 27 for -4 yards (52-J.Ward, 0-I.Pace).",run,-4.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(2:00) (Shotgun) 5-J.Daniels pass short middle to 85-C.Okonkwo to MIN 14 for 13 yards (55-E.Wilson). WAS-76-S.Cosmi was injured during the play.,pass,13.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,,,Timeout #1 by WAS at 01:50.,no_play,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(1:50) 71-A.Wylie reported in as eligible. 22-J.Croskey-Merritt up the middle to MIN 15 for -1 yards (51-B.Cashman).,run,-1.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,,,Timeout #1 by MIN at 01:46.,no_play,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,"(1:46) 47-R.Patterson 33 yard field goal is GOOD, Center-69-T.Ott, Holder-10-T.Way.",field_goal,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,47-R.Patterson kicks 64 yards from WAS 35 to MIN 1. 4-M.Price to MIN 25 for 24 yards (58-J.Magee).,kickoff,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(1:38) (Shotgun) 33-A.Jones up the middle to MIN 30 for 5 yards (45-K.Chaisson).,run,5.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,"(1:18) (No Huddle, Shotgun) 33-A.Jones right tackle to MIN 39 for 9 yards (4-F.Luvu; 23-T.Amos).",run,9.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,"(:56) (No Huddle, Shotgun) 8-K.Cousins pass short right to 87-T.Hockenson pushed ob at MIN 45 for 6 yards (4-F.Luvu).",pass,6.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(:52) (Shotgun) 8-K.Cousins pass short left to 3-J.Addison to MIN 46 for 1 yard (29-R.Douglas).,pass,1.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,,,Timeout #2 by MIN at 00:40.,no_play,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(:40) (Shotgun) 8-K.Cousins pass incomplete short right to 3-J.Addison [98-O.Oweh].,pass,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,"(:36) 19-B.Thorson punts 44 yards to WAS 10, Center-42-A.DePaola, fair catch by 88-N.DeGennaro.",punt,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(:29) (Shotgun) 22-J.Croskey-Merritt right guard to WAS 22 for 12 yards (20-C.Demmings).,run,12.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,,,END QUARTER 2,,,
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,16-W.Reichard kicks 60 yards from MIN 35 to WAS 5. 1-R.White to WAS 28 for 23 yards (0-I.Pace).,kickoff,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(14:55) (Shotgun) 5-J.Daniels pass short middle to 82-B.Sinnott to WAS 39 for 11 yards (22-H.Smith). ** Injury Update: WAS-76-S.Cosmi has returned to the game.,pass,11.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(14:34) (No Huddle) 22-J.Croskey-Merritt right end to WAS 46 for 7 yards (51-B.Cashman).,run,7.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(13:51) 71-A.Wylie reported in as eligible. 22-J.Croskey-Merritt right guard to WAS 48 for 2 yards (50-L.Rodriguez; 51-B.Cashman). WAS-74-B.Coleman was injured during the play.,run,2.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(13:27) 22-J.Croskey-Merritt right guard to MIN 41 for 11 yards (44-J.Metellus).,run,11.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,"(12:43) (Shotgun) 5-J.Daniels pass incomplete short right. PENALTY on MIN-61-J.Redmond, Roughing the Passer, 15 yards, enforced at MIN 41 - No Play.",no_play,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(12:36) (Shotgun) 22-J.Croskey-Merritt right tackle to MIN 20 for 6 yards (7-B.Murphy).,run,6.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,"(12:09) (No Huddle, Shotgun) 5-J.Daniels pass short right to 22-J.Croskey-Merritt to MIN 6 for 14 yards (7-B.Murphy).",pass,14.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,,,Timeout #1 by WAS at 11:28.,no_play,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(11:28) (Shotgun) 67-N.Allegretti reported in as eligible. 22-J.Croskey-Merritt right tackle to MIN 1 for 5 yards (51-B.Cashman; 22-H.Smith).,run,5.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,"(10:50) (Shotgun) 22-J.Croskey-Merritt up the middle for 1 yard, TOUCHDOWN. The Replay Official reviewed the runner broke the plane ruling, and the play was Upheld. The ruling on the field stands.",run,1.0,1.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,"47-R.Patterson extra point is GOOD, Center-69-T.Ott, Holder-10-T.Way.",extra_point,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,"47-R.Patterson kicks 43 yards from WAS 35 to MIN 22, short of landing zone. PENALTY on WAS-47-R.Patterson, Kickoff Short of Landing Zone, placed at MIN 40.",kickoff,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(10:46) 8-K.Cousins pass short right to 33-A.Jones to MIN 45 for 5 yards (25-N.Cross).,pass,5.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(10:06) 33-A.Jones right guard to MIN 48 for 3 yards (98-O.Oweh).,run,3.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(9:33) (Shotgun) 8-K.Cousins pass short right to 3-J.Addison to WAS 46 for 6 yards (25-N.Cross).,pass,6.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(8:56) 8-K.Cousins pass short right to 87-T.Hockenson to WAS 39 for 7 yards (29-R.Douglas).,pass,7.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(8:27) 27-J.Mason left end to WAS 29 for 10 yards (25-N.Cross).,run,10.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(7:47) (Shotgun) 8-K.Cousins pass short left to 87-T.Hockenson to WAS 21 for 8 yards (39-J.Reaves).,pass,8.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(7:06) (Shotgun) 27-J.Mason up the middle to WAS 18 for 3 yards (52-S.Styles; 25-N.Cross).,run,3.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(6:25) 33-A.Jones left tackle to WAS 15 for 3 yards (97-T.Settle).,run,3.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,"(5:46) 8-K.Cousins pass short middle to 87-T.Hockenson to WAS 12 for 3 yards (52-S.Styles). FUMBLES (52-S.Styles), RECOVERED by WAS-93-D.Ekuale at WAS 8.",pass,3.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(5:39) 30-A.Ekeler left guard to WAS 9 for 1 yard (52-J.Ward). ** Injury Update: WAS-74-B.Coleman has returned to the game.,run,1.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,"(5:16) (No Huddle, Shotgun) 5-J.Daniels pass incomplete short right.",pass,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(5:10) (Shotgun) 5-J.Daniels pass incomplete deep right to 14-A.Williams.,pass,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,"(5:05) 10-T.Way punts 58 yards to MIN 33, Center-69-T.Ott, fair catch by 4-M.Price.",punt,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(4:58) 4-M.Price right end to MIN 35 for 2 yards (92-D.Armstrong).,run,2.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(4:13) (Shotgun) 8-K.Cousins sacked at MIN 26 for -9 yards (4-F.Luvu).,pass,-9.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(3:27) (Shotgun) 8-K.Cousins pass short middle to 18-J.Jefferson to MIN 31 for 5 yards (2-A.Robertson) [98-O.Oweh].,pass,5.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,"(2:46) 19-B.Thorson punts 46 yards to WAS 23, Center-42-A.DePaola, out of bounds.",punt,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(2:38) (Shotgun) 5-J.Daniels sacked at WAS 18 for -5 yards (15-D.Turner).,pass,-5.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(1:54) (Shotgun) 5-J.Daniels sacked at WAS 16 for -2 yards (0-I.Pace).,pass,-2.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(1:14) (Shotgun) 5-J.Daniels pass short right to 14-A.Williams to WAS 28 for 12 yards (7-B.Murphy; 51-B.Cashman).,pass,12.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,"(:29) 10-T.Way punts 58 yards to MIN 14, Center-69-T.Ott. 4-M.Price to MIN 22 for 8 yards (58-J.Magee; 80-C.Yankoff). PENALTY on MIN-0-I.Pace, Offensive Holding, 7 yards, enforced at MIN 14. Penalty on MIN-20-C.Demmings, Illegal Block Above the Waist, declined.",punt,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(:19) (Shotgun) 27-J.Mason left guard to MIN 13 for 6 yards (25-N.Cross).,run,6.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,END QUARTER 3,,,
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(15:00) 8-K.Cousins pass short left to 87-T.Hockenson to MIN 20 for 7 yards (25-N.Cross).,pass,7.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(14:26) 8-K.Cousins sacked at MIN 9 for -11 yards (98-O.Oweh).,pass,-11.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(13:43) (Shotgun) 8-K.Cousins pass short middle to 33-A.Jones to MIN 17 for 8 yards (0-M.Sainristil).,pass,8.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(13:00) (Shotgun) 8-K.Cousins pass short middle to 31-D.Dallas to MIN 26 for 9 yards (52-S.Styles; 4-F.Luvu) [98-O.Oweh].,pass,9.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,"(12:21) (Punt formation) ** Injury Update: WAS-35-P.Butler has returned to the game. PENALTY on MIN-41-J.Golday, False Start, 5 yards, enforced at MIN 26 - No Play.",no_play,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,"(12:21) 19-B.Thorson punts 63 yards to WAS 16, Center-42-A.DePaola. 88-N.DeGennaro to WAS 23 for 7 yards (5-Z.Vaughn; 85-B.Yurosek). PENALTY on WAS-86-J.Bradley, Illegal Block Above the Waist, 10 yards, enforced at WAS 23.",punt,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(12:11) 22-J.Croskey-Merritt right guard to WAS 16 for 3 yards (99-E.Williams; 50-L.Rodriguez).,run,3.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(11:33) (Shotgun) 5-J.Daniels pass incomplete short right to 82-B.Sinnott (2-I.Rodgers).,pass,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(11:29) (Shotgun) 5-J.Daniels pass short right to 1-R.White to WAS 38 for 22 yards (51-B.Cashman).,pass,22.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(10:42) 22-J.Croskey-Merritt up the middle to WAS 44 for 6 yards (51-B.Cashman).,run,6.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(10:03) (Shotgun) 22-J.Croskey-Merritt left guard to WAS 47 for 3 yards (51-B.Cashman).,run,3.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,"(9:22) (Shotgun) 5-J.Daniels scrambles right end to 50 for 3 yards (2-I.Rodgers). PENALTY on MIN-22-H.Smith, Defensive Holding, 5 yards, enforced at 50.",run,3.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(8:58) (Shotgun) 22-J.Croskey-Merritt right tackle to MIN 40 for 5 yards (55-E.Wilson; 7-B.Murphy).,run,5.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(8:35) (No Huddle) 22-J.Croskey-Merritt left tackle to MIN 33 for 7 yards (55-E.Wilson).,run,7.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(7:56) 71-A.Wylie reported in as eligible. 22-J.Croskey-Merritt left tackle to MIN 21 for 12 yards (44-J.Metellus; 22-H.Smith).,run,12.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(7:15) (Shotgun) 30-A.Ekeler left guard to MIN 22 for -1 yards (51-B.Cashman).,run,-1.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(6:35) (Shotgun) 5-J.Daniels pass incomplete short left to 30-A.Ekeler.,pass,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,"(6:32) (Shotgun) 5-J.Daniels pass short right to 14-A.Williams for 22 yards, TOUCHDOWN.",pass,22.0,1.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,"47-R.Patterson extra point is GOOD, Center-69-T.Ott, Holder-10-T.Way.",extra_point,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,"47-R.Patterson kicks 65 yards from WAS 35 to MIN 0. 4-M.Price to MIN 22 for 22 yards (48-J.Josephs). PENALTY on MIN-45-M.Bredeson, Offensive Holding, 10 yards, enforced at MIN 22.",kickoff,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(6:20) (Shotgun) 33-A.Jones right tackle to MIN 14 for 2 yards (96-S.Tuttle).,run,2.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(5:42) 8-K.Cousins pass short middle to 18-J.Jefferson to MIN 29 for 15 yards (25-N.Cross).,pass,15.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(5:03) 8-K.Cousins pass incomplete deep middle to 3-J.Addison (25-N.Cross).,pass,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(4:56) (Shotgun) 33-A.Jones right tackle to MIN 33 for 4 yards (96-S.Tuttle; 29-R.Douglas).,run,4.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(4:15) (Shotgun) 8-K.Cousins pass incomplete deep right to 18-J.Jefferson (23-T.Amos).,pass,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,"(4:10) 19-B.Thorson punts 58 yards to WAS 9, Center-42-A.DePaola. 88-N.DeGennaro to WAS 15 for 6 yards (31-D.Dallas).",punt,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(3:59) 22-J.Croskey-Merritt right guard to WAS 20 for 5 yards (90-T.Ingram-Dawkins; 0-I.Pace).,run,5.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,,,Timeout #1 by MIN at 03:54.,no_play,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(3:54) 71-A.Wylie reported in as eligible. 22-J.Croskey-Merritt up the middle to WAS 24 for 4 yards (99-E.Williams).,run,4.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,,,Timeout #2 by MIN at 03:48.,no_play,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(3:48) 22-J.Croskey-Merritt up the middle to WAS 24 for no gain (51-B.Cashman).,run,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,,,Timeout #3 by MIN at 03:42.,no_play,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,"(3:42) 10-T.Way punts 70 yards to MIN 6, Center-69-T.Ott, downed by WAS-0-M.Sainristil.",punt,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(3:30) (Shotgun) 8-K.Cousins pass deep left to 87-T.Hockenson to MIN 29 for 23 yards (2-A.Robertson).,pass,23.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,"(3:02) (No Huddle, Shotgun) 8-K.Cousins pass short right to 14-C.White pushed ob at MIN 44 for 15 yards (29-R.Douglas).",pass,15.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(2:55) (Shotgun) 8-K.Cousins pass incomplete short left to 87-T.Hockenson (2-A.Robertson).,pass,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(2:49) (Shotgun) 8-K.Cousins pass short left to 18-J.Jefferson ran ob at MIN 49 for 5 yards.,pass,5.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(2:45) (Shotgun) 8-K.Cousins pass incomplete deep middle to 18-J.Jefferson (39-J.Reaves).,pass,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(2:41) (Shotgun) 8-K.Cousins pass short right to 3-J.Addison to WAS 39 for 12 yards (2-A.Robertson).,pass,12.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,"(2:21) (No Huddle, Shotgun) 8-K.Cousins pass short left to 18-J.Jefferson to WAS 29 for 10 yards (39-J.Reaves).",pass,10.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,"(2:01) (No Huddle, Shotgun) 8-K.Cousins pass short right to 3-J.Addison to WAS 30 for -1 yards (29-R.Douglas).",pass,-1.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,"(1:57) (Shotgun) 8-K.Cousins pass deep right to 4-M.Price pushed ob at WAS 5 for 25 yards (2-A.Robertson) [92-D.Armstrong]. The Replay Official reviewed the runner was out of bounds ruling, and the play was REVERSED. (Shotgun) 8-K.Cousins pass deep right to 4-M.Price to WAS 7 for 23 yards (2-A.Robertson) [92-D.Armstrong].",pass,23.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,,,Timeout #2 by WAS at 01:52. 10-second runoff avoided.,no_play,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,MIN,WAS,(1:52) 8-K.Cousins pass short middle intended for 87-T.Hockenson INTERCEPTED by 45-K.Chaisson (93-D.Ekuale) at WAS 0. 45-K.Chaisson to WAS 2 for 2 yards (3-J.Addison).,pass,0.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(1:47) 22-J.Croskey-Merritt right guard to WAS 7 for 5 yards (55-E.Wilson).,run,5.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(1:02) 5-J.Daniels kneels to WAS 6 for -1 yards.,qb_kneel,-1.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(:36) 5-J.Daniels kneels to WAS 5 for -1 yards.,qb_kneel,-1.0,0.0
+2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,END GAME,,,
