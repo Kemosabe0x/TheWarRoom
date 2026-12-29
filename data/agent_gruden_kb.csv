@@ -40939,6 +40939,171 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_16_NE_NYJ,16,2026-12-27,Sunday,NE,NYJ,(1:21) (Shotgun) 34-L.Larison left tackle to NYJ 46 for 20 yards (27-M.Moore).,run,20.0,0.0
 2026_16_NE_NYJ,16,2026-12-27,Sunday,NE,NYJ,(:45) 34-L.Larison right guard to NYJ 44 for 2 yards (50-T.Reeder; 99-T.Sweat).,run,2.0,0.0
 2026_16_NE_NYJ,16,2026-12-27,Sunday,NE,NYJ,END GAME,,,
+2026_16_NYG_DET,16,2026-12-28,Monday,,,GAME,,,
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,39-J.Bates kicks 64 yards from DET 35 to NYG 1. 26-D.Singletary to NYG 31 for 30 yards (33-S.Vaki).,kickoff,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(14:54) 44-C.Skattebo up the middle to NYG 32 for 1 yard (54-A.McNeill).,run,1.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(14:15) (Shotgun) 29-T.Tracy right end to NYG 40 for 8 yards (31-K.Joseph; 55-D.Barnes). The ball spot was assisted by replay.,run,8.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,"(13:48) 64-A.Stinnie reported in as eligible. 19-J.Winston up the middle to NYG 41 for 1 yard (45-D.White; 32-B.Branch). PENALTY on NYG-67-J.Sills, Offensive Offside, 4 yards, enforced at NYG 40 - No Play.",no_play,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,"(13:25) (Shotgun) 18-J.McCarthy pass short middle to 29-T.Tracy to NYG 44 for 8 yards (32-B.Branch). FUMBLES (32-B.Branch), recovered by NYG-78-A.Thomas at NYG 39.",pass,3.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,"(12:46) 15-J.Stout punts 61 yards to end zone, Center-58-B.Mann, Touchback.",punt,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,"(12:38) 16-J.Goff pass short left to 1-J.Williams to DET 29 for 9 yards (12-C.Hood). New York Giants challenged the pass completion ruling, and the play was Upheld. The ruling on the field stands. (Timeout #1.)",pass,9.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(12:11) 0-J.Gibbs up the middle to DET 34 for 5 yards (52-A.Reese).,run,5.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(11:39) 16-J.Goff pass incomplete short left to 14-A.St. Brown (12-C.Hood) [98-D.Reader].,pass,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(11:34) (Shotgun) 0-J.Gibbs left tackle to DET 43 for 9 yards (52-A.Reese; 12-C.Hood).,run,9.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(10:55) 0-J.Gibbs left end to NYG 44 for 13 yards (8-J.Holland).,run,13.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(10:16) 16-J.Goff pass short right to 87-S.LaPorta to NYG 37 for 7 yards (8-J.Holland).,pass,7.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(9:35) 0-J.Gibbs right guard to NYG 38 for -1 yards (24-A.Washington).,run,-1.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(8:57) (Shotgun) 16-J.Goff pass short right to 87-S.LaPorta to NYG 30 for 8 yards (52-A.Reese).,pass,8.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(8:17) 0-J.Gibbs left guard to NYG 33 for -3 yards (24-A.Washington).,run,-3.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(7:39) (Shotgun) 16-J.Goff pass short right to 0-J.Gibbs pushed ob at NYG 33 for no gain (12-C.Hood).,pass,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(7:12) (Shotgun) 16-J.Goff pass short middle to 33-S.Vaki to NYG 30 for 3 yards (27-T.Nubin) [38-V.Miller].,pass,3.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,"(6:31) 39-J.Bates 48 yard field goal is No Good, Wide Right, Center-49-H.Hatten, Holder-3-J.Fox.",field_goal,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(6:27) (Shotgun) 18-J.McCarthy pass short left to 1-M.Nabers to NYG 48 for 10 yards (21-R.McCreary). The first down was assisted by replay.,pass,10.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(5:46) (Shotgun) 44-C.Skattebo right tackle to DET 45 for 7 yards (53-T.Nowaske).,run,7.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(5:03) 29-T.Tracy up the middle to DET 45 for no gain (98-D.Wonnum).,run,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(4:21) (Shotgun) 29-T.Tracy up the middle to DET 45 for no gain (45-D.White; 32-B.Branch).,run,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(3:35) (Shotgun) 18-J.McCarthy pass short left to 29-T.Tracy to DET 34 for 11 yards (45-D.White; 53-T.Nowaske).,pass,11.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(2:54) (Shotgun) 18-J.McCarthy pass short right to 44-C.Skattebo to DET 32 for 2 yards (52-B.Wagner).,pass,2.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(2:10) (Shotgun) 44-C.Skattebo up the middle to DET 31 for 1 yard (32-B.Branch; 52-B.Wagner).,run,1.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(1:30) (Shotgun) 18-J.McCarthy pass incomplete short middle to 88-M.Fields.,pass,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,"(1:26) 30-B.Sauls 49 yard field goal is No Good, Hit Right Upright, Center-58-B.Mann, Holder-15-J.Stout.",field_goal,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(1:21) 16-J.Goff pass short right to 14-A.St. Brown to DET 49 for 10 yards (8-J.Holland; 98-D.Reader).,pass,10.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(:38) 16-J.Goff pass incomplete short middle to 0-J.Gibbs (97-B.Jamison-Travis).,pass,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(:33) 0-J.Gibbs right guard to 50 for 1 yard (3-A.Carter; 52-A.Reese).,run,1.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,END QUARTER 1,,,
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(15:00) (Shotgun) 16-J.Goff pass incomplete short left to 33-S.Vaki [24-A.Washington].,pass,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,"(14:57) 3-J.Fox punts 50 yards to end zone, Center-49-H.Hatten, Touchback.",punt,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(14:46) (Shotgun) 44-C.Skattebo up the middle to NYG 24 for 4 yards (52-B.Wagner; 31-K.Joseph).,run,4.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,"(14:05) (Shotgun) 18-J.McCarthy pass short left to 1-M.Nabers to NYG 22 for -2 yards (21-R.McCreary). FUMBLES (21-R.McCreary), RECOVERED by DET-91-T.Williams at NYG 24. The Replay Official reviewed the pass completion ruling, and the play was REVERSED. (Shotgun) 18-J.McCarthy pass incomplete short left to 1-M.Nabers (21-R.McCreary).",pass,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(14:00) (Shotgun) 18-J.McCarthy pass incomplete deep right to 1-M.Nabers.,pass,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,"(13:55) 15-J.Stout punts 55 yards to DET 21, Center-58-B.Mann, fair catch by 80-C.Wilson.",punt,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(13:47) 16-J.Goff pass deep left to 14-A.St. Brown pushed ob at NYG 49 for 30 yards (8-J.Holland).,pass,30.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(13:13) (Shotgun) 16-J.Goff pass deep right to 1-J.Williams to NYG 7 for 42 yards (31-N.Jones) [98-D.Reader].,pass,42.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(12:27) 0-J.Gibbs up the middle to NYG 5 for 2 yards (52-A.Reese; 93-S.Harris).,run,2.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(11:48) 68-K.Beachum reported in as eligible. 0-J.Gibbs right tackle to NYG 4 for 1 yard (12-C.Hood). DET-75-C.Hubbard was injured during the play.,run,1.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,"(11:23) (Shotgun) 16-J.Goff pass short middle to 0-J.Gibbs for 4 yards, TOUCHDOWN [98-D.Reader].",pass,4.0,1.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,"39-J.Bates extra point is GOOD, Center-49-H.Hatten, Holder-3-J.Fox.",extra_point,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,"39-J.Bates kicks 65 yards from DET 35 to end zone, Touchback to the NYG 35.",kickoff,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,"(11:19) 18-J.McCarthy pass incomplete short right to 9-I.Likely (45-D.White). PENALTY on NYG-67-J.Sills, Offensive Holding, 10 yards, enforced at NYG 35 - No Play.",no_play,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(11:15) (Shotgun) 18-J.McCarthy scrambles right end to NYG 29 for 4 yards (45-D.White).,run,4.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(10:26) (Shotgun) 18-J.McCarthy pass incomplete short left to 9-I.Likely (32-B.Branch).,pass,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(10:19) (Shotgun) 18-J.McCarthy pass short left to 9-I.Likely to NYG 32 for 3 yards (53-T.Nowaske).,pass,3.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,"(9:42) 15-J.Stout punts 58 yards to DET 10, Center-58-B.Mann, downed by NYG-23-K.Black.",punt,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(9:31) 33-S.Vaki left tackle to DET 12 for 2 yards (3-A.Carter; 99-B.Okoye).,run,2.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(8:55) (Shotgun) 16-J.Goff pass short right to 1-J.Williams to DET 15 for 3 yards (97-B.Jamison-Travis).,pass,3.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(8:18) (Shotgun) 16-J.Goff pass short left to 0-J.Gibbs to DET 13 for -2 yards (22-A.Phillips).,pass,-2.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,"(7:40) 3-J.Fox punts 50 yards to NYG 37, Center-49-H.Hatten, downed by DET-49-H.Hatten.",punt,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(7:31) 29-T.Tracy up the middle to NYG 42 for 5 yards (53-T.Nowaske; 40-K.Britt). NYG-65-F.Mauigoa was injured during the play.,run,5.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(6:58) (Shotgun) 29-T.Tracy up the middle to NYG 48 for 6 yards (32-B.Branch; 45-D.White).,run,6.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(6:18) 18-J.McCarthy pass short left to 9-I.Likely pushed ob at DET 35 for 17 yards (23-R.Ya-Sin).,pass,17.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(5:41) (Shotgun) 29-T.Tracy right tackle to DET 31 for 4 yards (8-D.Moore).,run,4.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(5:02) (Shotgun) 1-M.Nabers right end pushed ob at DET 29 for 2 yards (45-D.White).,run,2.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(4:35) 18-J.McCarthy pass short right to 9-I.Likely to DET 27 for 2 yards (99-A.Hassanein).,pass,2.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,,,Timeout #2 by NYG at 03:58.,no_play,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,"(3:58) (Shotgun) 18-J.McCarthy pass incomplete short middle to 9-I.Likely (55-D.Barnes, 21-R.McCreary). ** Injury Update: NYG-65-F.Mauigoa has returned to the game.",pass,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(3:53) 0-J.Gibbs right tackle to DET 30 for 3 yards (98-D.Reader).,run,3.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(3:17) 16-J.Goff pass incomplete short middle to 0-J.Gibbs.,pass,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(3:12) (Shotgun) 16-J.Goff pass deep middle to 14-A.St. Brown ran ob at NYG 40 for 30 yards (12-C.Hood).,pass,30.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(2:34) (Shotgun) 0-J.Gibbs up the middle to NYG 35 for 5 yards (99-B.Okoye; 97-B.Jamison-Travis).,run,5.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(2:00) (Shotgun) 16-J.Goff pass short middle to 1-J.Williams to NYG 20 for 15 yards (23-K.Black).,pass,15.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,"(1:16) 0-J.Gibbs left tackle for 20 yards, TOUCHDOWN.",run,20.0,1.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,"39-J.Bates extra point is GOOD, Center-49-H.Hatten, Holder-3-J.Fox.",extra_point,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,39-J.Bates kicks 61 yards from DET 35 to NYG 4. 26-D.Singletary to NYG 24 for 20 yards (33-S.Vaki).,kickoff,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(1:04) (Shotgun) 18-J.McCarthy pass short left to 88-M.Fields to NYG 33 for 9 yards (4-D.Reed).,pass,9.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,"(:40) (No Huddle, Shotgun) 18-J.McCarthy pass incomplete short middle to 1-M.Nabers.",pass,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(:33) (Shotgun) 29-T.Tracy up the middle to NYG 35 for 2 yards (32-B.Branch; 55-D.Barnes).,run,2.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,,,Timeout #3 by NYG at 00:28.,no_play,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(:28) (Shotgun) 18-J.McCarthy pass deep right to 1-M.Nabers ran ob at DET 42 for 23 yards [55-D.Barnes].,pass,23.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,"(:20) (Shotgun) 18-J.McCarthy pass deep right to 81-J.Hyatt to DET 3 for 39 yards (23-R.Ya-Sin; 36-C.Clark). The Replay Official reviewed the pass completion ruling, and the play was Upheld. The ruling on the field stands.",pass,39.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,,,Timeout #1 by DET at 00:02.,no_play,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(:02) (Shotgun) 18-J.McCarthy scrambles right end to DET 2 for 1 yard (32-B.Branch; 55-D.Barnes). DET-32-B.Branch was injured during the play. NYG-18-J.McCarthy was injured during the play.,run,1.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,,,END QUARTER 2,,,
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,30-B.Sauls kicks 62 yards from NYG 35 to DET 3. 33-S.Vaki to DET 31 for 28 yards (46-Z.Barnes; 28-E.Campbell).,kickoff,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(14:55) 0-J.Gibbs up the middle to DET 30 for -1 yards (52-A.Reese). ** Injury Update: DET-75-C.Hubbard has returned to the game.,run,-1.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(14:14) (Shotgun) 16-J.Goff pass incomplete short middle to 87-S.LaPorta (41-M.McFadden).,pass,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,"(14:11) (Shotgun) 16-J.Goff sacked at DET 17 for -13 yards (52-A.Reese). Penalty on DET-87-S.LaPorta, Offensive Holding, declined.",pass,-13.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,"(13:57) 3-J.Fox punts 48 yards to NYG 35, Center-49-H.Hatten, fair catch by 80-X.Gipson.",punt,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(13:50) (Shotgun) 18-J.McCarthy pass short right to 80-X.Gipson to NYG 38 for 3 yards (23-R.Ya-Sin). ** Injury Update: NYG-18-J.McCarthy has returned to the game. ** Injury Update: DET-93-T.Lacy has returned to the game.,pass,3.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(13:10) (Shotgun) 18-J.McCarthy pass short left to 1-M.Nabers to NYG 39 for 1 yard (53-T.Nowaske).,pass,1.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(12:26) (Shotgun) 18-J.McCarthy pass incomplete short right to 1-M.Nabers.,pass,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,"(12:23) 15-J.Stout punts 48 yards to DET 13, Center-58-B.Mann. 80-C.Wilson to DET 13 for no gain (28-E.Campbell).",punt,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(12:14) 16-J.Goff pass short middle to 0-J.Gibbs to DET 21 for 8 yards (54-M.Harrison).,pass,8.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(11:37) 0-J.Gibbs right guard to DET 22 for 1 yard (54-M.Harrison; 41-M.McFadden).,run,1.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(11:00) 0-J.Gibbs left tackle to DET 27 for 5 yards (8-J.Holland).,run,5.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(10:18) 0-J.Gibbs left tackle to DET 27 for no gain (3-A.Carter).,run,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(9:41) (Shotgun) 33-S.Vaki left tackle to DET 32 for 5 yards (24-A.Washington).,run,5.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,"(9:02) (Shotgun) 16-J.Goff pass incomplete deep left to 14-A.St. Brown (8-J.Holland). PENALTY on NYG-52-A.Reese, Defensive Offside, 5 yards, enforced at DET 32 - No Play.",no_play,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(8:56) 16-J.Goff pass short left to 33-S.Vaki to DET 42 for 5 yards (24-A.Washington).,pass,5.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(8:17) 16-J.Goff pass short middle to 33-S.Vaki to NYG 49 for 9 yards (22-A.Phillips).,pass,9.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,"(7:37) 0-J.Gibbs up the middle to 50 for -1 yards (91-D.Alexander, 54-M.Harrison).",run,-1.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,"(7:00) (Shotgun) 16-J.Goff pass short left to 0-J.Gibbs to NYG 42 for 8 yards (41-M.McFadden; 24-A.Washington). PENALTY on DET-68-K.Beachum, Offensive Holding, 10 yards, enforced at 50 - No Play.",no_play,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,"(6:34) (Shotgun) PENALTY on NYG-99-B.Okoye, Encroachment, 5 yards, enforced at DET 40 - No Play.",no_play,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(6:19) (Shotgun) 0-J.Gibbs right end to DET 48 for 3 yards (52-A.Reese).,run,3.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(5:34) (Shotgun) 16-J.Goff pass short right to 80-C.Wilson to NYG 49 for 3 yards (24-A.Washington).,pass,3.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,"(4:52) 3-J.Fox punts 39 yards to NYG 10, Center-49-H.Hatten, fair catch by 80-X.Gipson.",punt,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(4:45) 44-C.Skattebo up the middle to NYG 13 for 3 yards (98-D.Wonnum).,run,3.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(3:59) 18-J.McCarthy pass short right to 44-C.Skattebo to NYG 18 for 5 yards (23-R.Ya-Sin).,pass,5.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(3:13) (Shotgun) 18-J.McCarthy pass incomplete short right to 88-M.Fields (5-C.Izien) [55-D.Barnes].,pass,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,"(3:05) 15-J.Stout punts 62 yards to DET 20, Center-58-B.Mann. 80-C.Wilson to DET 35 for 15 yards (46-Z.Barnes; 28-E.Campbell).",punt,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,"(2:52) 16-J.Goff pass short middle to 33-S.Vaki to DET 43 for 8 yards (52-A.Reese) [3-A.Carter]. PENALTY on DET-68-K.Beachum, Offensive Holding, 10 yards, enforced at DET 35 - No Play.",no_play,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(2:31) (Shotgun) 16-J.Goff pass deep left to 80-C.Wilson to DET 44 for 19 yards (8-J.Holland) [3-A.Carter].,pass,19.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(1:53) 0-J.Gibbs up the middle to DET 43 for -1 yards (24-A.Washington).,run,-1.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,"(1:14) (Shotgun) 0-J.Gibbs right tackle to DET 48 for 5 yards (5-K.Thibodeaux; 8-J.Holland). New York Giants challenged the runner was down by contact ruling, and the play was REVERSED. (Shotgun) 0-J.Gibbs right tackle to DET 48 for 5 yards (5-K.Thibodeaux; 8-J.Holland). FUMBLES (5-K.Thibodeaux), RECOVERED by NYG-5-K.Thibodeaux at DET 48.",run,5.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(1:06) (Shotgun) 29-T.Tracy right tackle to DET 43 for 5 yards (55-D.Barnes).,run,5.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(:23) (Shotgun) 26-D.Singletary left end to DET 35 for 8 yards (21-R.McCreary).,run,8.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,END QUARTER 3,,,
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,"(15:00) PENALTY on NYG, Delay of Game, 5 yards, enforced at DET 35 - No Play.",no_play,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,"(15:00) 18-J.McCarthy pass deep left to 9-I.Likely for 40 yards, TOUCHDOWN.",pass,40.0,1.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,"30-B.Sauls extra point is GOOD, Center-58-B.Mann, Holder-15-J.Stout.",extra_point,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,30-B.Sauls kicks 62 yards from NYG 35 to DET 3. 33-S.Vaki to DET 27 for 24 yards (46-Z.Barnes).,kickoff,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(14:48) 0-J.Gibbs right tackle to DET 38 for 11 yards (5-K.Thibodeaux).,run,11.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(14:07) 16-J.Goff pass incomplete deep middle to 14-A.St. Brown (8-J.Holland).,pass,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(14:01) 0-J.Gibbs right tackle to DET 44 for 6 yards (41-M.McFadden).,run,6.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(13:16) (Shotgun) 16-J.Goff pass short middle to 1-J.Williams to NYG 45 for 11 yards (24-A.Washington; 31-N.Jones).,pass,11.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(12:32) 0-J.Gibbs right tackle to NYG 36 for 9 yards (8-J.Holland).,run,9.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,"(11:50) (Shotgun) 16-J.Goff sacked at NYG 44 for -8 yards (3-A.Carter). FUMBLES (3-A.Carter) [3-A.Carter], RECOVERED by NYG-96-D.Smoot at NYG 45.",pass,-9.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(11:45) 29-T.Tracy left tackle to NYG 47 for 2 yards (45-D.White).,run,2.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,"(11:02) 18-J.McCarthy pass incomplete deep left to 9-I.Likely. PENALTY on DET-4-D.Reed, Defensive Pass Interference, 25 yards, enforced at NYG 47 - No Play.",no_play,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,"(10:56) (Shotgun) 26-D.Singletary left end to DET 27 for 1 yard (93-T.Lacy; 5-C.Izien). FUMBLES (93-T.Lacy), and recovers at DET 26.",run,2.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(10:14) 18-J.McCarthy pass incomplete short right to 9-I.Likely (53-T.Nowaske).,pass,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(10:07) (Shotgun) 18-J.McCarthy pass incomplete deep left to 88-M.Fields (4-D.Reed).,pass,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,"(10:02) 30-B.Sauls 44 yard field goal is GOOD, Center-58-B.Mann, Holder-15-J.Stout.",field_goal,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,30-B.Sauls kicks 62 yards from NYG 35 to DET 3. 33-S.Vaki to DET 22 for 19 yards (27-T.Nubin).,kickoff,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(9:53) 16-J.Goff pass incomplete deep left to 14-A.St. Brown.,pass,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(9:47) 16-J.Goff pass short right to 1-J.Williams pushed ob at DET 36 for 14 yards (12-C.Hood).,pass,14.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(9:06) 33-S.Vaki right end to DET 39 for 3 yards (24-A.Washington; 97-B.Jamison-Travis). NYG-98-D.Reader was injured during the play.,run,3.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(8:42) (Shotgun) 16-J.Goff pass short right to 87-S.LaPorta to DET 49 for 10 yards (52-A.Reese).,pass,10.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(8:05) 16-J.Goff pass short right to 89-B.Wright to NYG 48 for 3 yards (52-A.Reese).,pass,3.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(7:26) 16-J.Goff pass short middle to 14-A.St. Brown to NYG 32 for 16 yards (8-J.Holland).,pass,16.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(6:47) (Shotgun) 0-J.Gibbs left tackle to NYG 29 for 3 yards (52-A.Reese; 12-C.Hood).,run,3.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(6:06) (Shotgun) 16-J.Goff pass deep middle to 14-A.St. Brown to NYG 11 for 18 yards (22-A.Phillips).,pass,18.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(5:21) 1-J.Williams left end to NYG 5 for 6 yards (41-M.McFadden). ** Injury Update: NYG-98-D.Reader has returned to the game.,run,6.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,"(4:36) 0-J.Gibbs left end to NYG 6 for -1 yards (93-S.Harris, 98-D.Reader).",run,-1.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,"(4:02) 16-J.Goff sacked at NYG 16 for -10 yards (8-J.Holland). FUMBLES (8-J.Holland) [8-J.Holland], recovered by DET-79-L.Borom at NYG 19.",pass,-13.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,"(3:14) 39-J.Bates 37 yard field goal is GOOD, Center-49-H.Hatten, Holder-3-J.Fox.",field_goal,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,39-J.Bates kicks 64 yards from DET 35 to NYG 1. 26-D.Singletary to NYG 26 for 25 yards (33-S.Vaki).,kickoff,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(3:05) (Shotgun) 29-T.Tracy left end to NYG 28 for 2 yards (21-R.McCreary).,run,2.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,"(2:31) (No Huddle, Shotgun) 18-J.McCarthy sacked at NYG 17 for -11 yards (54-A.McNeill).",pass,-11.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(2:00) (Shotgun) 18-J.McCarthy pass incomplete deep middle to 9-I.Likely (21-R.McCreary).,pass,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,"(1:54) 15-J.Stout punts 60 yards to DET 23, Center-58-B.Mann. 80-C.Wilson to DET 27 for 4 yards (51-J.Kelly).",punt,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(1:44) 0-J.Gibbs left end to DET 27 for no gain (98-D.Reader).,run,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,,,Timeout #1 by NYG at 01:40.,no_play,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(1:40) 25-J.Saylors left guard to DET 30 for 3 yards (3-A.Carter).,run,3.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,,,Timeout #2 by NYG at 01:36.,no_play,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,(1:36) (Shotgun) 16-J.Goff pass incomplete short right to 14-A.St. Brown.,pass,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,DET,NYG,"(1:33) 3-J.Fox punts 60 yards to NYG 10, Center-49-H.Hatten, fair catch by 80-X.Gipson.",punt,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(1:26) (Shotgun) 18-J.McCarthy pass short middle to 9-I.Likely to NYG 18 for 8 yards (21-R.McCreary; 55-D.Barnes).,pass,8.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,"(1:04) (No Huddle, Shotgun) 18-J.McCarthy pass short right to 81-J.Hyatt pushed ob at NYG 24 for 6 yards (30-K.Dorsey).",pass,6.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(:58) (Shotgun) 18-J.McCarthy sacked at NYG 16 for -8 yards (sack split by 45-D.White and 28-A.Cisco).,pass,-8.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,"(:35) (No Huddle, Shotgun) 18-J.McCarthy pass incomplete deep left to 1-M.Nabers (4-D.Reed) [98-D.Wonnum]. NYG-18-J.McCarthy was injured during the play.",pass,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,,,Timeout #1 by DET at 00:28.,no_play,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(:28) (Shotgun) 18-J.McCarthy pass incomplete short right to 29-T.Tracy.,pass,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(:24) 19-J.Winston pass short middle to 9-I.Likely to NYG 37 for 21 yards (45-D.White).,pass,21.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,,,Timeout #3 by NYG at 00:15.,no_play,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,"(:15) (Shotgun) 19-J.Winston pass short left to 9-I.Likely pushed ob at NYG 42 for 5 yards (55-D.Barnes). The Replay Official reviewed the runner was out of bounds ruling, and the play was REVERSED. (Shotgun) 19-J.Winston pass short left to 9-I.Likely to NYG 42 for 5 yards (55-D.Barnes). 10-second runoff.",pass,5.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,,,Timeout #2 by DET at 00:02.,no_play,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,(:02) (Shotgun) 19-J.Winston pass incomplete deep middle (36-C.Clark).,pass,0.0,0.0
+2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,END GAME,,,
 2026_16_SF_KC,16,2026-12-27,Sunday,,,GAME,,,
 2026_16_SF_KC,16,2026-12-27,Sunday,SF,KC,"25-J.Tucker kicks 65 yards from KC 35 to end zone, Touchback to the SF 35.",kickoff,0.0,0.0
 2026_16_SF_KC,16,2026-12-27,Sunday,SF,KC,(15:00) (Shotgun) 13-B.Purdy pass short right to 85-G.Kittle to SF 40 for 5 yards (17-A.Gilman).,pass,5.0,0.0
