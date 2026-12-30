@@ -40935,9 +40935,9 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_16_NE_NYJ,16,2026-12-27,Sunday,NYJ,NE,"(2:32) 19-J.Sanders 35 yard field goal is GOOD, Center-42-T.Hennessy, Holder-14-A.McNamara.",field_goal,0.0,0.0
 2026_16_NE_NYJ,16,2026-12-27,Sunday,NE,NYJ,47-A.Beck kicks 65 yards from NYJ 35 to NE 0. 9-C.Kiner to NE 29 for 29 yards (6-D.Belton).,kickoff,0.0,0.0
 2026_16_NE_NYJ,16,2026-12-27,Sunday,NE,NYJ,(2:22) 9-C.Kiner right tackle to NE 34 for 5 yards (50-T.Reeder).,run,5.0,0.0
-2026_16_NE_NYJ,16,2026-12-27,Sunday,NE,NYJ,(2:00) 9-C.Kiner left end to NE 34 for no gain (41-M.McCrary-Ball; 21-B.Stephens).,run,0.0,0.0
+2026_16_NE_NYJ,16,2026-12-27,Sunday,NE,NYJ,(2:00) 9-C.Kiner left end to NE 34 for no gain (21-B.Stephens).,run,0.0,0.0
 2026_16_NE_NYJ,16,2026-12-27,Sunday,NE,NYJ,(1:21) (Shotgun) 34-L.Larison left tackle to NYJ 46 for 20 yards (27-M.Moore).,run,20.0,0.0
-2026_16_NE_NYJ,16,2026-12-27,Sunday,NE,NYJ,(:45) 34-L.Larison right guard to NYJ 44 for 2 yards (50-T.Reeder; 99-T.Sweat).,run,2.0,0.0
+2026_16_NE_NYJ,16,2026-12-27,Sunday,NE,NYJ,(:45) 34-L.Larison right guard to NYJ 44 for 2 yards (99-T.Sweat).,run,2.0,0.0
 2026_16_NE_NYJ,16,2026-12-27,Sunday,NE,NYJ,END GAME,,,
 2026_16_NYG_DET,16,2026-12-28,Monday,,,GAME,,,
 2026_16_NYG_DET,16,2026-12-28,Monday,NYG,DET,39-J.Bates kicks 64 yards from DET 35 to NYG 1. 26-D.Singletary to NYG 31 for 30 yards (33-S.Vaki).,kickoff,0.0,0.0
@@ -41257,7 +41257,7 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_16_SF_KC,16,2026-12-27,Sunday,SF,KC,(2:56) (Shotgun) 13-B.Purdy pass short right to 23-C.McCaffrey to SF 30 for 5 yards (32-N.Bolton).,pass,5.0,0.0
 2026_16_SF_KC,16,2026-12-27,Sunday,SF,KC,"(2:35) (No Huddle, Shotgun) 13-B.Purdy sacked at SF 20 for -10 yards (29-X.Nwankpa).",pass,-10.0,0.0
 2026_16_SF_KC,16,2026-12-27,Sunday,SF,KC,"(2:06) (No Huddle, Shotgun) 13-B.Purdy pass short left to 11-D.Robinson to SF 30 for 10 yards (5-M.Delane). PENALTY on SF-11-D.Robinson, Offensive Pass Interference, 10 yards, enforced at SF 20 - No Play.",no_play,0.0,0.0
-2026_16_SF_KC,16,2026-12-27,Sunday,SF,KC,"(1:56) (Shotgun) 13-B.Purdy sacked at SF 5 for -5 yards (97-A.Gillotte). Kansas City challenged the passer was down by contact ruling, and the play was REVERSED. (Shotgun) 13-B.Purdy sacked at SF 5 for -5 yards (97-A.Gillotte). FUMBLES (97-A.Gillotte) [97-A.Gillotte], touched at SF 5, RECOVERED by KC-23-D.Tranquill at SF 4.",pass,-5.0,0.0
+2026_16_SF_KC,16,2026-12-27,Sunday,SF,KC,"(1:56) (Shotgun) 13-B.Purdy sacked at SF 5 for -5 yards (97-A.Gillotte). The Replay Official reviewed the passer was down by contact ruling, and the play was REVERSED. (Shotgun) 13-B.Purdy sacked at SF 5 for -5 yards (97-A.Gillotte). FUMBLES (97-A.Gillotte) [97-A.Gillotte], touched at SF 5, RECOVERED by KC-23-D.Tranquill at SF 4.",pass,-5.0,0.0
 2026_16_SF_KC,16,2026-12-27,Sunday,KC,SF,(1:50) 15-P.Mahomes kneels to SF 5 for -1 yards.,qb_kneel,-1.0,0.0
 2026_16_SF_KC,16,2026-12-27,Sunday,KC,SF,(1:10) 15-P.Mahomes kneels to SF 6 for -1 yards.,qb_kneel,-1.0,0.0
 2026_16_SF_KC,16,2026-12-27,Sunday,KC,SF,(:33) 15-P.Mahomes kneels to SF 7 for -1 yards.,qb_kneel,-1.0,0.0
