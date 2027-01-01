@@ -41760,3 +41760,196 @@ game_id,week,game_date,day_of_week,posteam,defteam,desc,play_type,yards_gained,t
 2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(1:02) 5-J.Daniels kneels to WAS 6 for -1 yards.,qb_kneel,-1.0,0.0
 2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,(:36) 5-J.Daniels kneels to WAS 5 for -1 yards.,qb_kneel,-1.0,0.0
 2026_16_WAS_MIN,16,2026-12-26,Saturday,WAS,MIN,END GAME,,,
+2026_17_BAL_CIN,17,2026-12-31,Thursday,,,GAME,,,
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,2-E.McPherson kicks 61 yards from CIN 35 to BAL 4. 18-D.Duvernay to BAL 24 for 20 yards (43-J.Giles-Harris).,kickoff,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(14:56) (Shotgun) 11-J.Brissett pass short right to 4-Z.Flowers to BAL 33 for 9 yards (53-B.Mafe).,pass,9.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(14:18) (Shotgun) 22-D.Henry left guard to BAL 49 for 16 yards (6-B.Cook; 38-D.Ivey).,run,16.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(13:39) 43-J.Hill left end to BAL 49 for no gain (53-B.Mafe).,run,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(13:00) (Shotgun) 11-J.Brissett pass short left to 89-M.Andrews to CIN 43 for 8 yards (44-D.Knight; 38-D.Ivey).,pass,8.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(12:17) (Shotgun) 43-J.Hill right guard to CIN 42 for 1 yard (49-B.Carter).,run,1.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,"(11:34) 22-D.Henry right tackle to CIN 44 for -2 yards (38-D.Ivey, 27-J.Battle).",run,-2.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(11:29) 9-J.Burrow pass short left to 86-C.Young to BAL 48 for 8 yards (0-R.Smith).,pass,8.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(10:53) (Shotgun) 9-J.Burrow pass short left to 5-T.Higgins to BAL 45 for 3 yards (24-M.Starks).,pass,3.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(10:17) (Shotgun) 9-J.Burrow pass short right to 5-T.Higgins to BAL 36 for 9 yards (27-T.Tampa; 36-R.Jenkins).,pass,9.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(9:39) (Shotgun) 34-S.Perine right guard to BAL 34 for 2 yards (98-T.Jones; 24-M.Starks).,run,2.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(9:00) (Shotgun) 34-S.Perine left guard to BAL 28 for 6 yards (36-R.Jenkins; 24-M.Starks).,run,6.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(8:22) (Shotgun) 9-J.Burrow pass incomplete short right to 1-J.Chase.,pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(8:15) (Shotgun) 9-J.Burrow pass short middle to 88-M.Gesicki to BAL 16 for 12 yards (25-K.Wallace) [32-T.Simpson].,pass,12.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(7:30) (Shotgun) 30-C.Brown left tackle to BAL 13 for 3 yards (92-N.Madubuike).,run,3.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(6:46) (Shotgun) 9-J.Burrow pass incomplete short right to 5-T.Higgins (27-T.Tampa).,pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,"(6:41) (Shotgun) 9-J.Burrow pass short right to 1-J.Chase for 13 yards, TOUCHDOWN.",pass,13.0,1.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,"2-E.McPherson extra point is GOOD, Center-46-W.Wagner, Holder-8-R.Rehkow.",extra_point,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,2-E.McPherson kicks 62 yards from CIN 35 to BAL 3. 18-D.Duvernay to BAL 25 for 22 yards (43-J.Giles-Harris; 48-B.Dupree).,kickoff,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(6:27) (Shotgun) 11-J.Brissett pass incomplete short left to 6-J.Lane (38-D.Ivey) [97-D.Lawrence].,pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(6:24) (Shotgun) 11-J.Brissett pass incomplete short middle to 4-Z.Flowers.,pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(6:21) (Shotgun) 11-J.Brissett pass incomplete short middle to 82-G.Larvadain.,pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,"(6:14) 30-R.Eckley punts 34 yards to CIN 41, Center-46-N.Moore, out of bounds.",punt,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(6:07) (Shotgun) 30-C.Brown right guard to CIN 44 for 3 yards (98-T.Jones; 40-T.Buchanan).,run,3.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(5:30) (Shotgun) 9-J.Burrow pass short left to 30-C.Brown pushed ob at CIN 48 for 4 yards (0-R.Smith).,pass,4.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(4:52) (Shotgun) 9-J.Burrow pass short middle to 5-T.Higgins to BAL 35 for 17 yards (24-M.Starks).,pass,17.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(4:11) (Shotgun) 9-J.Burrow pass incomplete deep middle to 1-J.Chase.,pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(4:04) (Shotgun) 9-J.Burrow sacked at BAL 47 for -12 yards (92-N.Madubuike).,pass,-12.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(3:20) (Shotgun) 9-J.Burrow pass short right to 30-C.Brown to BAL 44 for 3 yards (25-K.Wallace).,pass,3.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,"(2:44) 8-R.Rehkow punts 33 yards to BAL 11, Center-46-W.Wagner, fair catch by 18-D.Duvernay.",punt,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,"(2:38) PENALTY on BAL-76-C.Vinson, False Start, 5 yards, enforced at BAL 11 - No Play.",no_play,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(2:38) (Shotgun) 43-J.Hill left end ran ob at BAL 11 for 5 yards (49-B.Carter).,run,5.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(2:05) 11-J.Brissett pass short left to 88-M.Hibner pushed ob at BAL 37 for 26 yards (49-B.Carter).,pass,26.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(1:30) 22-D.Henry left end to BAL 42 for 5 yards (93-J.Allen).,run,5.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(:51) 11-J.Brissett pass deep middle to 4-Z.Flowers to CIN 37 for 21 yards (44-D.Knight).,pass,21.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(:10) (Shotgun) 11-J.Brissett pass deep right to 88-M.Hibner to CIN 9 for 28 yards (27-J.Battle).,pass,28.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,END QUARTER 1,,,
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,"(15:00) 22-D.Henry right tackle for 9 yards, TOUCHDOWN. CIN-6-B.Cook was injured during the play.",run,9.0,1.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,"33-T.Loop extra point is GOOD, Center-46-N.Moore, Holder-30-R.Eckley.",extra_point,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,33-T.Loop kicks 64 yards from BAL 35 to CIN 1. 81-D.Meyers to CIN 38 for 37 yards (33-T.Loop).,kickoff,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(14:51) 34-S.Perine right tackle to CIN 41 for 3 yards (24-M.Starks; 98-T.Jones).,run,3.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(14:10) (Shotgun) 34-S.Perine right guard to CIN 45 for 4 yards (25-K.Wallace; 0-R.Smith).,run,4.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(13:32) (Shotgun) 9-J.Burrow pass incomplete short left to 30-C.Brown (9-Z.Young).,pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,"(13:26) 8-R.Rehkow punts 55 yards to end zone, Center-46-W.Wagner, Touchback.",punt,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(13:19) 43-J.Hill right end to BAL 21 for 1 yard (92-B.Hill; 53-B.Mafe).,run,1.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(12:39) (Shotgun) 11-J.Brissett pass short left to 22-D.Henry to BAL 29 for 8 yards (28-J.Newton).,pass,8.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(11:55) 43-J.Hill left guard to BAL 31 for 2 yards (92-B.Hill).,run,2.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(11:13) 11-J.Brissett pass short left to 6-J.Lane to BAL 40 for 9 yards (38-D.Ivey).,pass,9.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(10:35) 4-Z.Flowers left end to CIN 21 for 39 yards (0-D.Turner; 37-P.Jules).,run,39.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(9:47) (Shotgun) 11-J.Brissett pass short left to 43-J.Hill pushed ob at CIN 22 for -1 yards (38-D.Ivey).,pass,-1.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(9:20) (Shotgun) 43-J.Hill up the middle to CIN 13 for 9 yards (27-J.Battle; 38-D.Ivey).,run,9.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(8:38) (Shotgun) 43-J.Hill left guard to CIN 13 for no gain (93-J.Allen; 27-J.Battle).,run,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,"(8:00) 33-T.Loop 31 yard field goal is GOOD, Center-46-N.Moore, Holder-30-R.Eckley.",field_goal,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,33-T.Loop kicks 62 yards from BAL 35 to CIN 3. 81-D.Meyers to CIN 24 for 21 yards (56-K.Rucker).,kickoff,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,"(7:51) (Shotgun) 9-J.Burrow pass incomplete short left to 1-J.Chase (32-T.Simpson, 27-T.Tampa).",pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(7:46) (Shotgun) 9-J.Burrow pass incomplete deep right to 86-C.Young.,pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(7:38) (Shotgun) 9-J.Burrow pass deep right to 5-T.Higgins pushed ob at CIN 46 for 22 yards (27-T.Tampa).,pass,22.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(7:00) (Shotgun) 9-J.Burrow pass short right to 1-J.Chase to BAL 47 for 7 yards (2-N.Wiggins).,pass,7.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(6:20) 86-C.Young right end to BAL 37 for 10 yards (2-N.Wiggins).,run,10.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(5:40) (Shotgun) 9-J.Burrow pass incomplete short right to 1-J.Chase.,pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(5:37) (Shotgun) 9-J.Burrow scrambles up the middle to BAL 35 for 2 yards (93-C.Campbell).,run,2.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(4:53) (Shotgun) 9-J.Burrow pass incomplete short middle to 34-S.Perine.,pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,"(4:48) 2-E.McPherson 53 yard field goal is GOOD, Center-46-W.Wagner, Holder-8-R.Rehkow.",field_goal,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,2-E.McPherson kicks 62 yards from CIN 35 to BAL 3. 18-D.Duvernay pushed ob at BAL 26 for 23 yards (22-R.Yeast).,kickoff,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(4:39) 22-D.Henry right tackle to BAL 32 for 6 yards (42-O.Burks; 27-J.Battle).,run,6.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(3:57) (Shotgun) 11-J.Brissett pass short right to 88-M.Hibner pushed ob at BAL 44 for 12 yards (38-D.Ivey).,pass,12.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(3:23) (Shotgun) 11-J.Brissett pass short left to 4-Z.Flowers to CIN 31 for 25 yards (37-P.Jules).,pass,25.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(2:39) 22-D.Henry left guard to CIN 27 for 4 yards (92-B.Hill).,run,4.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(2:00) (Shotgun) 11-J.Brissett pass short right to 43-J.Hill to CIN 17 for 10 yards (38-D.Ivey).,pass,10.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,,,Timeout #1 by CIN at 01:53.,no_play,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,"(1:53) 22-D.Henry left tackle for 17 yards, TOUCHDOWN.",run,17.0,1.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,"33-T.Loop extra point is GOOD, Center-46-N.Moore, Holder-30-R.Eckley.",extra_point,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,"33-T.Loop kicks 61 yards from BAL 35 to CIN 4. 81-D.Meyers to CIN 30 for 26 yards (97-E.Burke; 56-K.Rucker). PENALTY on BAL-56-K.Rucker, Illegal Formation, 5 yards, enforced at CIN 30.",kickoff,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(1:42) (Shotgun) 9-J.Burrow pass short left to 30-C.Brown to CIN 41 for 6 yards (40-T.Buchanan; 0-R.Smith).,pass,6.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,"(1:21) (No Huddle, Shotgun) 9-J.Burrow pass deep right to 5-T.Higgins to BAL 21 for 38 yards (27-T.Tampa).",pass,38.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,"(:52) (No Huddle, Shotgun) 9-J.Burrow pass short right to 88-M.Gesicki pushed ob at BAL 16 for 5 yards (40-T.Buchanan).",pass,5.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(:49) (Shotgun) 9-J.Burrow pass incomplete short left to 1-J.Chase (2-N.Wiggins).,pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(:44) (Shotgun) 9-J.Burrow pass short middle to 34-S.Perine to BAL 7 for 9 yards (0-R.Smith).,pass,9.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,,,Timeout #2 by CIN at 00:29.,no_play,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,"(:29) (Shotgun) 9-J.Burrow pass short middle to 1-J.Chase for 7 yards, TOUCHDOWN.",pass,7.0,1.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,"2-E.McPherson extra point is GOOD, Center-46-W.Wagner, Holder-8-R.Rehkow.",extra_point,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,2-E.McPherson kicks 56 yards from CIN 35 to BAL 9. 18-D.Duvernay to BAL 31 for 22 yards (22-R.Yeast).,kickoff,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(:20) (Shotgun) 11-J.Brissett pass short left to 89-M.Andrews to BAL 35 for 4 yards (28-J.Newton).,pass,4.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,,,Timeout #1 by BAL at 00:13.,no_play,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,"(:13) (Shotgun) 11-J.Brissett pass incomplete short left. PENALTY on CIN-20-T.Davis, Defensive Holding, 5 yards, enforced at BAL 35 - No Play.",no_play,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(:07) (Shotgun) 11-J.Brissett pass incomplete short middle to 89-M.Andrews.,pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(:03) (Shotgun) 11-J.Brissett pass short right to 43-J.Hill pushed ob at CIN 41 for 19 yards (44-D.Knight).,pass,19.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,,,END QUARTER 2,,,
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,33-T.Loop kicks 60 yards from BAL 35 to CIN 5. 81-D.Meyers to CIN 32 for 27 yards (40-T.Buchanan; 39-K.Jackson).,kickoff,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(14:54) (Shotgun) 9-J.Burrow pass short left to 5-T.Higgins to CIN 40 for 8 yards (27-T.Tampa).,pass,8.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(14:18) (Shotgun) 30-C.Brown right tackle to CIN 44 for 4 yards (0-R.Smith).,run,4.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(13:35) 34-S.Perine left guard to CIN 47 for 3 yards (97-E.Burke).,run,3.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(12:53) (Shotgun) 9-J.Burrow pass incomplete short right to 81-D.Meyers (2-N.Wiggins) [32-T.Simpson].,pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(12:44) (Shotgun) 9-J.Burrow pass short right to 1-J.Chase to BAL 29 for 24 yards (25-K.Wallace).,pass,24.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,"(11:59) (Shotgun) 9-J.Burrow pass short right to 34-S.Perine to BAL 31 for -2 yards (32-T.Simpson, 96-B.Washington).",pass,-2.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(11:14) (Shotgun) 9-J.Burrow pass short right to 86-C.Young to BAL 27 for 4 yards (25-K.Wallace) [50-A.Isaac].,pass,4.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,"(10:28) (Shotgun) 9-J.Burrow pass deep left to 80-A.Iosivas for 27 yards, TOUCHDOWN [9-Z.Young]. The Replay Official reviewed the pass completion ruling, and the play was REVERSED. (Shotgun) 9-J.Burrow pass incomplete deep left to 80-A.Iosivas (29-C.Rivers) [9-Z.Young].",pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,"(10:23) 2-E.McPherson 45 yard field goal is GOOD, Center-46-W.Wagner, Holder-8-R.Rehkow.",field_goal,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,2-E.McPherson kicks 60 yards from CIN 35 to BAL 5. 18-D.Duvernay to BAL 35 for 30 yards (42-O.Burks; 25-T.Brooks).,kickoff,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(10:12) (Shotgun) 22-D.Henry left tackle to BAL 38 for 3 yards (44-D.Knight; 93-J.Allen).,run,3.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(9:36) 11-J.Brissett pass short left to 4-Z.Flowers to BAL 49 for 11 yards (0-D.Turner).,pass,11.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(8:56) 22-D.Henry right tackle to CIN 46 for 5 yards (44-D.Knight; 0-D.Turner).,run,5.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(8:16) 11-J.Brissett pass deep left to 4-Z.Flowers to CIN 22 for 24 yards (37-P.Jules).,pass,24.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,"(7:33) (Shotgun) 11-J.Brissett pass short right to 82-G.Larvadain for 22 yards, TOUCHDOWN.",pass,22.0,1.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,"33-T.Loop extra point is GOOD, Center-46-N.Moore, Holder-30-R.Eckley.",extra_point,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,33-T.Loop kicks 63 yards from BAL 35 to CIN 2. 81-D.Meyers ran ob at CIN 30 for 28 yards (32-T.Simpson).,kickoff,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(7:17) (Shotgun) 9-J.Burrow pass incomplete deep left to 5-T.Higgins (27-T.Tampa).,pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(7:10) (Shotgun) 9-J.Burrow pass short right to 81-D.Meyers pushed ob at CIN 40 for 10 yards (29-C.Rivers).,pass,10.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(6:32) (Shotgun) 34-S.Perine up the middle to CIN 42 for 2 yards (0-R.Smith; 40-T.Buchanan).,run,2.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(5:56) (Shotgun) 9-J.Burrow pass short left to 1-J.Chase to BAL 40 for 18 yards (2-N.Wiggins; 25-K.Wallace).,pass,18.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(5:13) (Shotgun) 9-J.Burrow pass incomplete deep left to 1-J.Chase (27-T.Tampa).,pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(5:07) (Shotgun) 9-J.Burrow pass short middle to 30-C.Brown to BAL 31 for 9 yards (25-K.Wallace).,pass,9.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(4:23) (Shotgun) 34-S.Perine right guard to BAL 30 for 1 yard (9-Z.Young).,run,1.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(3:44) (Shotgun) 9-J.Burrow pass incomplete deep left to 1-J.Chase (2-N.Wiggins).,pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,,,Timeout #1 by CIN at 03:37.,no_play,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(3:37) (Shotgun) 9-J.Burrow pass short right to 5-T.Higgins pushed ob at BAL 21 for 9 yards (27-T.Tampa).,pass,9.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(3:01) 9-J.Burrow sacked at BAL 36 for -15 yards (97-E.Burke).,pass,-15.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,"(2:16) 2-E.McPherson 54 yard field goal is GOOD, Center-46-W.Wagner, Holder-8-R.Rehkow.",field_goal,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,2-E.McPherson kicks 62 yards from CIN 35 to BAL 3. 18-D.Duvernay to BAL 29 for 26 yards (43-J.Giles-Harris).,kickoff,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(2:06) 22-D.Henry right end to BAL 34 for 5 yards (97-D.Lawrence).,run,5.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(1:25) (Shotgun) 11-J.Brissett pass incomplete short right to 4-Z.Flowers (0-D.Turner).,pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,"(1:21) (Shotgun) 11-J.Brissett pass deep right to 85-J.Cuevas to CIN 45 for 21 yards (38-D.Ivey). Penalty on CIN-0-D.Turner, Illegal Contact, declined.",pass,21.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(:45) (Shotgun) 11-J.Brissett pass incomplete short left to 4-Z.Flowers.,pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(:41) (Shotgun) 43-J.Hill right end to CIN 43 for 2 yards (48-B.Dupree).,run,2.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,END QUARTER 3,,,
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(15:00) (Shotgun) 11-J.Brissett pass short right to 43-J.Hill to CIN 29 for 14 yards (38-D.Ivey).,pass,14.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,"(14:16) 11-J.Brissett pass short right to 4-Z.Flowers to CIN 16 for 13 yards (92-B.Hill). PENALTY on BAL-6-J.Lane, Offensive Pass Interference, 10 yards, enforced at CIN 29 - No Play.",no_play,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(13:55) (Shotgun) 11-J.Brissett pass short right to 43-J.Hill ran ob at CIN 32 for 7 yards (38-D.Ivey; 49-B.Carter).,pass,7.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(13:18) 11-J.Brissett sacked at CIN 35 for -3 yards (53-B.Mafe).,pass,-3.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(12:34) (Shotgun) 11-J.Brissett pass short right to 43-J.Hill to CIN 31 for 4 yards (28-J.Newton).,pass,4.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,"(11:50) 33-T.Loop 49 yard field goal is GOOD, Center-46-N.Moore, Holder-30-R.Eckley.",field_goal,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,33-T.Loop kicks 65 yards from BAL 35 to CIN 0. 81-D.Meyers to CIN 26 for 26 yards (36-R.Jenkins).,kickoff,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,"(11:39) (Shotgun) 9-J.Burrow pass incomplete deep right to 1-J.Chase. PENALTY on BAL-32-T.Simpson, Defensive Pass Interference, 26 yards, enforced at CIN 26 - No Play.",no_play,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(11:33) (Shotgun) 9-J.Burrow pass short left to 30-C.Brown to BAL 40 for 8 yards (36-R.Jenkins; 40-T.Buchanan).,pass,8.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(10:56) (Shotgun) 9-J.Burrow pass incomplete deep right to 5-T.Higgins (27-T.Tampa).,pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(10:50) (Shotgun) 9-J.Burrow pass short right to 34-S.Perine to BAL 34 for 6 yards (40-T.Buchanan) [93-C.Campbell].,pass,6.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(10:06) 30-C.Brown left tackle to BAL 32 for 2 yards (32-T.Simpson; 24-M.Starks).,run,2.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(9:26) (Shotgun) 9-J.Burrow pass incomplete short right to 5-T.Higgins (27-T.Tampa).,pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(9:23) (Shotgun) 9-J.Burrow pass incomplete deep middle to 5-T.Higgins.,pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,"(9:18) 2-E.McPherson 50 yard field goal is No Good, Wide Right, Center-46-W.Wagner, Holder-8-R.Rehkow.",field_goal,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(9:13) 22-D.Henry right end to BAL 48 for 8 yards (44-D.Knight).,run,8.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(8:35) 22-D.Henry left end to CIN 40 for 12 yards (98-T.Slaton).,run,12.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(7:52) 43-J.Hill right guard to CIN 27 for 13 yards (22-R.Yeast).,run,13.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(7:09) 43-J.Hill right tackle to CIN 23 for 4 yards (27-J.Battle).,run,4.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(6:31) 11-J.Brissett pass incomplete short right.,pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(6:24) (Shotgun) 11-J.Brissett sacked at CIN 27 for -4 yards (93-J.Allen).,pass,-4.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,"(5:37) 33-T.Loop 45 yard field goal is GOOD, Center-46-N.Moore, Holder-30-R.Eckley.",field_goal,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,33-T.Loop kicks 62 yards from BAL 35 to CIN 3. 81-D.Meyers to CIN 30 for 27 yards (49-J.Higgins; 27-T.Tampa).,kickoff,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(5:27) (Shotgun) 9-J.Burrow pass deep left to 1-J.Chase ran ob at BAL 23 for 47 yards.,pass,47.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,"(4:41) (Shotgun) PENALTY on CIN, Delay of Game, 5 yards, enforced at BAL 23 - No Play.",no_play,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,"(4:41) (Shotgun) 9-J.Burrow pass incomplete deep left to 5-T.Higgins. PENALTY on BAL-27-T.Tampa, Defensive Pass Interference, 16 yards, enforced at BAL 28 - No Play.",no_play,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(4:36) (Shotgun) 9-J.Burrow pass short middle to 1-J.Chase to BAL 6 for 6 yards (24-M.Starks; 0-R.Smith).,pass,6.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(3:51) (Shotgun) 34-S.Perine left guard to BAL 5 for 1 yard (92-N.Madubuike; 9-Z.Young).,run,1.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,"(3:05) (Shotgun) 9-J.Burrow pass short middle to 1-J.Chase for 5 yards, TOUCHDOWN.",pass,5.0,1.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,"2-E.McPherson extra point is GOOD, Center-46-W.Wagner, Holder-8-R.Rehkow.",extra_point,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,2-E.McPherson kicks 60 yards from CIN 35 to BAL 5. 18-D.Duvernay to BAL 25 for 20 yards (43-J.Giles-Harris).,kickoff,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(2:55) 22-D.Henry right end to BAL 27 for 2 yards (53-B.Mafe; 97-D.Lawrence).,run,2.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(2:20) (Shotgun) 11-J.Brissett pass short left to 4-Z.Flowers to BAL 40 for 13 yards (22-R.Yeast).,pass,13.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(2:00) 22-D.Henry right tackle to BAL 44 for 4 yards (99-M.Murphy; 97-D.Lawrence).,run,4.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,,,Timeout #2 by CIN at 01:54.,no_play,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(1:54) (Shotgun) 11-J.Brissett pass short middle to 6-J.Lane to CIN 39 for 17 yards (0-D.Turner; 27-J.Battle).,pass,17.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,,,Timeout #3 by CIN at 01:45.,no_play,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(1:45) 22-D.Henry right end to CIN 28 for 11 yards (49-B.Carter; 22-R.Yeast).,run,11.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,"(1:00) 11-J.Brissett FUMBLES (Aborted) at CIN 29, touched at CIN 30, RECOVERED by CIN-44-D.Knight at CIN 31.",run,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,"(:56) (Shotgun) 9-J.Burrow pass deep right to 5-T.Higgins to BAL 33 for 36 yards (27-T.Tampa). The Replay Official reviewed the pass completion ruling, and the play was REVERSED. (Shotgun) 9-J.Burrow pass incomplete deep right to 5-T.Higgins (27-T.Tampa).",pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(:50) (Shotgun) 9-J.Burrow pass short right to 88-M.Gesicki to CIN 39 for 8 yards (0-R.Smith; 27-T.Tampa).,pass,8.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,"(:25) (No Huddle, Shotgun) 9-J.Burrow pass short middle to 1-J.Chase to BAL 49 for 12 yards (29-C.Rivers).",pass,12.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(:11) (No Huddle) 9-J.Burrow spiked the ball to stop the clock.,qb_spike,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,,,Timeout #1 by BAL at 00:10.,no_play,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(:10) (Shotgun) 9-J.Burrow pass short middle to 89-D.Sample to BAL 35 for 14 yards (25-K.Wallace).,pass,14.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,"(:01) (No Huddle) 9-J.Burrow spiked the ball to stop the clock. The Replay Official reviewed the game clock ruling, and the play was Upheld. The ruling on the field stands.",qb_spike,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,,,END QUARTER 4,,,
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,"33-T.Loop kicks 61 yards from BAL 35 to CIN 4. 81-D.Meyers to CIN 35 for 31 yards (29-C.Rivers). FUMBLES (29-C.Rivers), recovered by CIN-45-J.Kiser at CIN 39.",kickoff,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(9:52) (Shotgun) 9-J.Burrow pass incomplete deep middle to 1-J.Chase. BAL-2-N.Wiggins was injured during the play.,pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(9:46) (Shotgun) 9-J.Burrow pass short left to 1-J.Chase ran ob at BAL 48 for 13 yards.,pass,13.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(9:18) (Shotgun) 9-J.Burrow pass incomplete short right to 89-D.Sample (97-E.Burke).,pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(9:14) (Shotgun) 9-J.Burrow pass short left to 80-A.Iosivas pushed ob at BAL 41 for 7 yards (32-T.Simpson; 27-T.Tampa).,pass,7.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(8:39) (Shotgun) 9-J.Burrow pass incomplete short left to 88-M.Gesicki.,pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,,,Timeout #1 by BAL at 08:35.,no_play,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(8:35) (Shotgun) 9-J.Burrow pass short right to 1-J.Chase to BAL 10 for 31 yards (24-M.Starks).,pass,31.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,(7:47) (Shotgun) 9-J.Burrow pass short left to 1-J.Chase to BAL 8 for 2 yards (29-C.Rivers).,pass,2.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,,,Timeout #1 by CIN at 07:14.,no_play,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,"(7:14) (Shotgun) 9-J.Burrow pass short right to 80-A.Iosivas for 8 yards, TOUCHDOWN.",pass,8.0,1.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,"2-E.McPherson extra point is GOOD, Center-46-W.Wagner, Holder-8-R.Rehkow.",extra_point,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,2-E.McPherson kicks 63 yards from CIN 35 to BAL 2. 18-D.Duvernay to BAL 26 for 24 yards (22-R.Yeast).,kickoff,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(7:00) 11-J.Brissett pass deep left to 4-Z.Flowers to BAL 43 for 17 yards (22-R.Yeast).,pass,17.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(6:21) (Shotgun) 22-D.Henry right tackle to BAL 47 for 4 yards (97-D.Lawrence).,run,4.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(5:40) (Shotgun) 11-J.Brissett pass incomplete short middle to 4-Z.Flowers.,pass,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(5:37) (Shotgun) 11-J.Brissett sacked at BAL 38 for -9 yards (97-D.Lawrence).,pass,-9.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,,,Timeout #2 by CIN at 04:50.,no_play,0.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,BAL,CIN,(4:50) (Shotgun) 11-J.Brissett sacked at BAL 26 for -12 yards (97-D.Lawrence).,pass,-12.0,0.0
+2026_17_BAL_CIN,17,2026-12-31,Thursday,CIN,BAL,END GAME,,,
